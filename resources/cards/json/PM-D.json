@@ -1,0 +1,42 @@
+{
+  "record_id": "PM-D",
+  "family": "PMNet",
+  "linked_work": "Lee2024ScalablePathlossMap",
+  "entry": "README dataset links 1-5",
+  "canonical_url": "https://github.com/abman23/pmnet",
+  "license": "MIT for software; linked data not covered here",
+  "version_or_commit": "a0e0c5926de721074beeb23f630f2d313f6508dd",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Ray-traced maps across the listed sites",
+  "verification_note": "USC, UCLA, Boston, upgraded USC and rural links; deployment and version vary",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:33Z",
+  "name": "PMNet / README dataset links 1-5",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Ray-traced maps across the listed sites",
+  "caveat": "Separate the released city models from the Istanbul challenge entry",
+  "http_status": 200,
+  "last_human_review": null
+}

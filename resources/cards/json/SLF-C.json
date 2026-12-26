@@ -1,0 +1,43 @@
+{
+  "record_id": "SLF-C",
+  "family": "SpatialSpectral",
+  "linked_work": "Timilsina2024QuantizedRME",
+  "entry": "generate_radio_map.py",
+  "canonical_url": "https://github.com/XiaoFuLab/Radio-map-simulator",
+  "license": "no project grant identified",
+  "version_or_commit": "dfbe1d03ef465553f119457389e7a7aba0727247",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Generate fresh synthetic spatial loss fields and spectra",
+  "verification_note": "Both project READMEs link this tool; the third index represents frequency",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:29Z",
+  "name": "SimSLF / generate_radio_map.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Generate fresh synthetic spatial loss fields and spectra",
+  "caveat": "Shared simulator and compatible tasks do not imply identical input files or a common checkpoint",
+  "http_status": 200,
+  "last_human_review": null
+}

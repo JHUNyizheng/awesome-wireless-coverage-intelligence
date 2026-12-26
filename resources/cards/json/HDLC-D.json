@@ -1,0 +1,41 @@
+{
+  "record_id": "HDLC-D",
+  "family": "HDLC",
+  "linked_work": "HDLC",
+  "entry": "HDLC ZIP",
+  "canonical_url": "https://zenodo.org/records/7306455",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.7306455",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Wi-Fi and BLE fingerprints in a building with several floors",
+  "verification_note": "The Data article links the named version; use floor labels to check positioning decisions",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:25Z",
+  "name": "HDLC / HDLC ZIP",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Wi-Fi and BLE fingerprints in a building with several floors",
+  "caveat": "A localization test does not establish reconstruction on a withheld floor",
+  "http_status": 200,
+  "last_human_review": null
+}

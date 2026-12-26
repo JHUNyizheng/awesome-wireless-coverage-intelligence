@@ -1,0 +1,43 @@
+{
+  "record_id": "DREM-D",
+  "family": "DeepREM",
+  "linked_work": "ChavesVillota2023DeepREM",
+  "entry": "TestRSRPDataset.zip",
+  "canonical_url": "https://zenodo.org/records/7839447",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.7839447",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Simulated urban RSRP and serving-cell labels",
+  "verification_note": "Test archive MD5 verified; first Barranquilla field read; source model scores not replayed",
+  "access": "public archive read",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:36Z",
+  "name": "DeepREM / TestRSRPDataset.zip",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Simulated urban RSRP and serving-cell labels",
+  "caveat": "The local application is not an exact published test pipeline",
+  "http_status": 200,
+  "last_human_review": null
+}

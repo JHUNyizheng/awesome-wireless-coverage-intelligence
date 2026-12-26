@@ -1,0 +1,43 @@
+{
+  "record_id": "ABS-E",
+  "family": "AirSite",
+  "linked_work": "Romero2024AerialBSRadioMaps",
+  "entry": "experiments/jpaper_experiments.py",
+  "canonical_url": "https://github.com/uiano/ABS_placement_via_propagation_maps",
+  "license": "MIT; submodules separate",
+  "version_or_commit": "d6ac9a130f0ac0cfe382f1760115943925412e81",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Figure-specific simulated placement experiments",
+  "verification_note": "README figure mapping agrees with experiment functions 1003 and 1004",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:41:46Z",
+  "name": "AirSite / experiments/jpaper_experiments.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "task-utility",
+    "CKM"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Figure-specific simulated placement experiments",
+  "caveat": "GSim and compiled utilities are separate dependencies",
+  "http_status": 200,
+  "last_human_review": null
+}

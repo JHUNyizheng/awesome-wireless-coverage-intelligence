@@ -1,0 +1,42 @@
+{
+  "record_id": "GF-C",
+  "family": "GridFree",
+  "linked_work": "Chen2025GridFreeRME",
+  "entry": "run.sh",
+  "canonical_url": "https://github.com/XNChenSRIBD/Grid-Free-Radio-Map-Estimation",
+  "license": "MIT",
+  "version_or_commit": "dd2f5b8b5683db574cf1b263b203e72057b5d8ea",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Coordinate-based fitting",
+  "verification_note": "Two runner modes identified; not evidence of vertical extrapolation",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:32Z",
+  "name": "GridFree / run.sh",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Coordinate-based fitting",
+  "caveat": "An off-grid test does not establish height extrapolation",
+  "http_status": 200,
+  "last_human_review": null
+}

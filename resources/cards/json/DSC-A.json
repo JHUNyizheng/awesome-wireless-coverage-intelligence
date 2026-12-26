@@ -1,0 +1,43 @@
+{
+  "record_id": "DSC-A",
+  "family": "DeepSC",
+  "linked_work": "DeepTensor",
+  "entry": "experiments/demo.m",
+  "canonical_url": "https://github.com/shresthasagar/Deep-SC",
+  "license": "no project grant identified",
+  "version_or_commit": "5a00744cd1e13a19cd13f7c27496c0ab3ab5e607",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Local comparison of two reconstructed spectrum slices",
+  "verification_note": "MATLAB demo uses a random tenth of positions and displays one frequency slice; no fixed score replay",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:26Z",
+  "name": "DeepSC / experiments/demo.m",
+  "resource_type": [
+    "demo"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "linked",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Local comparison of two reconstructed spectrum slices",
+  "caveat": "The selected slab is a frequency slice; the demo alone supplies no fixed evaluation partition",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "BEAM-C",
+  "family": "BeamGeo",
+  "linked_work": "Jaensch2026BeamIndexMap",
+  "entry": "main_cli.py; conda_env",
+  "canonical_url": "https://github.com/fabja19/beam_index_prediction",
+  "license": "MIT for project code",
+  "version_or_commit": "a776d5790f94e84255e5d1a3d14eea4be9909209",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Beam-index prediction from image or geographic inputs",
+  "verification_note": "DOI, environment and training configuration are listed",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:31Z",
+  "name": "BeamGeo / main_cli.py; conda_env",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "beam",
+    "CKM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Beam-index prediction from image or geographic inputs",
+  "caveat": "Ratios among candidate beams depend on codebooks; labels differ from directional path loss",
+  "http_status": 200,
+  "last_human_review": null
+}

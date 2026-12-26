@@ -1,0 +1,43 @@
+{
+  "record_id": "DAE-D",
+  "family": "DeepAE",
+  "linked_work": "DeepAE",
+  "entry": "python/Generators/remcom_maps.zip",
+  "canonical_url": "https://github.com/fachu000/deep-autoencoders-cartography",
+  "license": "not established",
+  "version_or_commit": "678c1cebebbf0a6be2d9d61ef2cd99e364376b15",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Simulated REMs",
+  "verification_note": "Archive listed and file endpoint checked; no redistribution inferred",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:44Z",
+  "name": "DeepAE / python/Generators/remcom_maps.zip",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Simulated REMs",
+  "caveat": "Check generator inputs and GSim before retraining",
+  "http_status": 200,
+  "last_human_review": null
+}

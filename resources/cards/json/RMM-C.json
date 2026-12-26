@@ -1,0 +1,41 @@
+{
+  "record_id": "RMM-C",
+  "family": "Motion",
+  "linked_work": "Cheng2026RadioMapMotion",
+  "entry": "code/config.yaml",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioMapMotion",
+  "license": "MIT",
+  "version_or_commit": "5f79dc7c0416966c3c85da4f6d9ddbed62f13c05",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Spatiotemporal prediction",
+  "verification_note": "Configuration and entry points identified",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:39Z",
+  "name": "Motion / code/config.yaml",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "REM"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Spatiotemporal prediction",
+  "caveat": "Sequence tests do not imply a new height",
+  "http_status": 200,
+  "last_human_review": null
+}

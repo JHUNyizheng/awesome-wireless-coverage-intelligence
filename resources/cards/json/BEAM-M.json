@@ -1,0 +1,43 @@
+{
+  "record_id": "BEAM-M",
+  "family": "BeamGeo",
+  "linked_work": "Jaensch2026BeamIndexMap",
+  "entry": "model_ckpt.zip",
+  "canonical_url": "https://zenodo.org/records/17290206",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.17290206",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "A selected beam predictor with configuration",
+  "verification_note": "Archive manifest names model_ckpt.zip; the text uses a longer filename; weights not loaded",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:23Z",
+  "name": "BeamGeo / model_ckpt.zip",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "beam",
+    "CKM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "partial",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "A selected beam predictor with configuration",
+  "caveat": "Ratios among candidate beams depend on codebooks; labels differ from directional path loss",
+  "http_status": 200,
+  "last_human_review": null
+}

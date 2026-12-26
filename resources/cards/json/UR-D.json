@@ -1,0 +1,43 @@
+{
+  "record_id": "UR-D",
+  "family": "UrbanRadio3D",
+  "linked_work": "Wang2025RadioDiff3D",
+  "entry": "README Dataset Description",
+  "canonical_url": "https://github.com/UNIC-Lab/UrbanRadio3D",
+  "license": "MIT repository; external files unconfirmed",
+  "version_or_commit": "4ef0e3b7532cdbf5ce1c4d873130c8f6f3824b3b",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Full urban volumetric dataset",
+  "verification_note": "Public demonstration folders; questionnaire required for extraction code to full archives",
+  "access": "questionnaire",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:42Z",
+  "name": "UrbanRadio3D / README Dataset Description",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss",
+    "delay"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Full urban volumetric dataset",
+  "caveat": "Full archive requires a questionnaire; verify parent grouping",
+  "http_status": 200,
+  "last_human_review": null
+}

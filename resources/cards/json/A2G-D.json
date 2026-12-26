@@ -1,0 +1,42 @@
+{
+  "record_id": "A2G-D",
+  "family": "Shanghai",
+  "linked_work": "Chen2024DiffractionScattering",
+  "entry": "radiomap_processed",
+  "canonical_url": "https://github.com/chenwangqian-dr/3DRadioMap_Dataset",
+  "license": "MIT software grant; project data scope unconfirmed",
+  "version_or_commit": "d7c62d54b82ec3a93644e17c72b14d2735b36113",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Shanghai ray-traced air-to-ground links",
+  "verification_note": "5.9 GHz case varies aerial transmitter altitude 50-200 m; receivers fixed at 2 m",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:33Z",
+  "name": "Shanghai / radiomap_processed",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Shanghai ray-traced air-to-ground links",
+  "caveat": "Varying transmitter heights do not independently test receiver-height transfer",
+  "http_status": 200,
+  "last_human_review": null
+}

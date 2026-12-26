@@ -1,0 +1,42 @@
+{
+  "record_id": "SEM-A",
+  "family": "UAVSem",
+  "linked_work": "Liu2023UAVSemantics",
+  "entry": "main_a.m; main_b.m",
+  "canonical_url": "https://github.com/6wj/radiomap-uav",
+  "license": "MIT named in README; linked LICENSE absent at pinned revision",
+  "version_or_commit": "abc61e18c6efb5d8dfb14a9fecc510a2707d916c",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "MATLAB virtual-obstacle example",
+  "verification_note": "Local entry points for two settings; no hosted endpoint or tested execution",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:33Z",
+  "name": "UAVSem / main_a.m; main_b.m",
+  "resource_type": [
+    "demo"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "linked",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "MATLAB virtual-obstacle example",
+  "caveat": "This target is among the sampled levels; do not conflate with the separate 5.9 GHz archive",
+  "http_status": 200,
+  "last_human_review": null
+}

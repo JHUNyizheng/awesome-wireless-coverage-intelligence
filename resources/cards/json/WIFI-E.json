@@ -1,0 +1,43 @@
+{
+  "record_id": "WIFI-E",
+  "family": "BRATLab",
+  "linked_work": "Liu2025WiFiDiffusion",
+  "entry": "test.py; configs.py",
+  "canonical_url": "https://github.com/liuzhiyuan-pku/WiFi-Diffusion",
+  "license": "no project grant identified",
+  "version_or_commit": "362e9f44e192670cecc52815abfa70962adb1968",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Evaluate selected maps against the target",
+  "verification_note": "MSE, RMSE and NMSE functions are present; exact retained crops and states are required",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:29Z",
+  "name": "WiFi-Diffusion / test.py; configs.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "multiband",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Evaluate selected maps against the target",
+  "caveat": "The exact preprocessing, chosen bands and subsets need separate confirmation",
+  "http_status": 200,
+  "last_human_review": null
+}

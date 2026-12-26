@@ -1,0 +1,42 @@
+{
+  "record_id": "RFG-M",
+  "family": "RF3DGS",
+  "linked_work": "Zhang2026RF3DGS",
+  "entry": "RF-3DGS_trained_RRF",
+  "canonical_url": "https://github.com/SunLab-UGA/RF-3DGS",
+  "license": "external archive terms not established",
+  "version_or_commit": "332ca7e16525ffc3ac95667b328a64c6bed090e7",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Geometry and radio states in linked package",
+  "verification_note": "Stage-specific checkpoints listed; contents not loaded",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:36Z",
+  "name": "RF3DGS / RF-3DGS_trained_RRF",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "height-aware-3D"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "partial",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Geometry and radio states in linked package",
+  "caveat": "Review file-specific restrictions and external states",
+  "http_status": 200,
+  "last_human_review": null
+}

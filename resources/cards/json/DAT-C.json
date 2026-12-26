@@ -1,0 +1,44 @@
+{
+  "record_id": "DAT-C",
+  "family": "SpectrumNet",
+  "linked_work": "Liu2026DeformableAttentionRME",
+  "entry": "main.py; scripts-datUnet-PP5D",
+  "canonical_url": "https://github.com/AkonLau/DAT-Unet",
+  "license": "MIT; repository-authored code",
+  "version_or_commit": "f347ab534ed7f020b54f2113f9669323f9683b3d",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Train on sparse planar maps or transmitter and scene inputs",
+  "verification_note": "Implementation cites the exact DOI and includes requirements; external datasets have separate terms",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:25Z",
+  "name": "DAT-Unet / main.py; scripts-datUnet-PP5D",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Train on sparse planar maps or transmitter and scene inputs",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

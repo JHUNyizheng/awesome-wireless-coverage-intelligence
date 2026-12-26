@@ -1,0 +1,43 @@
+{
+  "record_id": "BEAM-E",
+  "family": "BeamGeo",
+  "linked_work": "Jaensch2026BeamIndexMap",
+  "entry": "main_cli.py test; configs",
+  "canonical_url": "https://github.com/fabja19/beam_index_prediction",
+  "license": "MIT for project scripts",
+  "version_or_commit": "a776d5790f94e84255e5d1a3d14eea4be9909209",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Test or predict with a checkpoint and configuration",
+  "verification_note": "Keep test, prediction, and fit commands distinct; select matching codebook and environment",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:31Z",
+  "name": "BeamGeo / main_cli.py test; configs",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "beam",
+    "CKM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Test or predict with a checkpoint and configuration",
+  "caveat": "Ratios among candidate beams depend on codebooks; labels differ from directional path loss",
+  "http_status": 200,
+  "last_human_review": null
+}

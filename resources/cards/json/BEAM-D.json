@@ -1,0 +1,43 @@
+{
+  "record_id": "BEAM-D",
+  "family": "BeamGeo",
+  "linked_work": "Jaensch2026BeamIndexMap",
+  "entry": "effective_channel_tensors.zip; gis.zip",
+  "canonical_url": "https://zenodo.org/records/17290206",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.17290206",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Geospatial inputs and beam-index targets",
+  "verification_note": "The record cites the beam paper and gives channel tensors plus scene files; separate from directional path-loss maps",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:23Z",
+  "name": "BeamGeo / effective_channel_tensors.zip; gis.zip",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "beam",
+    "CKM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Geospatial inputs and beam-index targets",
+  "caveat": "Ratios among candidate beams depend on codebooks; labels differ from directional path loss",
+  "http_status": 200,
+  "last_human_review": null
+}

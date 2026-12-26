@@ -1,0 +1,41 @@
+{
+  "record_id": "RMM-D",
+  "family": "Motion",
+  "linked_work": "Cheng2026RadioMapMotion",
+  "entry": "README Dataset",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioMapMotion",
+  "license": "MIT software; external files unconfirmed",
+  "version_or_commit": "5f79dc7c0416966c3c85da4f6d9ddbed62f13c05",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Dynamic map sequences",
+  "verification_note": "Linked Drive parts; external archive terms not inferred",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:39Z",
+  "name": "Motion / README Dataset",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "REM"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "partial",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Dynamic map sequences",
+  "caveat": "Sequence tests do not imply a new height",
+  "http_status": 200,
+  "last_human_review": null
+}

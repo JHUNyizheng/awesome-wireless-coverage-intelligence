@@ -1,0 +1,42 @@
+{
+  "record_id": "UJI-C",
+  "family": "UJI",
+  "linked_work": "Bravenec2023InterpolationIndoorPositioning",
+  "entry": "Data_Analysis/data_helper.py",
+  "canonical_url": "https://gitlab.com/tbravenec/rminterpolations",
+  "license": "CC0 option in project LICENSE; authored analysis only",
+  "version_or_commit": "05cb595008a5218219fa50f2a0e57529360b718e",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Read processed maps and examine derived features",
+  "verification_note": "Analysis scripts linked to the interpolation article; unrelated utilities excluded",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:26Z",
+  "name": "UJI / Data_Analysis/data_helper.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "2D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Read processed maps and examine derived features",
+  "caveat": "Do not derive an unseen-floor test from the indoor scenario partitions",
+  "http_status": 200,
+  "last_human_review": null
+}

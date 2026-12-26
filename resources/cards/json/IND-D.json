@@ -1,0 +1,42 @@
+{
+  "record_id": "IND-D",
+  "family": "IndoorPL",
+  "linked_work": "IndoorChallenge",
+  "entry": "Dataset and Instructions",
+  "canonical_url": "https://indoorradiomapchallenge.github.io/dataset.html",
+  "license": "see external host terms",
+  "version_or_commit": "ICASSP 2025; organizer page",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Challenge floor plans and loss maps",
+  "verification_note": "Organizer provides multiple entry points; exact data terms not inferred",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:33Z",
+  "name": "IndoorPL / Dataset and Instructions",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Challenge floor plans and loss maps",
+  "caveat": "Sample preprocessing code alone cannot reproduce the submitted predictors",
+  "http_status": 200,
+  "last_human_review": null
+}

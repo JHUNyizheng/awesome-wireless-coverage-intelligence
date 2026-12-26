@@ -1,0 +1,42 @@
+{
+  "record_id": "BER-M",
+  "family": "Berlin",
+  "linked_work": "Jaensch2026Aerial",
+  "entry": "model_ckpts.zip",
+  "canonical_url": "https://zenodo.org/records/15721131",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.15721131",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Selected checkpoints",
+  "verification_note": "Archive exists; individual configuration coverage unconfirmed",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:35Z",
+  "name": "Berlin / model_ckpts.zip",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "partial",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Selected checkpoints",
+  "caveat": "Model archives listed; no numerical replay asserted",
+  "http_status": 200,
+  "last_human_review": null
+}

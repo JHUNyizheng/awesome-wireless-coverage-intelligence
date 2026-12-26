@@ -1,0 +1,42 @@
+{
+  "record_id": "PM-M",
+  "family": "PMNet",
+  "linked_work": "Lee2024ScalablePathlossMap",
+  "entry": "README checkpoint links 1-5",
+  "canonical_url": "https://github.com/abman23/pmnet",
+  "license": "external checkpoint terms not established",
+  "version_or_commit": "a0e0c5926de721074beeb23f630f2d313f6508dd",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Checkpoint collection for direct and fine-tuned models",
+  "verification_note": "Five entries refer to different scale factors or cities; no published run matched",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:33Z",
+  "name": "PMNet / README checkpoint links 1-5",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "partial",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Checkpoint collection for direct and fine-tuned models",
+  "caveat": "Separate the released city models from the Istanbul challenge entry",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,42 @@
+{
+  "record_id": "RFG-E",
+  "family": "RF3DGS",
+  "linked_work": "Zhang2026RF3DGS",
+  "entry": "metrics.py",
+  "canonical_url": "https://github.com/SunLab-UGA/RF-3DGS",
+  "license": "Apache-2.0 root; file header specifies non-commercial research and evaluation",
+  "version_or_commit": "332ca7e16525ffc3ac95667b328a64c6bed090e7",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Rendered spatial spectrum comparison",
+  "verification_note": "Metric script and prescribed index format found; radio-specific score not replayed",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:36Z",
+  "name": "RF3DGS / metrics.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "height-aware-3D"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Rendered spatial spectrum comparison",
+  "caveat": "Review file-specific restrictions and external states",
+  "http_status": 200,
+  "last_human_review": null
+}

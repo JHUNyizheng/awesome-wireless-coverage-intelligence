@@ -1,0 +1,42 @@
+{
+  "record_id": "RUN-E",
+  "family": "Seer",
+  "linked_work": "Levie2021RadioUNet",
+  "entry": "lib/loaders.py",
+  "canonical_url": "https://github.com/RonLevie/RadioUNet",
+  "license": "MIT",
+  "version_or_commit": "36ab70663443af615c37051ce97da14d04925c7a",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Default city permutation and loader options",
+  "verification_note": "Default seed 42; map split differs from a receiver-height holdout",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:40Z",
+  "name": "Seer / lib/loaders.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "partial",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Default city permutation and loader options",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

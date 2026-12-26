@@ -1,0 +1,43 @@
+{
+  "record_id": "ABS-D",
+  "family": "AirSite",
+  "linked_work": "Romero2024AerialBSRadioMaps",
+  "entry": "data/",
+  "canonical_url": "https://github.com/uiano/ABS_placement_via_propagation_maps",
+  "license": "MIT software; data scope not established",
+  "version_or_commit": "d6ac9a130f0ac0cfe382f1760115943925412e81",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Placement data directory",
+  "verification_note": "Data path identified only; verify required channel files and terms",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:41:46Z",
+  "name": "AirSite / data/",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "task-utility",
+    "CKM"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Placement data directory",
+  "caveat": "GSim and compiled utilities are separate dependencies",
+  "http_status": 200,
+  "last_human_review": null
+}

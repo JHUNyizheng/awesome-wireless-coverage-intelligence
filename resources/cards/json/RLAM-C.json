@@ -1,0 +1,44 @@
+{
+  "record_id": "RLAM-C",
+  "family": "SpectrumNet",
+  "linked_work": "Liu2026RadioLAM",
+  "entry": "muti_train_gen.py",
+  "canonical_url": "https://github.com/liuzhiyuan-pku/RadioLAM",
+  "license": "not established",
+  "version_or_commit": "71fe5db90934db551cb6c784a853eb68a92aa4f2",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Expert and router training",
+  "verification_note": "Depends on external SpectrumNet material and configured checkpoints",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:38Z",
+  "name": "RadioLAM / muti_train_gen.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Expert and router training",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

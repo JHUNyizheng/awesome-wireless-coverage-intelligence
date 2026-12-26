@@ -1,0 +1,42 @@
+{
+  "record_id": "R2-D",
+  "family": "R2Net",
+  "linked_work": "Rao2026R2Net",
+  "entry": "3D indoor radio map",
+  "canonical_url": "https://github.com/lighttime2023/3DiRM3200",
+  "license": "not established",
+  "version_or_commit": "5a494e7fac76576116a8120cb648ce47c9d9ef24",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Indoor volumetric maps",
+  "verification_note": "Layout archives and split packages listed; no external redistribution assumed",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:30Z",
+  "name": "R2Net / 3D indoor radio map",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "volumetric-3D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Indoor volumetric maps",
+  "caveat": "The directly listed lite state serves a different outdoor task",
+  "http_status": 200,
+  "last_human_review": null
+}

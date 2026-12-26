@@ -1,0 +1,42 @@
+{
+  "record_id": "MIX-M",
+  "family": "Mix",
+  "linked_work": "RadioGen3D",
+  "entry": "models/Trained_Model_FirstU.pt and Trained_Model_SecondU.pt",
+  "canonical_url": "https://github.com/JunshenChenJason/Radio3DMix",
+  "license": "terms for upstream states not established",
+  "version_or_commit": "8496fa3f387e75758afb6e69cdb2f5af4d2eaed4",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "2D RadioUNet input to synthesis only",
+  "verification_note": "Two Git LFS pointer entries; wrapper defaults to SecondU. Neither payload nor a trained 3D predictor was verified.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T09:31:50Z",
+  "name": "Mix / models/Trained_Model_FirstU.pt and Trained_Model_SecondU.pt",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "partial",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "2D RadioUNet input to synthesis only",
+  "caveat": "Inputs, generator and planar weight pointers only; no precomputed full field or matched 3D score replay",
+  "http_status": 200,
+  "last_human_review": null
+}

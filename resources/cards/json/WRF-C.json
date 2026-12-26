@@ -1,0 +1,42 @@
+{
+  "record_id": "WRF-C",
+  "family": "WRFGS",
+  "linked_work": "Wen2026WRFGS",
+  "entry": "train.py",
+  "canonical_url": "https://github.com/wenchaozheng/WRF-GSplus",
+  "license": "MIT root; train.py header specifies non-commercial research and evaluation",
+  "version_or_commit": "e564f3184463717ae08660a8b7232c6318c73ca6",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Enhanced WRF-GS+ implementation",
+  "verification_note": "Paper DOI in README; environment file supplied",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:41Z",
+  "name": "WRFGS / train.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Enhanced WRF-GS+ implementation",
+  "caveat": "Small check set; review module notices and do not infer full experiments",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,44 @@
+{
+  "record_id": "SNET-D",
+  "family": "SpectrumNet",
+  "linked_work": "Zhang2024SpectrumNet",
+  "entry": "RadioMaps06.DenseUrban.zip",
+  "canonical_url": "https://github.com/spectrum-net/spectrum-net.github.io",
+  "license": "not established",
+  "version_or_commit": "73fc0285c7039fa8148bf111626da1ca9961aedd",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Terrain-specific map archives",
+  "verification_note": "Full collection linked separately; investigate exact version before replay",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:41:48Z",
+  "name": "SpectrumNet / RadioMaps06.DenseUrban.zip",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Terrain-specific map archives",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

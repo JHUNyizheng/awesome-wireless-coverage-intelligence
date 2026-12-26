@@ -1,0 +1,42 @@
+{
+  "record_id": "REM-C",
+  "family": "Challenge3D",
+  "linked_work": "Chen2026REMNetPlus",
+  "entry": "train.py",
+  "canonical_url": "https://github.com/YNUniversityCQ/REM-NET",
+  "license": "not established",
+  "version_or_commit": "966f5320eb44b8e6fbd452b91926ad0529b33d2f",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Planar prediction with building and transmitter heights",
+  "verification_note": "Separate settings for additional propagation channel",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:35Z",
+  "name": "Challenge3D / train.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Planar prediction with building and transmitter heights",
+  "caveat": "Training data link is not evidence of identical evaluation files",
+  "http_status": 200,
+  "last_human_review": null
+}

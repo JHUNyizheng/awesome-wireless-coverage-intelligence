@@ -1,0 +1,43 @@
+{
+  "record_id": "A5G-D",
+  "family": "Active5G",
+  "linked_work": "Polyzos2024BayesianActiveRME",
+  "entry": "README dataset link",
+  "canonical_url": "https://github.com/StrongWeiUMN/Active-Learning-for-5G-Measurement",
+  "license": "no applicable terms established",
+  "version_or_commit": "447461b7def3479b1191340bb94b0a9a2a8deac2",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Dataset pointer for Bayesian active selection",
+  "verification_note": "README names the paper and links the folder; contents and partitions not confirmed",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:24Z",
+  "name": "Active5G / README dataset link",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Dataset pointer for Bayesian active selection",
+  "caveat": "A Drive listing alone does not identify the exact scenes or sampling sequences",
+  "http_status": 200,
+  "last_human_review": null
+}

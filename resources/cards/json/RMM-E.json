@@ -1,0 +1,41 @@
+{
+  "record_id": "RMM-E",
+  "family": "Motion",
+  "linked_work": "Cheng2026RadioMapMotion",
+  "entry": "code/test_new_env.py",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioMapMotion",
+  "license": "MIT",
+  "version_or_commit": "5f79dc7c0416966c3c85da4f6d9ddbed62f13c05",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Held trajectory and new environment test",
+  "verification_note": "README lists identifiers; test scripts distinct; no altitude test inferred",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:39Z",
+  "name": "Motion / code/test_new_env.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "REM"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "partial",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Held trajectory and new environment test",
+  "caveat": "Sequence tests do not imply a new height",
+  "http_status": 200,
+  "last_human_review": null
+}

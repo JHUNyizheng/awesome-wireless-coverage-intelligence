@@ -1,0 +1,42 @@
+{
+  "record_id": "RDIFF-M",
+  "family": "Seer",
+  "linked_work": "Wang2024RadioDiff",
+  "entry": "README weight notice",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioDiff",
+  "license": "author request",
+  "version_or_commit": "ee7c4c380037dd6aa30ab675d099b6f62199d3d5",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Planar diffusion model",
+  "verification_note": "Pretrained weight requires contact; not the volumetric model",
+  "access": "contact",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:37Z",
+  "name": "Seer / README weight notice",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "request-based",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Planar diffusion model",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}
