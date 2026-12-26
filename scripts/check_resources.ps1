@@ -22,6 +22,9 @@ try {
     "resources/publication_artifact_alignment.csv",
     "resources/artifact_availability_ledger.csv",
     "resources/artifact_index.md",
+    "resources/height_tests.md",
+    "resources/version_matches.csv",
+    "resources/receiver_height_matrix.csv",
     "resources/open_artifact_taxonomy.md",
     "resources/source_verification_20260604.md",
     "resources/monitoring_watchlist_20260606.md",
@@ -34,6 +37,8 @@ try {
     "tutorials/reproducibility_protocol.md",
     "schemas/resource_card.schema.json",
     "scripts/check_public_links.ps1",
+    "scripts/check_examples.py",
+    "scripts/compare_reported.py",
     "scripts/build_release_bundle.ps1",
     "scripts/check_release_bundle.ps1",
     ".github/workflows/resource-check.yml",
@@ -46,10 +51,17 @@ try {
   }
 
   $csvExpectations = @{
-    "resources/reproducibility_scorecard.csv" = 18
-    "resources/benchmark_performance_disclosure.csv" = 10
-    "resources/publication_artifact_alignment.csv" = 18
-    "resources/artifact_availability_ledger.csv" = 31
+    "resources/reproducibility_scorecard.csv" = 42
+    "resources/benchmark_performance_disclosure.csv" = 13
+    "resources/publication_artifact_alignment.csv" = 152
+    "resources/artifact_availability_ledger.csv" = 94
+    "resources/reported_values.csv" = 77
+    "resources/core_coding_matrix.csv" = 210
+    "resources/receiver_height_matrix.csv" = 152
+    "resources/version_matches.csv" = 54
+    "resources/benchmark_families.csv" = 27
+    "resources/relationships.csv" = 108
+    "resources/context_only.csv" = 5
   }
 
   $artifactLedgerPath = "resources/artifact_availability_ledger.csv"
@@ -104,7 +116,7 @@ try {
   }
 
   $readmeText = Get-Content -Path "README.md" -Raw -Encoding UTF8
-  $surveyTitle = "Radio Maps and Channel Knowledge Maps for 6G Wireless Networks: A Survey of Construction, Applications, Evaluation, and Deployment"
+  $surveyTitle = "Radio Map Estimation from 2D to 3D: A Survey of Methods, Benchmarks, and Open Resources"
   if (-not $readmeText.Contains($surveyTitle)) {
     $issues.Add("README.md does not contain the current survey title")
   }
@@ -114,23 +126,17 @@ try {
   foreach ($entry in $csvExpectations.GetEnumerator()) {
     if (Test-Path $entry.Key) {
       $rows = @(Import-Csv $entry.Key)
-      if ($rows.Count -lt $entry.Value) {
-        $issues.Add("$($entry.Key) has $($rows.Count) rows, expected at least $($entry.Value)")
+      if ($rows.Count -ne $entry.Value) {
+        $issues.Add("$($entry.Key) has $($rows.Count) rows, expected $($entry.Value)")
       }
     }
   }
 
   $ledgerPath = "resources/benchmark_result_card_ledger.md"
   $ledgerSignals = @(
-    "First Extracted Native Cards",
-    "RadioMap3DSeer / 2023 Pathloss Challenge",
-    "REM-Net+ / RadioMap3DSeer Competition Test Set",
-    "RadioLAM / SpectrumNet and AERPAW",
-    "High-Efficiency Urban 3D GPR / Real UAV Measurements",
-    "3DiRM3200 / R2Net",
-    "RadioMapSeer Protocol Reported by R2Net",
-    "RadioMapMotion and SpectrumNet Extraction Status",
-    "Inference time per km2"
+    "Yapar2024PathlossChallengeOverview", "Liu2026RadioLAM", "Rao2026R2Net",
+    "Chen2025HighEfficiency3DRM", "Zhang2024SpectrumNet", "Wang2025RadioDiff3D",
+    "BDFlow", "Traj3D", "TransferSky"
   )
   if (Test-Path $ledgerPath) {
     $ledgerText = Get-Content -Path $ledgerPath -Raw -Encoding UTF8
@@ -179,6 +185,11 @@ try {
     exit 1
   }
 
+  $py = (Get-Command python3 -ErrorAction SilentlyContinue)
+  if (-not $py -or $IsWindows) { $py = Get-Command python }
+  $py = $py.Source
+  & $py scripts/validate_rme.py
+  if ($LASTEXITCODE -ne 0) { throw 'Schema or integrity checks failed.' }
   "PASS"
   "required_files=$($required.Count)"
   "relative_links=$($relativeLinks.Count)"
