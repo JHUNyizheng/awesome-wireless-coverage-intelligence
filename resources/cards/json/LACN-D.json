@@ -1,0 +1,43 @@
+{
+  "record_id": "LACN-D",
+  "family": "LACN",
+  "linked_work": "LACN",
+  "entry": "dataset/Before/Before.csv",
+  "canonical_url": "https://github.com/ycw671/LACN-Dataset",
+  "license": "Academic Research License 1.0",
+  "version_or_commit": "c003a15ff3b10aa46a3d5ac661f4406cbafc4992",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Anonymous aggregate analysis for academic research",
+  "verification_note": "Before.csv accessed and hashed; redistribution requires separate permission",
+  "access": "public file under academic terms",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:34Z",
+  "name": "LACN / dataset/Before/Before.csv",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "SINR"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Anonymous aggregate analysis for academic research",
+  "caveat": "Research terms apply; four nominal heights are not aligned plumb lines",
+  "http_status": 200,
+  "last_human_review": null
+}

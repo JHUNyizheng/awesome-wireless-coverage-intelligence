@@ -1,0 +1,42 @@
+{
+  "record_id": "CONT-D",
+  "family": "Challenge3D",
+  "linked_work": "Yapar2024PathlossChallengeOverview",
+  "entry": "Dataset",
+  "canonical_url": "https://radiomapchallenge.github.io/dataset.html",
+  "license": "project page links external archive; inspect terms",
+  "version_or_commit": "ICASSP 2023; organizer page",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "RadioMap3DSeer training data",
+  "verification_note": "Organizer links DataPort and alternative mirror; Istanbul evaluation data are separate",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:32Z",
+  "name": "Challenge3D / Dataset",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "RadioMap3DSeer training data",
+  "caveat": "Training data link is not evidence of identical evaluation files",
+  "http_status": 200,
+  "last_human_review": null
+}

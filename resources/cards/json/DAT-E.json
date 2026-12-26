@@ -1,0 +1,44 @@
+{
+  "record_id": "DAT-E",
+  "family": "SpectrumNet",
+  "linked_work": "Liu2026DeformableAttentionRME",
+  "entry": "test.py; data/loaders_pcl_5d.py",
+  "canonical_url": "https://github.com/AkonLau/DAT-Unet",
+  "license": "MIT; project scripts",
+  "version_or_commit": "f347ab534ed7f020b54f2113f9669323f9683b3d",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Filter by height code and inspect the selected file group",
+  "verification_note": "The h2 branch requests index 2 for training and test; archive exact file lists from each shuffle",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:25Z",
+  "name": "DAT-Unet / test.py; data/loaders_pcl_5d.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Filter by height code and inspect the selected file group",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

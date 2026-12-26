@@ -1,0 +1,87 @@
+{
+  "works": 152,
+  "registry": {
+    "Crossref": 148,
+    "DataCite": 4
+  },
+  "paper_link_checks": 431,
+  "arxiv_records": 54,
+  "matched": 42,
+  "unverified": 110,
+  "direct": 37,
+  "with_public_listing": 41,
+  "with_scoped_grant": 14,
+  "directly_listed": 36,
+  "materials": 94,
+  "entry_urls": 43,
+  "by_type": {
+    "dataset": {
+      "open": 6,
+      "unclear-license": 18,
+      "restricted": 2
+    },
+    "code": {
+      "open": 11,
+      "unclear-license": 16,
+      "restricted": 2
+    },
+    "model": {
+      "restricted": 4,
+      "unclear-license": 5,
+      "open": 2
+    },
+    "demo": {
+      "unclear-license": 6
+    },
+    "evaluation-protocol": {
+      "open": 8,
+      "unclear-license": 12,
+      "restricted": 2
+    }
+  },
+  "by_status": {
+    "open": 27,
+    "restricted": 10,
+    "unclear-license": 57
+  },
+  "families": 27,
+  "edges": 108,
+  "family_tests": {
+    "trio_listed": [
+      "Seer",
+      "DeepAE",
+      "SpectrumNet",
+      "R2Net",
+      "Berlin",
+      "Motion",
+      "Challenge3D",
+      "BRATLab",
+      "RF3DGS",
+      "WRFGS",
+      "AirSite",
+      "PMNet",
+      "SpatialSpectral",
+      "BeamGeo",
+      "UJI",
+      "UAVSem"
+    ],
+    "trio_scoped_grant": [
+      "Seer",
+      "Berlin",
+      "BeamGeo",
+      "UJI"
+    ],
+    "weights_also_listed": [
+      "Seer",
+      "R2Net",
+      "Berlin",
+      "RF3DGS",
+      "PMNet",
+      "BeamGeo"
+    ],
+    "all_four_scoped_grant": [
+      "Berlin",
+      "BeamGeo"
+    ]
+  }
+}

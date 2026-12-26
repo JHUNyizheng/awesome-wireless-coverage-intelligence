@@ -1,0 +1,42 @@
+{
+  "record_id": "WRF-D",
+  "family": "WRFGS",
+  "linked_work": "Wen2026WRFGS",
+  "entry": "data_test200",
+  "canonical_url": "https://github.com/wenchaozheng/WRF-GSplus",
+  "license": "sample terms not established separately",
+  "version_or_commit": "e564f3184463717ae08660a8b7232c6318c73ca6",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Small verification subset",
+  "verification_note": "Author distinguishes example from further datasets",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:41Z",
+  "name": "WRFGS / data_test200",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Small verification subset",
+  "caveat": "Small check set; review module notices and do not infer full experiments",
+  "http_status": 200,
+  "last_human_review": null
+}

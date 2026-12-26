@@ -1,0 +1,42 @@
+{
+  "record_id": "UJI-E",
+  "family": "UJI",
+  "linked_work": "Bravenec2023InterpolationIndoorPositioning",
+  "entry": "Data_Analysis/data_knn.py",
+  "canonical_url": "https://gitlab.com/tbravenec/rminterpolations",
+  "license": "CC0 option in project LICENSE; authored analysis only",
+  "version_or_commit": "05cb595008a5218219fa50f2a0e57529360b718e",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Nearest-neighbor localization using interpolation scenarios",
+  "verification_note": "README describes mean and median error comparisons; preserve the original scenario pairing",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:26Z",
+  "name": "UJI / Data_Analysis/data_knn.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "2D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "partial",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Nearest-neighbor localization using interpolation scenarios",
+  "caveat": "Do not derive an unseen-floor test from the indoor scenario partitions",
+  "http_status": 200,
+  "last_human_review": null
+}

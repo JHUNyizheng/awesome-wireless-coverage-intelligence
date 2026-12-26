@@ -1,0 +1,42 @@
+{
+  "record_id": "IND-C",
+  "family": "IndoorPL",
+  "linked_work": "IndoorChallenge",
+  "entry": "Indicative sample code",
+  "canonical_url": "https://indoorradiomapchallenge.github.io/dataset.html",
+  "license": "not established",
+  "version_or_commit": "ICASSP 2025; organizer page",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Preprocessing example only",
+  "verification_note": "Linked reading and resizing example; not a predictor or official scorer",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:33Z",
+  "name": "IndoorPL / Indicative sample code",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Preprocessing example only",
+  "caveat": "Sample preprocessing code alone cannot reproduce the submitted predictors",
+  "http_status": 200,
+  "last_human_review": null
+}

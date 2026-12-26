@@ -1,0 +1,42 @@
+{
+  "record_id": "BER-E",
+  "family": "Berlin",
+  "linked_work": "Jaensch2026Aerial",
+  "entry": "configs/data; main_cli.py test",
+  "canonical_url": "https://github.com/fabja19/RML_v2_img",
+  "license": "MIT",
+  "version_or_commit": "b9f9da6566a6a250562b967f6e3e3b8a3e12a8d8",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Test and predict commands",
+  "verification_note": "Requires chosen checkpoint and matching data configuration",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:35Z",
+  "name": "Berlin / configs/data; main_cli.py test",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Test and predict commands",
+  "caveat": "Model archives listed; no numerical replay asserted",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "DREM-A",
+  "family": "DeepREM",
+  "linked_work": "ChavesVillota2023DeepREM",
+  "entry": "DLTestmain2.py",
+  "canonical_url": "https://gitlab.com/andreajohanacv/deeprem",
+  "license": "not established for GitLab files",
+  "version_or_commit": "8b960e24c638e04943902a61da1447b7ee18520d",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Local Streamlit application",
+  "verification_note": "Entry point and requirements listed; not a verified live service",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:36Z",
+  "name": "DeepREM / DLTestmain2.py",
+  "resource_type": [
+    "demo"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "linked",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Local Streamlit application",
+  "caveat": "The local application is not an exact published test pipeline",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,42 @@
+{
+  "record_id": "PM-C",
+  "family": "PMNet",
+  "linked_work": "Lee2024ScalablePathlossMap",
+  "entry": "train.py; train.sh",
+  "canonical_url": "https://github.com/abman23/pmnet",
+  "license": "MIT; project software only",
+  "version_or_commit": "a0e0c5926de721074beeb23f630f2d313f6508dd",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Path loss model training and transfer",
+  "verification_note": "README identifies the TWC article as well as follow-up studies",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:33Z",
+  "name": "PMNet / train.py; train.sh",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Path loss model training and transfer",
+  "caveat": "Separate the released city models from the Istanbul challenge entry",
+  "http_status": 200,
+  "last_human_review": null
+}

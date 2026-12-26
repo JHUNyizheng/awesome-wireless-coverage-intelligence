@@ -1,0 +1,42 @@
+{
+  "record_id": "RFG-C",
+  "family": "RF3DGS",
+  "linked_work": "Zhang2026RF3DGS",
+  "entry": "train.py",
+  "canonical_url": "https://github.com/SunLab-UGA/RF-3DGS",
+  "license": "Apache-2.0 root; file header specifies non-commercial research and evaluation",
+  "version_or_commit": "332ca7e16525ffc3ac95667b328a64c6bed090e7",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Directional reconstruction",
+  "verification_note": "Training instructions include pinned dependencies",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:36Z",
+  "name": "RF3DGS / train.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "height-aware-3D"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Directional reconstruction",
+  "caveat": "Review file-specific restrictions and external states",
+  "http_status": 200,
+  "last_human_review": null
+}

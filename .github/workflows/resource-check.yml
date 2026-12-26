@@ -7,16 +7,32 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   validate-resource-index:
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install validation dependencies
+        run: python -m pip install -r requirements.txt
 
       - name: Check resource structure
         shell: pwsh
         run: ./scripts/check_resources.ps1
+
+      - name: Match committed manifest before the live network refresh
+        run: python scripts/release.py check-manifest
 
       - name: Check public links
         shell: pwsh
@@ -43,3 +59,4 @@ jobs:
             dist/awesome-wireless-coverage-intelligence-release.zip
             dist/release_bundle_validation_latest.md
             dist/release_bundle_validation_latest.json
+            dist/awesome-wireless-coverage-intelligence-release.sha256

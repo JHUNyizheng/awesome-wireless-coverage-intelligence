@@ -1,0 +1,42 @@
+{
+  "record_id": "DUN-E",
+  "family": "Seer",
+  "linked_work": "Chen2026RadioDUN",
+  "entry": "main.py",
+  "canonical_url": "https://github.com/hnsytq/RadioDUN",
+  "license": "not established",
+  "version_or_commit": "39b701d43dfe8c7a1fa4050755db6b6b61f47c47",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Test path for known or unknown transmitter",
+  "verification_note": "User-supplied checkpoint and test settings; seed and metric calls present",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:37Z",
+  "name": "Seer / main.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Test path for known or unknown transmitter",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

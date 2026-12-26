@@ -1,108 +1,30 @@
-# Awesome Wireless Coverage Intelligence
+# Radio Map Estimation from 2D to 3D: A Survey of Methods, Benchmarks, and Open Resources
 
-这是论文
+[English](README.md) · [快速入门](tutorials/getting_started_zh.md) · [复核协议](tutorials/reproducibility_protocol.md)
 
-**Radio Maps and Channel Knowledge Maps for 6G Wireless Networks: A Survey of Construction, Applications, Evaluation, and Deployment**
+本仓库是匿名综述《从二维到三维的无线电地图估计：方法、基准与开放资源》的配套索引。研究问题沿同一街区从道路、楼顶延伸至低空航线。仓库地址沿用原有名称，收录元数据、原始入口、读图教程和核验脚本。
 
-的中英双语 companion resource index，用于记录无线电地图、无线电环境地图（REM）、频谱制图和信道知识地图（CKM）相关的论文、数据集、代码、模型、演示及评估协议。本仓库只维护索引、元数据和复现说明，不镜像第三方材料。
+## 从哪看起
 
-## 快速入口
+- [按接收高度与验证任务浏览](resources/height_tests.md) · [逐篇用途和边界](resources/receiver_height_matrix.csv) · [54 条作者稿比对](resources/version_matches.csv)
+- [文献数值核算](scripts/compare_reported.py) · [三幅图的计算说明](tutorials/reproducibility_protocol.md) · [本地复算代码](scripts/check_examples.py)
+- [152 篇论文及预印本](resources/papers.md) · [筛选记录](resources/screening.csv) · [原始 210 条编码](resources/core_coding_matrix.csv)
+- [数据集](resources/datasets.md) · [代码](resources/code.md) · [模型与权重](resources/models.md) · [本地演示](resources/demos.md) · [评估步骤](resources/protocols.md)
+- [27 个基准族](resources/cards/README.md) · [13 组实验协议](resources/benchmark_result_card_ledger.md) · [77 条原表数值](resources/reported_values.csv) · [作者版定位](resources/source_versions.csv)
+- [低空采样](resources/low_altitude_3d_coverage.md) · [教学算例的来源与校验值](resources/teaching_inputs.csv) · [字段说明](resources/artifact_index.md)
 
-- [数据集与基准](resources/datasets.md)
-- [3D 与低空覆盖资源](resources/low_altitude_3d_coverage.md)
-- [资源卡片](resources/cards/README.md)
-- [代码仓库](resources/code.md)
-- [预训练模型与 demo](resources/models_and_demos.md)
-- [论文-artifact 对齐表](resources/publication_artifact_alignment.csv)
-- [机器可读开放材料台账](resources/artifact_availability_ledger.csv)
-- [按论文与材料类型浏览](resources/artifact_index.md)
-- [开放材料 taxonomy 与统计口径](resources/open_artifact_taxonomy.md)
-- [复现成熟度评分表](resources/reproducibility_scorecard.csv)
-- [公开基准性能披露表](resources/benchmark_performance_disclosure.csv)
-- [公开结果卡台账](resources/benchmark_result_card_ledger.md)
-- [资源核查记录](resources/source_verification_20260604.md)
-- [资源监测清单](resources/monitoring_watchlist_20260606.md)
-- [发布闭环包](resources/publication_closure_packet_20260606.md)
-- [公开链接检查报告](resources/link_check_latest.md)
-- [入门教程](tutorials/getting_started_zh.md)
-- [3D/低空基准复现流程](tutorials/low_altitude_benchmark_workflow.md)
-- [复现协议](tutorials/reproducibility_protocol.md)
-- [English README](README.md)
-- [Roadmap](ROADMAP.md)
+例如，SpectrumNet 的一项对照在每个目标平面抽取 50 个点，RadioLAM 在三个平面合计抽取 50 个点。两者的预算不同。比较时还须分清目标街区缺少整层和训练阶段从未出现该高度。可从 [RadioLAM 卡片](resources/cards/radiolam.md) 开始。
 
-## 使用方式
+## 2026 年 12 月 23 日的三个分母
 
-1. 先确认研究任务：2D 路径损耗预测、稀疏 REM 重建、3D/低空无线覆盖、动态地图预测、CKM 构建，还是下游 WCI 通信效用。
-2. 再查看开放材料台账。链接可访问不能直接证明存在开放许可证、固定版本或可执行复现路径。
-3. 比较论文精度前，先查看公开基准性能披露表。RMSE、MAE、NMSE、SSIM、beam accuracy 和任务指标必须结合 split、采样掩膜、地图分辨率、频段、高度和任务定义解释。
-4. 记录论文原始精度或本地复现实验时，使用公开结果卡台账，把数值和协议、artifact 状态绑定在一起。
-5. 对 3D/低空方向，优先核查高度、轨迹、频段、城市/场景划分和下游通信任务，而不是把所有结果压缩成一个二维 RMSE 排名。
-6. 本项目只提供资源索引、元数据和教程，不重新分发第三方论文、数据集、代码或模型权重。
+单位 | 记录结果 | 解释边界
+---|---|---
+论文 | 原 210 条保留 110 条，另补 42 条。152 篇中 42 篇匹配到材料，其中 41 篇有公开入口，37 篇有直接发布关联，14 篇关联至少一项明确开放的材料。 | 其余 110 篇为待核实。DOI 可解析不等于全文开放。
+独立材料 | 43 个入口对应 94 条记录：数据 26、代码 29、模型 11、演示 6、评估流程 22。其中明确开放 27、受限 10、许可未明 57。 | 可浏览不能替代再分发许可。六项演示均为本地运行入口。
+基准族 | 27 组中 16 组列出数据、代码和评估流程，6 组还列出模型。前三类各有一项开放授权的有 4 组，四类均满足的有 2 组。 | 同一基准族中的文件未必适合复现同一结果。
 
-## 本地检查
+核对 [108 条关联](resources/relationships.csv)、[独立材料台账](resources/artifact_availability_ledger.csv)、[论文对照表](resources/publication_artifact_alignment.csv)、[复核记录](resources/reproducibility_scorecard.csv) 与 [基准表](resources/benchmark_families.csv)。另有[五个辅助链接](resources/context_only.csv)，供查阅，不计入分母。
 
-发布或提交 pull request 前，建议运行结构检查：
+[状态说明](resources/open_artifact_taxonomy.md) 区分机器访问、助手检查与人工复核。人工日期留空表示待核实。查看[冻结记录](resources/entry_checks.csv)和[近期链接报告](resources/link_check_latest.md)。没有条目被标为成功复现原论文模型分数。
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/check_resources.ps1
-```
-
-正式公开发布或论文大修前，建议刷新公开链接检查：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/check_public_links.ps1
-```
-
-首次发布到 GitHub 前，可以先运行受保护的 dry-run 发布助手：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/publish_to_github.ps1 -DryRun -SkipPublicLinkCheck -Owner JHUNyizheng -UserName "<your name>" -UserEmail "<your email>"
-```
-
-也可以先运行发布准备度检查，生成 `resources/publication_decision_snapshot_latest.md`，用于记录当前 Git 身份、remote、GitHub CLI、release bundle SHA 以及“立即发布/手动建库/延期发布”的待办项：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/check_publish_readiness.ps1
-```
-
-如果暂时没有配置 GitHub remote，也可以先生成本地发布包，供维护者审阅或手动创建 GitHub 仓库：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/build_release_bundle.ps1
-```
-
-`.github/workflows/resource-check.yml` 会在 GitHub push 和 pull request 中运行结构检查与公开链接检查。由于部分公开平台会限制自动化访问，链接检查结果应作为维护信号，而不是直接等同于资源有效性评价。
-
-## 资源类别
-
-- **2D 无线电地图基准：** RadioMapSeer、RadioUNet、路径损耗预测挑战。
-- **稀疏 REM 与频谱地图：** DeepREM 及相关稀疏测量资源。
-- **3D 与低空覆盖：** SpectrumNet、UrbanRadio3D、3DiRM3200、RadioMapMotion、RadioLAM、REM-Net+、真实城市 3D GPR 等相关资源。
-- **动态地图：** RadioMapMotion 和时序 REM 预测资源。
-- **CKM 资源：** CKMImageNet、CKM 教程相关代码、真实 CKM 数据集。
-- **开源社区监测：** GitHub、IEEE DataPort/项目主页、Zenodo/OpenAIRE、Hugging Face 和社区索引。
-- **监测清单资源：** 新出现或 resource-first 的工具链/数据集候选，只进入伴随项目维护队列，不自动改变 210 篇正式稿引用库。
-
-## 复现维度
-
-本项目从七个维度描述资源：
-
-- 数据集持久性
-- 可执行代码
-- 预训练模型或 checkpoint
-- demo 或 app 支撑
-- 固定划分与预处理
-- 许可证与来源元数据
-- 下游任务脚本
-
-该评分不是论文质量排名，而是判断其他研究者能否获得复现、压力测试或复用所需的 artifact。
-
-统一状态为 `open`、`restricted`、`unavailable`、`link-broken` 和 `unclear-license`。公开下载但无明确许可证的材料标记为 `unclear-license`。状态描述核验日期当日的可用性，不评价论文技术质量。
-
-## 贡献
-
-欢迎补充新资源。提交 issue 或 pull request 前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。除非许可证明确允许，请不要上传第三方数据集、模型权重或受版权保护的论文全文。
-
-## 许可证
-
-本仓库中的文档和资源索引采用 CC BY 4.0。第三方数据集、代码、模型、论文和项目主页仍遵循其原始许可证。
+[许可](LICENSE)只覆盖本仓库原创说明和索引元数据。第三方内容按原始发布方条款处理。仓库不收录论文 PDF、原始测量、数据镜像、模型权重或第三方源码。引用时请说明原文与版本。[发布检查](PUBLISHING.md) · [反馈更正](CONTRIBUTING.md)。此前的广义资源版本可通过 Git 提交 `f77311a` 查阅。

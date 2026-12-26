@@ -1,0 +1,5 @@
+key,doi,version,url,locator
+BDFlow,10.48550/arXiv.2607.09778,2607.09778v1,https://arxiv.org/abs/2607.09778v1,Table IV
+Traj3D,10.48550/arXiv.2610.41786,2610.41786v1,https://arxiv.org/abs/2610.41786v1,"Section 4.5, Table 6"
+TransferSky,10.1109/ICC59461.2026.11586907,2602.10736v1,https://arxiv.org/abs/2602.10736v1,Table III
+Wang2025RadioDiff3D,10.1109/TNSE.2025.3590545,2507.12166v1,https://arxiv.org/abs/2507.12166v1,"Section V, Table VI"

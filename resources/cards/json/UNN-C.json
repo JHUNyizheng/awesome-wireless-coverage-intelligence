@@ -1,0 +1,43 @@
+{
+  "record_id": "UNN-C",
+  "family": "SpatialSpectral",
+  "linked_work": "Timilsina2025DomainFactoredUDP",
+  "entry": "network.py; CostFunction.py",
+  "canonical_url": "https://github.com/XiaoFuLab/Radio-Map-Estimation-Untrained-Neural-Network",
+  "license": "no project grant identified",
+  "version_or_commit": "ba40199033d504ff23732574107e0e0323c68ba3",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Fit an untrained decoder for one observation pattern",
+  "verification_note": "Check adapted decoder dependencies separately",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:27Z",
+  "name": "UNN / network.py; CostFunction.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Fit an untrained decoder for one observation pattern",
+  "caveat": "Shared simulator and compatible tasks do not imply identical input files or a common checkpoint",
+  "http_status": 200,
+  "last_human_review": null
+}

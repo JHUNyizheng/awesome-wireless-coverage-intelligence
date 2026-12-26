@@ -1,19 +1,16 @@
 cff-version: 1.2.0
-title: "Radio Maps and Channel Knowledge Maps for 6G: Companion Resource Index"
-message: "If you use this resource index, please cite the companion IEEE Communications Surveys & Tutorials survey once final bibliographic metadata is available."
+title: "Radio Map Estimation from 2D to 3D: A Survey of Methods, Benchmarks, and Open Resources"
+message: "This record describes the companion index. Cite the original resources and specific versions used. No journal acceptance is claimed."
 type: dataset
 authors:
-  - name: "Wireless Coverage Intelligence Survey Team"
-abstract: "A bilingual companion index for radio maps, radio environment maps, spectrum cartography, channel knowledge maps, benchmark protocols, and open research artifacts."
+  - name: "Radio Map Estimation Survey Contributors"
+abstract: "A versioned index of publications, research materials and height-specific benchmark protocols for radio map estimation. It contains metadata and original tutorials only."
 keywords:
-  - radio map
-  - radio environment map
+  - radio map estimation
+  - receiver height
   - spectrum cartography
-  - channel knowledge map
-  - open research artifacts
-  - 6G
+  - aerial coverage
   - reproducibility
 license: CC-BY-4.0
 repository-code: "https://github.com/JHUNyizheng/awesome-wireless-coverage-intelligence"
-version: "0.1.0"
-date-released: 2026-07-18
+version: "0.2.0"

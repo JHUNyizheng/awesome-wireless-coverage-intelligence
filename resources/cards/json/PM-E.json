@@ -1,0 +1,42 @@
+{
+  "record_id": "PM-E",
+  "family": "PMNet",
+  "linked_work": "Lee2024ScalablePathlossMap",
+  "entry": "eval.py; eval.sh",
+  "canonical_url": "https://github.com/abman23/pmnet",
+  "license": "MIT; project scripts",
+  "version_or_commit": "a0e0c5926de721074beeb23f630f2d313f6508dd",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Testing on city maps with a selected model",
+  "verification_note": "RMSE call and configuration-dependent test loader; script requires CUDA and compatible utilities",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:33Z",
+  "name": "PMNet / eval.py; eval.sh",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "open",
+  "recommended_use": "Testing on city maps with a selected model",
+  "caveat": "Separate the released city models from the Istanbul challenge entry",
+  "http_status": 200,
+  "last_human_review": null
+}

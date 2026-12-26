@@ -1,0 +1,42 @@
+{
+  "record_id": "LAIN-D",
+  "family": "LAIN",
+  "linked_work": "BDFlow",
+  "entry": "gain/h*/; gain_test/",
+  "canonical_url": "https://github.com/sjtuyj25-oss/LAIN-Radio3D",
+  "license": "MIT repository; external files unconfirmed",
+  "version_or_commit": "a83eb67ed9229014bc091ba9d69ee05520a5563e",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Receiver-height directory structure",
+  "verification_note": "Naming convention and external links; extra 150 and 200 m simulations unverified",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:34Z",
+  "name": "LAIN / gain/h*/; gain_test/",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "preprint",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Receiver-height directory structure",
+  "caveat": "The listed archive has not been shown to include both extra simulations",
+  "http_status": 200,
+  "last_human_review": null
+}

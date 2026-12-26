@@ -1,0 +1,44 @@
+{
+  "record_id": "UNI-C",
+  "family": "SpectrumNet",
+  "linked_work": "Jiang2026UniRM",
+  "entry": "prompt_unet_main.py",
+  "canonical_url": "https://github.com/Shirleyue/UniRM",
+  "license": "not established",
+  "version_or_commit": "23d03510b7ae7ef1eeae4195269e2ebf86de0341",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Pretraining and prompt tuning",
+  "verification_note": "Two stages and external data; no weights inferred",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:41Z",
+  "name": "UniRM / prompt_unet_main.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Pretraining and prompt tuning",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "QC-A",
+  "family": "SpatialSpectral",
+  "linked_work": "Timilsina2024QuantizedRME",
+  "entry": "demo.ipynb",
+  "canonical_url": "https://github.com/XiaoFuLab/Quantized-Radio-Map-Estimation-BTD-and-DGM",
+  "license": "no project grant identified",
+  "version_or_commit": "dabb13c4ad47ba822e75cfe2ccf8f37206d543ef",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Local optimization notebook",
+  "verification_note": "The README explicitly excludes large MAT files and model states; a path string is not a weight release",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:26Z",
+  "name": "Quantized / demo.ipynb",
+  "resource_type": [
+    "demo"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "linked",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Local optimization notebook",
+  "caveat": "Shared simulator and compatible tasks do not imply identical input files or a common checkpoint",
+  "http_status": 200,
+  "last_human_review": null
+}

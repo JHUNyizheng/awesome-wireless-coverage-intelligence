@@ -1,0 +1,42 @@
+{
+  "record_id": "RUN-C",
+  "family": "Seer",
+  "linked_work": "Levie2021RadioUNet",
+  "entry": "RadioWNet_c_DPM_Thr2.ipynb",
+  "canonical_url": "https://github.com/RonLevie/RadioUNet",
+  "license": "MIT",
+  "version_or_commit": "36ab70663443af615c37051ce97da14d04925c7a",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Training on maps with or without anchor values",
+  "verification_note": "Notebook names and data dependency checked",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:40Z",
+  "name": "Seer / RadioWNet_c_DPM_Thr2.ipynb",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Training on maps with or without anchor values",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

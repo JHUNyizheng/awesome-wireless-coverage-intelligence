@@ -1,0 +1,44 @@
+{
+  "record_id": "UNI-E",
+  "family": "SpectrumNet",
+  "linked_work": "Jiang2026UniRM",
+  "entry": "CreateDataset.py; calMetrics.py",
+  "canonical_url": "https://github.com/Shirleyue/UniRM",
+  "license": "not established",
+  "version_or_commit": "23d03510b7ae7ef1eeae4195269e2ebf86de0341",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Group split and metric implementation",
+  "verification_note": "Source functions inspected; exact file order for a published run unverified",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:41Z",
+  "name": "UniRM / CreateDataset.py; calMetrics.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "outdoor",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "partial",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Group split and metric implementation",
+  "caveat": "Require the actual point masks and checkpoint for each study",
+  "http_status": 200,
+  "last_human_review": null
+}

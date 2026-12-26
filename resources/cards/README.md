@@ -1,24 +1,35 @@
-# Resource Cards
+# Benchmark families
 
-Each card summarizes a public resource along the survey reproducibility dimensions:
-dataset, code, pretrained models, demos/apps, fixed splits, provenance/license,
-downstream scripts, recommended use, and caveats.
+Select a family for original entry points and component-specific JSON records. These 27 rows group related tasks. A listed family does not establish a successful rerun.
 
-Every representative card records ledger identifiers, conservative availability status, license evidence, version or commit, verification date, and reproduction scope. The [machine-readable ledger](../artifact_availability_ledger.csv) remains authoritative when a card summary and a later audit differ.
+Family | Support | Entries | Check to perform
+---|---|---|---
+[RadioMapSeer and planar derivatives](radiomapseer.md) | Horizontal grid; distinguish simulators and vehicles | 13 | Default RadioUNet city shuffle; other methods have their own protocols
+[Deep completion autoencoders](completion.md) | Simulated power and spectrum | 3 | Figure-specific experiment numbers
+[DeepREM](deeprem.md) | Planar RSRP and serving cell | 3 | One Barranquilla map independently inspected
+[SpectrumNet including RadioLAM and UniRM](spectrumnet.md) | 1.5 / 30 / 200 m for the core benchmark | 7 | 50 per plane versus 50 across three levels
+[UrbanRadio3D](urbanradio3d.md) | Receiver layer and propagation descriptor | 1 | 10 percent conditioning per layer in the version cited
+[3DiRM3200 and R2Net](3dirm3200.md) | Sixteen in-room levels from 0.5 to 2.0 m | 6 | Indoor loader uses layout ranges
+[Grid-free RME](gridfree.md) | Continuous power query | 2 | Inspect fit mode and original coordinates
+[Berlin directional maps](berlin.md) | Aerial images to coverage | 4 | Use the matching split and checkpoint config
+[LACN flights](lacn.md) | 75 / 230 / 400 / 500 m | 1 | Before file; equal-bin descriptive calculation
+[LAIN-Radio3D](lain.md) | Range through 120 m plus additional heights in report | 1 | Six interior and two exterior heights in preprint
+[RadioMapMotion](radiomapmotion.md) | Time sequence of projected maps | 3 | New trajectory and new environment are separate tasks
+[First outdoor path loss challenge](challenge3d.md) | 3D geometry with planar 1.5 m receivers | 3 | Istanbul test uses building pixels in full area divisor
+[BRATLab Radiomap Data](multiband.md) | Five-band urban simulations | 4 | Reused in two-stage correction and in WiFi-Diffusion
+[First indoor path loss challenge](indoorpl.md) | Floor layouts | 2 | Challenge-specific input fields
+[Shanghai aerial transmitters](shanghai.md) | 5.9 GHz case: transmitter at 50-200 m; receiver at 2 m | 1 | Trace transmitter and receiver columns before combining links
+[RF-3DGS](rf3dgs.md) | Directional radio field | 4 | Preserve the split index files and view projection
+[WRF-GS+](wrfgs.md) | Static and dynamic spatial spectra | 3 | Example folder and training-time evaluation
+[Aerial base station placement](airsite.md) | Airborne transmitter serving ground terminals | 3 | Simulation IDs 1003 and 1004 for Figs. 3 and 4
+[Radio3DMix](radio3dmix.md) | 20 height slices at 1 m resolution in the default generator | 3 | Separate a new layout from another realization of the same layout
+[Bayesian collection for 5G maps](active5g.md) | Real and simulated 5G observations in the article | 1 | Evaluate sample selection under a fixed initial budget
+[PMNet city transfer](pmnet.md) | Urban outdoor path loss on a map | 4 | Distinguish direct prediction from a target-city fit
+[Deep spectrum cartography](deepsc.md) | Two spatial dimensions and a frequency index | 2 | A shared support mask serves two reconstruction routines
+[Spatial loss fields and spectral factors](spatialspectral.md) | Two spatial dimensions and frequency, with optional quantization | 8 | Inspect per-instance fitting and the loss transform
+[Geospatial beam index prediction](beamgeo.md) | A beam index for each receiver pixel | 4 | Apply a chosen checkpoint and configuration to test maps
+[Hybrid fingerprints with layout changes](hdlc.md) | Indoor floors with Wi-Fi and Bluetooth observations | 1 | Examine position and floor labels
+[Measured indoor interpolation and positioning](uji.md) | Office reference grid and off-grid evaluation points | 3 | Compare fingerprint interpolation and k-nearest-neighbor localization
+[UAV links and virtual obstacles](uavsem.md) | Sampled UAV heights and an output plane | 4 | The default 2.5 GHz example uses 50 to 120 m for sampling and targets 50 m
 
-These cards are evidence-navigation aids. They are not endorsements and they do
-not replace the original papers, project pages, licenses, or citation
-instructions.
-
-## Current Cards
-
-- [RadioMapSeer](radiomapseer.md)
-- [DeepREM](deeprem.md)
-- [UrbanRadio3D](urbanradio3d.md)
-- [RadioMapMotion](radiomapmotion.md)
-- [3DiRM3200 / R2Net](3dirm3200.md)
-- [RadioLAM](radiolam.md)
-- [REM-Net+](remnetplus.md)
-- [High-Efficiency Urban 3D GPR Measurement Study](urban_3d_gpr_measurement.md)
-- [CKMImageNet](ckmimagenet.md)
-- [Multi-config Radiomap Dataset](multi_config_radiomap.md)
+[RadioLAM](radiolam.md) · [REM-Net+](remnetplus.md) · [Measured UAV study](urban_3d_gpr_measurement.md)

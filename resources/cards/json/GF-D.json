@@ -1,0 +1,42 @@
+{
+  "record_id": "GF-D",
+  "family": "GridFree",
+  "linked_work": "Chen2025GridFreeRME",
+  "entry": "data/",
+  "canonical_url": "https://github.com/XNChenSRIBD/Grid-Free-Radio-Map-Estimation",
+  "license": "MIT software; data scope unresolved",
+  "version_or_commit": "dd2f5b8b5683db574cf1b263b203e72057b5d8ea",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Simulated and hybrid map inputs",
+  "verification_note": "Data folder; upstream conditions must be checked separately",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:32Z",
+  "name": "GridFree / data/",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Simulated and hybrid map inputs",
+  "caveat": "An off-grid test does not establish height extrapolation",
+  "http_status": 200,
+  "last_human_review": null
+}

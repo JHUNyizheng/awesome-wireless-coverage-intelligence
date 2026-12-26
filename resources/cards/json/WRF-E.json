@@ -1,0 +1,42 @@
+{
+  "record_id": "WRF-E",
+  "family": "WRFGS",
+  "linked_work": "Wen2026WRFGS",
+  "entry": "train.py evaluation loop",
+  "canonical_url": "https://github.com/wenchaozheng/WRF-GSplus",
+  "license": "MIT root; train.py header specifies non-commercial research and evaluation",
+  "version_or_commit": "e564f3184463717ae08660a8b7232c6318c73ca6",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Training-time validation routine",
+  "verification_note": "Test camera L1 and PSNR routine inspected; exact split unverified",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:41Z",
+  "name": "WRFGS / train.py evaluation loop",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "angle"
+  ],
+  "dimensionality": [
+    "dynamic"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Training-time validation routine",
+  "caveat": "Small check set; review module notices and do not infer full experiments",
+  "http_status": 200,
+  "last_human_review": null
+}

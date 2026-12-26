@@ -1,0 +1,42 @@
+{
+  "record_id": "UJI-D",
+  "family": "UJI",
+  "linked_work": "Bravenec2023InterpolationIndoorPositioning",
+  "entry": "UJI_REM_Interpolation.zip; Data_Scenarios",
+  "canonical_url": "https://zenodo.org/records/7193602",
+  "license": "CC BY 4.0",
+  "version_or_commit": "10.5281/zenodo.7193602",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Processed indoor reference and evaluation positions",
+  "verification_note": "14 training and evaluation scenarios; consult only the processed signal records for positioning",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:26Z",
+  "name": "UJI / UJI_REM_Interpolation.zip; Data_Scenarios",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS"
+  ],
+  "dimensionality": [
+    "2D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Processed indoor reference and evaluation positions",
+  "caveat": "Do not derive an unseen-floor test from the indoor scenario partitions",
+  "http_status": 200,
+  "last_human_review": null
+}

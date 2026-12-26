@@ -1,0 +1,43 @@
+{
+  "record_id": "UNN-A",
+  "family": "SpatialSpectral",
+  "linked_work": "Timilsina2025DomainFactoredUDP",
+  "entry": "demo_UNN.ipynb",
+  "canonical_url": "https://github.com/XiaoFuLab/Radio-Map-Estimation-Untrained-Neural-Network",
+  "license": "no project grant identified",
+  "version_or_commit": "ba40199033d504ff23732574107e0e0323c68ba3",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Local notebook for instance-specific tensor recovery",
+  "verification_note": "Set the input path to the sample folder before use; default filename alone names no full split",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T10:25:27Z",
+  "name": "UNN / demo_UNN.ipynb",
+  "resource_type": [
+    "demo"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum",
+    "REM"
+  ],
+  "dimensionality": [
+    "2D",
+    "multiband"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "linked",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Local notebook for instance-specific tensor recovery",
+  "caveat": "Shared simulator and compatible tasks do not imply identical input files or a common checkpoint",
+  "http_status": 200,
+  "last_human_review": null
+}

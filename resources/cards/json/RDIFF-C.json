@@ -1,0 +1,42 @@
+{
+  "record_id": "RDIFF-C",
+  "family": "Seer",
+  "linked_work": "Wang2024RadioDiff",
+  "entry": "sample_cond_ldm.py",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioDiff",
+  "license": "repository grant; retain notice",
+  "version_or_commit": "ee7c4c380037dd6aa30ab675d099b6f62199d3d5",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Planar diffusion training and evaluation",
+  "verification_note": "Source grant covers software; no grant inferred for weights",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:37Z",
+  "name": "Seer / sample_cond_ldm.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Planar diffusion training and evaluation",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

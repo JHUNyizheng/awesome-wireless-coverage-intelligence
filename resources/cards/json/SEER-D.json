@@ -1,0 +1,42 @@
+{
+  "record_id": "SEER-D",
+  "family": "Seer",
+  "linked_work": "Yapar2022RadioMapSeer",
+  "entry": "Original 3 GB link",
+  "canonical_url": "https://radiomapseer.github.io/",
+  "license": "CC BY 4.0 on project page",
+  "version_or_commit": "original public collection; unversioned site",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Original urban path loss maps",
+  "verification_note": "Original Drive archive linked; separate DataPort extensions have separate records",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:38Z",
+  "name": "Seer / Original 3 GB link",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "preprint",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Original urban path loss maps",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

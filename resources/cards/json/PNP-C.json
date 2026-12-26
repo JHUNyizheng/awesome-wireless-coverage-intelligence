@@ -1,0 +1,42 @@
+{
+  "record_id": "PNP-C",
+  "family": "Seer",
+  "linked_work": "Xu2026PnPRME",
+  "entry": "f_alg/",
+  "canonical_url": "https://github.com/xumaomao94/LaPnP",
+  "license": "check third-party denoisers separately",
+  "version_or_commit": "b1d9de338f2585500879e81272e314bdda3a569c",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "MATLAB routines for latent plug-and-play",
+  "verification_note": "Python model dependency for DRUnet mode",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:34Z",
+  "name": "Seer / f_alg/",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "MATLAB routines for latent plug-and-play",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

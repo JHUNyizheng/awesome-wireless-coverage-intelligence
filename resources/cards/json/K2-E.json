@@ -1,0 +1,42 @@
+{
+  "record_id": "K2-E",
+  "family": "Seer",
+  "linked_work": "Wang2026RadioDiffK2",
+  "entry": "sample_cond_ldm.py",
+  "canonical_url": "https://github.com/UNIC-Lab/RadioDiff-k",
+  "license": "Apache badge; no root LICENSE in the pinned Git tree",
+  "version_or_commit": "520fa510b14c0837bc55f69375f8f2563f1b2f81",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Sampling routine with error functions",
+  "verification_note": "Check configuration and target scaling before comparison",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:40Z",
+  "name": "Seer / sample_cond_ldm.py",
+  "resource_type": [
+    "evaluation-protocol"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "2D",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "partial"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Sampling routine with error functions",
+  "caveat": "A mixed family of consumers; one method's model cannot complete another method's release",
+  "http_status": 200,
+  "last_human_review": null
+}

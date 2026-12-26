@@ -1,0 +1,42 @@
+{
+  "record_id": "R2-MI",
+  "family": "R2Net",
+  "linked_work": "Rao2026R2Net",
+  "entry": "R2Net-In (README)",
+  "canonical_url": "https://github.com/lighttime2023/3DiRM3200",
+  "license": "author request",
+  "version_or_commit": "5a494e7fac76576116a8120cb648ce47c9d9ef24",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Indoor checkpoint",
+  "verification_note": "Authors request contact; no checkpoint obtained",
+  "access": "contact",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:32:30Z",
+  "name": "R2Net / R2Net-In (README)",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "pathloss"
+  ],
+  "dimensionality": [
+    "volumetric-3D",
+    "indoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "request-based",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Indoor checkpoint",
+  "caveat": "The directly listed lite state serves a different outdoor task",
+  "http_status": 200,
+  "last_human_review": null
+}

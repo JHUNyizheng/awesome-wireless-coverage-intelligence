@@ -1,0 +1,43 @@
+{
+  "record_id": "BRAT-C",
+  "family": "BRATLab",
+  "linked_work": "Zhang2024RadiomapInpainting",
+  "entry": "Simulation",
+  "canonical_url": "https://github.com/BRATLab-UCD/Radiomap-Data",
+  "license": "MIT for project code; proprietary solver excluded",
+  "version_or_commit": "14c8de74723fe631e65f5262a026a863eea25e81",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Simulation interface for the radiomap data",
+  "verification_note": "Dataset README cites the inpainting article; simulation requires separately licensed WinProp; not the inpainting model",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:40Z",
+  "name": "BRATLab / Simulation",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "multiband",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Simulation interface for the radiomap data",
+  "caveat": "The exact preprocessing, chosen bands and subsets need separate confirmation",
+  "http_status": 200,
+  "last_human_review": null
+}

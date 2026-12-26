@@ -1,0 +1,43 @@
+{
+  "record_id": "BRAT-D",
+  "family": "BRATLab",
+  "linked_work": "Wang2025TwoStageSparseRME",
+  "entry": "Coarse Resolution",
+  "canonical_url": "https://github.com/BRATLab-UCD/Radiomap-Data",
+  "license": "MIT repository; terms for external archive not established",
+  "version_or_commit": "14c8de74723fe631e65f5262a026a863eea25e81",
+  "last_verified": "2026-12-23",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Five-band simulated training inputs",
+  "verification_note": "Linked from paper only as reused data; adjusted training subsets separate",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-23T08:40:40Z",
+  "name": "BRATLab / Coarse Resolution",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSS",
+    "REM"
+  ],
+  "dimensionality": [
+    "multiband",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "unknown",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "unclear-license",
+  "recommended_use": "Five-band simulated training inputs",
+  "caveat": "The exact preprocessing, chosen bands and subsets need separate confirmation",
+  "http_status": 200,
+  "last_human_review": null
+}
