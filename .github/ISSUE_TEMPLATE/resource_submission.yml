@@ -1,5 +1,5 @@
 name: Resource submission
-description: Suggest a dataset, codebase, pretrained model, demo, tutorial, or index for the WCI resource list.
+description: Suggest a dataset, codebase, pretrained model, demo, tutorial, or index for the radio map estimation index.
 title: "[Resource]: "
 labels: ["resource", "triage"]
 body:
