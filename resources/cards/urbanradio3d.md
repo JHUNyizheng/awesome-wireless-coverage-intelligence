@@ -1,30 +1,21 @@
 # UrbanRadio3D
 
-| Field | Value |
-|---|---|
-| URL | https://github.com/UNIC-Lab/UrbanRadio3D |
-| Publication category | Published 3D benchmark |
-| Resource type | Dataset; benchmark |
-| Map target | 3D urban pathloss/radio maps |
-| Dimensionality | Volumetric 3D; 3D-by-3D urban coverage |
-| Artifact support | Dataset folders, recommended splits, MIT license, cloud links, and RadioDiff-family code linkage |
-| Ledger record IDs | `UR3D-DATA`; `UR3D-SPLIT`; related code/model: `RDIFF-CODE`, `RDIFF-MODEL` |
-| Availability status | Dataset and split `open`; code `unclear-license`; weights `restricted` |
-| License / version | MIT dataset; repository release and recommended splits |
-| Last verified | 2026-07-18 |
-| Reproduction scope | Volumetric maps, train/test partition, training, and checkpoint-assisted inference |
-| Recommended use | 3D urban radio-map generation and RadioDiff-3D style benchmarking |
-| Caveat | Simulator-backed volumetric evidence should not be read as real low-altitude measurement transfer without additional validation. |
+[Browse families](README.md) · [Status definitions](../open_artifact_taxonomy.md)
 
-## Protocol Checks
+**Receiver support.** Receiver layer and propagation descriptor.
 
-- Dataset version and cloud-link availability.
-- City/environment split.
-- Receiver-height convention.
-- Whether 3D descriptors are input, output, or both.
-- Whether evaluation is reconstruction-only or paired with a communication task.
+**Group by.** Scene and transmitter.
 
-## Survey Interpretation
+**Test.** 10 percent conditioning per layer in the version cited.
 
-UrbanRadio3D supports the transition from 2D prediction to 3D map construction.
-Uncertainty, freshness, and downstream control still require explicit evaluation.
+**Limit.** Full archive requires a questionnaire; verify parent grouping.
+
+Source | Component | Study | Entry | Status | Terms | Revision | Detail
+---|---|---|---|---|---|---|---
+[UR-D](https://github.com/UNIC-Lab/UrbanRadio3D) | dataset | [Wang2025RadioDiff3D](https://doi.org/10.1109/TNSE.2025.3590545) | README Dataset Description | restricted | MIT repository; external files unconfirmed | 4ef0e3b753 | [JSON](json/UR-D.json)
+
+## What the records establish
+
+**UR-D** (questionnaire). Full urban volumetric dataset. Public demonstration folders; questionnaire required for extraction code to full archives.
+
+Dates are UTC. Source inspection: 2026-12-23. The JSON entries record human-review dates separately. No paper score has been replayed.

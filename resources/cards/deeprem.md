@@ -1,30 +1,27 @@
 # DeepREM
 
-| Field | Value |
-|---|---|
-| URL | https://zenodo.org/records/7839447 |
-| Publication category | Published resource |
-| Resource type | Dataset; trained models; demo/app |
-| Map target | Sparse-measurement RSRP REM |
-| Dimensionality | 2D urban REM |
-| Artifact support | Dataset, trained-model support, and app/demo signals are visible through the Zenodo/OpenAIRE-linked resource |
-| Ledger record IDs | `DREM-DATA`; `DREM-MODEL`; `DREM-DEMO` |
-| Availability status | `unclear-license` |
-| License / version | Canonical record check required; Zenodo record |
-| Last verified | 2026-07-18 |
-| Reproduction scope | Sparse REM data, baseline inference, and interactive inspection |
-| Recommended use | Sparse-measurement REM reconstruction and artifact-maturity comparison |
-| Caveat | Protocol comparability depends on the measurement sparsity, area split, and baseline configuration. |
+[Browse families](README.md) · [Status definitions](../open_artifact_taxonomy.md)
 
-## Protocol Checks
+**Receiver support.** Planar RSRP and serving cell.
 
-- Measurement sparsity and mask pattern.
-- Cross-area or in-area split.
-- Baseline configuration and metric implementation.
-- Whether trained models are used directly or retrained.
+**Group by.** City and map.
 
-## Survey Interpretation
+**Test.** One Barranquilla map independently inspected.
 
-DeepREM is one of the stronger examples of multi-dimensional artifact support in
-this domain. It is useful for demonstrating why dataset, model, and demo support
-should be audited separately.
+**Limit.** The local application is not an exact published test pipeline.
+
+Source | Component | Study | Entry | Status | Terms | Revision | Detail
+---|---|---|---|---|---|---|---
+[DREM-A](https://gitlab.com/andreajohanacv/deeprem) | demo | [ChavesVillota2023DeepREM](https://doi.org/10.1109/ACCESS.2023.3277248) | DLTestmain2.py | unclear-license | not established for GitLab files | 8b960e24c6 | [JSON](json/DREM-A.json)
+[DREM-D](https://zenodo.org/records/7839447) | dataset | [ChavesVillota2023DeepREM](https://doi.org/10.1109/ACCESS.2023.3277248) | TestRSRPDataset.zip | open | CC BY 4.0 | 10.5281/zenodo.7839447 | [JSON](json/DREM-D.json)
+[DREM-M](https://gitlab.com/andreajohanacv/deeprem) | model | [ChavesVillota2023DeepREM](https://doi.org/10.1109/ACCESS.2023.3277248) | Models/*.h5 | unclear-license | not established for GitLab files | 8b960e24c6 | [JSON](json/DREM-M.json)
+
+## What the records establish
+
+**DREM-A** (public listing). Local Streamlit application. Entry point and requirements listed; not a verified live service.
+
+**DREM-D** (public archive read). Simulated urban RSRP and serving-cell labels. Test archive MD5 verified; first Barranquilla field read; source model scores not replayed.
+
+**DREM-M** (public listing). Four model files for two targets. Models directory listed; no weight loaded.
+
+Dates are UTC. Source inspection: 2026-12-23. The JSON entries record human-review dates separately. No paper score has been replayed.
