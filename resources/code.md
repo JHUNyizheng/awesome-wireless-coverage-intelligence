@@ -1,28 +1,37 @@
-# Code Repositories / 代码仓库
+# Code (29)
 
-| Resource | Code support | Typical use | Caveat |
-|---|---|---|---|
-| RadioUNet | Strong notebooks and workflows | 2D pathloss prediction over RadioMapSeer-style data | No standalone checkpoint package observed |
-| DeepMIMO | Strong Python package and scenario tooling | Standardized ray-tracing channel data generation | Dataset/toolchain rather than one WCI model |
-| RadioDiff | Training/inference scripts and model-family links | Diffusion-based radio-map generation | Pretrained weights appear request-based rather than open download |
-| RadioMapMotion | Dataset code, split protocol, train/test scripts | Dynamic radio-map forecasting | No public pretrained checkpoint observed in audit |
-| 3DiRM3200 / R2Net | Dataset and code notebooks | Height-aware indoor 3D RME | Some weights are public; others require author contact |
-| Grid-Free Radio Map Estimation | Public artifact unavailable in the 2026-06-06 link audit | Grid-free RME literature pointer | Previously recorded repository returned 404; do not count as open-code support until a replacement is verified |
-| Environment_Aware_Communications | MATLAB/Python examples and ray-tracing data | CKM tutorial-lineage examples | Example-oriented, not a complete benchmark package |
-| Channel-Knowledge-Map- | MATLAB simulation scripts | CKM spatial prediction simulations | Documentation and provenance are weak |
-| Awesome-Radio-Map-Categorized | Public index unavailable in the 2026-06-06 link audit | Discovery pointer | Previously recorded repository returned 404; not a reproduction package |
+[Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
-## Minimum Reproduction Checklist
+Click the ID for the upstream entry, the family for its context and JSON for the version, review record and limits.
 
-- Exact commit hash
-- Environment file or dependency versions
-- Dataset version and host
-- Train/validation/test split
-- Sampling mask generation rule
-- Preprocessing and normalization
-- Expected metric range
-- Hardware/runtime notes
-
-## 中文提示
-
-如果一个仓库只提供示例代码，不能自动视为完整复现包。完整复现至少需要数据版本、固定划分、预处理流程、训练和测试脚本、环境依赖以及预期指标范围。若公开链接在发布前审计中不可达，应降级为文献线索，而不是作为数据集、代码或模型开源证据。
+Source | Family | Entry | Status | Terms | Scope | Detail
+---|---|---|---|---|---|---
+[RUN-C](https://github.com/RonLevie/RadioUNet) | [Seer](cards/radiomapseer.md) | RadioWNet_c_DPM_Thr2.ipynb | open | MIT | Training on maps with or without anchor values | [JSON](cards/json/RUN-C.json)
+[RDIFF-C](https://github.com/UNIC-Lab/RadioDiff) | [Seer](cards/radiomapseer.md) | sample_cond_ldm.py | open | repository grant; retain notice | Planar diffusion training and evaluation | [JSON](cards/json/RDIFF-C.json)
+[DAE-C](https://github.com/fachu000/deep-autoencoders-cartography) | [DeepAE](cards/completion.md) | python/run_experiment.py | unclear-license | not established | Experiment runner | [JSON](cards/json/DAE-C.json)
+[RLAM-C](https://github.com/liuzhiyuan-pku/RadioLAM) | [SpectrumNet](cards/spectrumnet.md) | muti_train_gen.py | unclear-license | not established | Expert and router training | [JSON](cards/json/RLAM-C.json)
+[UNI-C](https://github.com/Shirleyue/UniRM) | [SpectrumNet](cards/spectrumnet.md) | prompt_unet_main.py | unclear-license | not established | Pretraining and prompt tuning | [JSON](cards/json/UNI-C.json)
+[R2-C](https://github.com/lighttime2023/3DiRM3200) | [R2Net](cards/3dirm3200.md) | R2Net/R2Net-In.ipynb | unclear-license | not established | Indoor and outdoor notebooks | [JSON](cards/json/R2-C.json)
+[GF-C](https://github.com/XNChenSRIBD/Grid-Free-Radio-Map-Estimation) | [GridFree](cards/gridfree.md) | run.sh | open | MIT | Coordinate-based fitting | [JSON](cards/json/GF-C.json)
+[BER-C](https://github.com/fabja19/RML_v2_img) | [Berlin](cards/berlin.md) | main_cli.py | open | MIT | Image-based path loss prediction | [JSON](cards/json/BER-C.json)
+[RMM-C](https://github.com/UNIC-Lab/RadioMapMotion) | [Motion](cards/radiomapmotion.md) | code/config.yaml | open | MIT | Spatiotemporal prediction | [JSON](cards/json/RMM-C.json)
+[REM-C](https://github.com/YNUniversityCQ/REM-NET) | [Challenge3D](cards/challenge3d.md) | train.py | unclear-license | not established | Planar prediction with building and transmitter heights | [JSON](cards/json/REM-C.json)
+[DUN-C](https://github.com/hnsytq/RadioDUN) | [Seer](cards/radiomapseer.md) | train.sh | unclear-license | not established | Training with carsDPM | [JSON](cards/json/DUN-C.json)
+[PNP-C](https://github.com/xumaomao94/LaPnP) | [Seer](cards/radiomapseer.md) | f_alg/ | unclear-license | check third-party denoisers separately | MATLAB routines for latent plug-and-play | [JSON](cards/json/PNP-C.json)
+[K2-C](https://github.com/UNIC-Lab/RadioDiff-k) | [Seer](cards/radiomapseer.md) | train_cond_ldm.py | unclear-license | Apache badge; no root LICENSE in the pinned Git tree | Diffusion training with propagation features | [JSON](cards/json/K2-C.json)
+[IND-C](https://indoorradiomapchallenge.github.io/dataset.html) | [IndoorPL](cards/indoorpl.md) | Indicative sample code | unclear-license | not established | Preprocessing example only | [JSON](cards/json/IND-C.json)
+[RFG-C](https://github.com/SunLab-UGA/RF-3DGS) | [RF3DGS](cards/rf3dgs.md) | train.py | restricted | Apache-2.0 root; file header specifies non-commercial research and evaluation | Directional reconstruction | [JSON](cards/json/RFG-C.json)
+[WRF-C](https://github.com/wenchaozheng/WRF-GSplus) | [WRFGS](cards/wrfgs.md) | train.py | restricted | MIT root; train.py header specifies non-commercial research and evaluation | Enhanced WRF-GS+ implementation | [JSON](cards/json/WRF-C.json)
+[ABS-C](https://github.com/uiano/ABS_placement_via_propagation_maps) | [AirSite](cards/airsite.md) | run_experiment.py | open | MIT; submodules separate | Airborne transmitter placement simulations | [JSON](cards/json/ABS-C.json)
+[MIX-C](https://github.com/JunshenChenJason/Radio3DMix) | [Mix](cards/radio3dmix.md) | Fitting_Test_Fast.py | unclear-license | no applicable source grant located | Generate synthetic 3D maps from the environment tiles and planar model | [JSON](cards/json/MIX-C.json)
+[PM-C](https://github.com/abman23/pmnet) | [PMNet](cards/pmnet.md) | train.py; train.sh | open | MIT; project software only | Path loss model training and transfer | [JSON](cards/json/PM-C.json)
+[DSC-C](https://github.com/shresthasagar/Deep-SC) | [DeepSC](cards/deepsc.md) | deep_prior/generate_data/generate_slf.m | unclear-license | no project grant identified | Spatial loss generator and learned priors | [JSON](cards/json/DSC-C.json)
+[QC-C](https://github.com/XiaoFuLab/Quantized-Radio-Map-Estimation-BTD-and-DGM) | [SpatialSpectral](cards/spatialspectral.md) | train_gan.py; quantization_model_log.py | unclear-license | no project grant identified | Quantized observations with tensor or generator priors | [JSON](cards/json/QC-C.json)
+[UNN-C](https://github.com/XiaoFuLab/Radio-Map-Estimation-Untrained-Neural-Network) | [SpatialSpectral](cards/spatialspectral.md) | network.py; CostFunction.py | unclear-license | no project grant identified | Fit an untrained decoder for one observation pattern | [JSON](cards/json/UNN-C.json)
+[SLF-C](https://github.com/XiaoFuLab/Radio-map-simulator) | [SpatialSpectral](cards/spatialspectral.md) | generate_radio_map.py | unclear-license | no project grant identified | Generate fresh synthetic spatial loss fields and spectra | [JSON](cards/json/SLF-C.json)
+[DAT-C](https://github.com/AkonLau/DAT-Unet) | [SpectrumNet](cards/spectrumnet.md) | main.py; scripts-datUnet-PP5D | open | MIT; repository-authored code | Train on sparse planar maps or transmitter and scene inputs | [JSON](cards/json/DAT-C.json)
+[BRAT-C](https://github.com/BRATLab-UCD/Radiomap-Data) | [BRATLab](cards/multiband.md) | Simulation | open | MIT for project code; proprietary solver excluded | Simulation interface for the radiomap data | [JSON](cards/json/BRAT-C.json)
+[WIFI-C](https://github.com/liuzhiyuan-pku/WiFi-Diffusion) | [BRATLab](cards/multiband.md) | train.py; dataset.py | unclear-license | no project grant identified | Simulated planar power-map completion | [JSON](cards/json/WIFI-C.json)
+[UJI-C](https://gitlab.com/tbravenec/rminterpolations) | [UJI](cards/uji.md) | Data_Analysis/data_helper.py | open | CC0 option in project LICENSE; authored analysis only | Read processed maps and examine derived features | [JSON](cards/json/UJI-C.json)
+[BEAM-C](https://github.com/fabja19/beam_index_prediction) | [BeamGeo](cards/beamgeo.md) | main_cli.py; conda_env | open | MIT for project code | Beam-index prediction from image or geographic inputs | [JSON](cards/json/BEAM-C.json)
+[SEM-C](https://github.com/6wj/radiomap-uav) | [UAVSem](cards/uavsem.md) | generateData.m; Sub | unclear-license | MIT named in README; linked LICENSE absent at pinned revision | Learn virtual obstacles from link samples | [JSON](cards/json/SEM-C.json)

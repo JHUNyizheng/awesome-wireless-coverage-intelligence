@@ -1,0 +1,109 @@
+record_id,key,relationship,evidence
+SEER-D,Yapar2022RadioMapSeer,primary association,Original Drive archive linked; separate DataPort extensions have separate records
+RUN-C,Levie2021RadioUNet,primary association,Notebook names and data dependency checked
+RUN-E,Levie2021RadioUNet,primary association,Default seed 42; map split differs from a receiver-height holdout
+RDIFF-C,Wang2024RadioDiff,primary association,Source grant covers software; no grant inferred for weights
+RDIFF-M,Wang2024RadioDiff,primary association,Pretrained weight requires contact; not the volumetric model
+DAE-C,DeepAE,primary association,GSim is a separate dependency
+DAE-D,DeepAE,primary association,Archive listed and file endpoint checked; no redistribution inferred
+DAE-E,DeepAE,primary association,Experiment IDs and methods cross-reference paper figures
+DREM-D,ChavesVillota2023DeepREM,primary association,Test archive MD5 verified; first Barranquilla field read; source model scores not replayed
+DREM-M,ChavesVillota2023DeepREM,primary association,Models directory listed; no weight loaded
+DREM-A,ChavesVillota2023DeepREM,primary association,Entry point and requirements listed; not a verified live service
+SNET-D,Zhang2024SpectrumNet,primary association,Full collection linked separately; investigate exact version before replay
+RLAM-C,Liu2026RadioLAM,primary association,Depends on external SpectrumNet material and configured checkpoints
+RLAM-E,Liu2026RadioLAM,primary association,"Mixed array: 50 free cells across layers, fast=True bypasses point cloud; selection uses sparse support, final MSE uses full outputs; paper masks unverified"
+UNI-C,Jiang2026UniRM,primary association,Two stages and external data; no weights inferred
+UNI-E,Jiang2026UniRM,primary association,Source functions inspected; exact file order for a published run unverified
+UR-D,Wang2025RadioDiff3D,primary association,Public demonstration folders; questionnaire required for extraction code to full archives
+R2-D,Rao2026R2Net,primary association,Layout archives and split packages listed; no external redistribution assumed
+R2-C,Rao2026R2Net,primary association,Code and loader descriptions differ by target
+R2-ML,Rao2026R2Net,primary association,Public file endpoint responded; no model loaded
+R2-MI,Rao2026R2Net,primary association,Authors request contact; no checkpoint obtained
+R2-MO,Rao2026R2Net,primary association,Authors request contact; no checkpoint obtained
+R2-E,Rao2026R2Net,primary association,Layout ranges 1-160 / 161-180 / 181-200; 16 levels per configuration
+GF-D,Chen2025GridFreeRME,primary association,Data folder; upstream conditions must be checked separately
+GF-C,Chen2025GridFreeRME,primary association,Two runner modes identified; not evidence of vertical extrapolation
+BER-D,Jaensch2026Aerial,primary association,Version record and archive manifest inspected
+BER-M,Jaensch2026Aerial,primary association,Archive exists; individual configuration coverage unconfirmed
+BER-C,Jaensch2026Aerial,primary association,Environment file and CLI listed
+BER-E,Jaensch2026Aerial,primary association,Requires chosen checkpoint and matching data configuration
+LACN-D,LACN,primary association,Before.csv accessed and hashed; redistribution requires separate permission
+LAIN-D,BDFlow,primary association,Naming convention and external links; extra 150 and 200 m simulations unverified
+RMM-D,Cheng2026RadioMapMotion,primary association,Linked Drive parts; external archive terms not inferred
+RMM-C,Cheng2026RadioMapMotion,primary association,Configuration and entry points identified
+RMM-E,Cheng2026RadioMapMotion,primary association,README lists identifiers; test scripts distinct; no altitude test inferred
+CONT-D,Yapar2024PathlossChallengeOverview,primary association,Organizer links DataPort and alternative mirror; Istanbul evaluation data are separate
+REM-C,Chen2026REMNetPlus,primary association,Separate settings for additional propagation channel
+REM-E,Chen2026REMNetPlus,primary association,Expects a local Deep_AE.pt; loss aggregates over channel axis then averages; check shape
+DUN-C,Chen2026RadioDUN,primary association,Implementation linked on paper page 1
+DUN-E,Chen2026RadioDUN,primary association,User-supplied checkpoint and test settings; seed and metric calls present
+DUN-M,Chen2026RadioDUN,primary association,Access instructions in README; files and terms not verified
+PNP-C,Xu2026PnPRME,primary association,Python model dependency for DRUnet mode
+PNP-A,Xu2026PnPRME,primary association,Four experiment types available; no hosted service inferred
+PNP-E,Xu2026PnPRME,primary association,5 percent setting and full-array relative squared error in example
+BRAT-D,Wang2025TwoStageSparseRME,explicit reuse,Linked from paper only as reused data; adjusted training subsets separate
+K2-C,Wang2026RadioDiffK2,primary association,Training configs for several simulator settings
+K2-E,Wang2026RadioDiffK2,primary association,Check configuration and target scaling before comparison
+IND-D,IndoorChallenge,primary association,Organizer provides multiple entry points; exact data terms not inferred
+IND-C,IndoorChallenge,primary association,Linked reading and resizing example; not a predictor or official scorer
+A2G-D,Chen2024DiffractionScattering,primary association,5.9 GHz case varies aerial transmitter altitude 50-200 m; receivers fixed at 2 m
+RFG-C,Zhang2026RF3DGS,primary association,Training instructions include pinned dependencies
+RFG-D,Zhang2026RF3DGS,primary association,Readme lists geometry and spectra; do not assume the repository grant applies
+RFG-M,Zhang2026RF3DGS,primary association,Stage-specific checkpoints listed; contents not loaded
+RFG-E,Zhang2026RF3DGS,primary association,Metric script and prescribed index format found; radio-specific score not replayed
+WRF-C,Wen2026WRFGS,primary association,Paper DOI in README; environment file supplied
+WRF-D,Wen2026WRFGS,primary association,Author distinguishes example from further datasets
+WRF-E,Wen2026WRFGS,primary association,Test camera L1 and PSNR routine inspected; exact split unverified
+ABS-C,Romero2024AerialBSRadioMaps,primary association,Requires GSim submodule and compiled grid utilities
+ABS-E,Romero2024AerialBSRadioMaps,primary association,README figure mapping agrees with experiment functions 1003 and 1004
+ABS-D,Romero2024AerialBSRadioMaps,primary association,Data path identified only; verify required channel files and terms
+MIX-D,RadioGen3D,primary association,Two example raster paths responded. The full synthetic radio array must be generated separately.
+MIX-C,RadioGen3D,primary association,Default seed 6. An existing CSV can supply transmitter locations. Requirements name packages without fixed versions.
+MIX-M,RadioGen3D,primary association,Two Git LFS pointer entries; wrapper defaults to SecondU. Neither payload nor a trained 3D predictor was verified.
+A5G-D,Polyzos2024BayesianActiveRME,primary association,README names the paper and links the folder; contents and partitions not confirmed
+PM-D,Lee2024ScalablePathlossMap,primary association,"USC, UCLA, Boston, upgraded USC and rural links; deployment and version vary"
+PM-C,Lee2024ScalablePathlossMap,primary association,README identifies the TWC article as well as follow-up studies
+PM-E,Lee2024ScalablePathlossMap,primary association,RMSE call and configuration-dependent test loader; script requires CUDA and compatible utilities
+PM-M,Lee2024ScalablePathlossMap,primary association,Five entries refer to different scale factors or cities; no published run matched
+DSC-C,DeepTensor,primary association,Generator and external Tensorlab requirement identified
+DSC-A,DeepTensor,primary association,MATLAB demo uses a random tenth of positions and displays one frequency slice; no fixed score replay
+QC-C,Timilsina2024QuantizedRME,primary association,Training and inference dimensions differ; separate a new fit from a supplied state
+QC-A,Timilsina2024QuantizedRME,primary association,The README explicitly excludes large MAT files and model states; a path string is not a weight release
+QC-E,Timilsina2024QuantizedRME,primary association,The notebook invokes NMSE_LOG; retain the quantizer and input file for a comparison
+UNN-C,Timilsina2025DomainFactoredUDP,primary association,Check adapted decoder dependencies separately
+UNN-A,Timilsina2025DomainFactoredUDP,primary association,Set the input path to the sample folder before use; default filename alone names no full split
+UNN-D,Timilsina2025DomainFactoredUDP,primary association,The single demonstration case is not a collection of independent test sites
+UNN-E,Timilsina2025DomainFactoredUDP,primary association,The notebook calls compute_ssim for a supplied example; aggregation across trials not established
+SLF-C,Timilsina2024QuantizedRME,primary association,Both project READMEs link this tool; the third index represents frequency
+DAT-C,Liu2026DeformableAttentionRME,primary association,Implementation cites the exact DOI and includes requirements; external datasets have separate terms
+DAT-E,Liu2026DeformableAttentionRME,primary association,The h2 branch requests index 2 for training and test; archive exact file lists from each shuffle
+BRAT-C,Zhang2024RadiomapInpainting,release attribution,Dataset README cites the inpainting article; simulation requires separately licensed WinProp; not the inpainting model
+WIFI-C,Liu2025WiFiDiffusion,primary association,The implementation cites the JSAC DOI and explains crop filtering and data dependencies
+WIFI-E,Liu2025WiFiDiffusion,primary association,"MSE, RMSE and NMSE functions are present; exact retained crops and states are required"
+HDLC-D,HDLC,primary association,The Data article links the named version; use floor labels to check positioning decisions
+UJI-D,Bravenec2023InterpolationIndoorPositioning,primary association,14 training and evaluation scenarios; consult only the processed signal records for positioning
+UJI-C,Bravenec2023InterpolationIndoorPositioning,primary association,Analysis scripts linked to the interpolation article; unrelated utilities excluded
+UJI-E,Bravenec2023InterpolationIndoorPositioning,primary association,README describes mean and median error comparisons; preserve the original scenario pairing
+BEAM-D,Jaensch2026BeamIndexMap,primary association,The record cites the beam paper and gives channel tensors plus scene files; separate from directional path-loss maps
+BEAM-M,Jaensch2026BeamIndexMap,primary association,Archive manifest names model_ckpt.zip; the text uses a longer filename; weights not loaded
+BEAM-C,Jaensch2026BeamIndexMap,primary association,"DOI, environment and training configuration are listed"
+BEAM-E,Jaensch2026BeamIndexMap,primary association,"Keep test, prediction, and fit commands distinct; select matching codebook and environment"
+SEM-D,Liu2023UAVSemantics,primary association,Paper footnote 4 points to this release; main_b.m selects 2.5 GHz; distinct from the 5.9 GHz archive
+SEM-C,Liu2023UAVSemantics,primary association,The original project title differs from the paper title; author version links this repository directly
+SEM-A,Liu2023UAVSemantics,primary association,Local entry points for two settings; no hosted endpoint or tested execution
+SEM-E,Liu2023UAVSemantics,primary association,Samples at 50 through 120 m include the 50 m query level; inspect the realized sampling indices
+A2G-D,Blockage,release attribution,Dataset README requests citation of this article; individual experiment version unconfirmed
+A2G-D,Liu2023UAVSemantics,release attribution,Dataset README requests citation of this article; individual experiment version unconfirmed
+CONT-D,FirstChallenge,organizer companion,Earlier report on the same challenge; not another independent result
+CONT-D,Chen2026REMNetPlus,input dependency,Repository README refers to the extended RadioMapSeer data
+SNET-D,Liu2026RadioLAM,input dependency,README links to the SpectrumNet release; uses a three-level sampling budget
+SNET-D,Jiang2026UniRM,input dependency,README names SpectrumNet as training and evaluation source
+LACN-D,Traj3D,reported reuse,Preprint v1 section 4.5; source release and rotation-level matches not verified
+UR-D,Traj3D,reported reuse,Preprint v1 section 4.5 initialization
+SEER-D,Levie2021RadioUNet,input dependency,RadioUNet project directs readers to the original maps
+BRAT-D,Zhang2024RadiomapInpainting,release attribution,The BRATLab data README requests citation of the inpainting article
+BRAT-D,Liu2025WiFiDiffusion,reported reuse,Author version of WiFi-Diffusion selects the 5750 MHz subset and applies crop filtering
+SNET-D,Liu2026DeformableAttentionRME,input dependency,DAT-Unet README and loader refer to the original SpectrumNet or FDRadiomap collection
+SEER-D,Liu2026DeformableAttentionRME,input dependency,DAT-Unet also provides a branch for RadioMapSeer; this branch has a different loader
+SLF-C,Timilsina2025DomainFactoredUDP,input dependency,The untrained decoder project lists the same simulator as an option to generate fresh radio maps

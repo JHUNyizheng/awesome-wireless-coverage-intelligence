@@ -1,0 +1,78 @@
+source,locator,task,method,condition,axis,metric,units,score,protocol_id,used_in
+Zhang2024SpectrumNet,Table V p.894,per-height,UNet,50 samples,1.5,RMSE,normalized,0.120,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,UNet,50 samples,30,RMSE,normalized,0.083,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,UNet,50 samples,200,RMSE,normalized,0.047,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,CBAM,50 samples,1.5,RMSE,normalized,0.117,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,CBAM,50 samples,30,RMSE,normalized,0.080,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,CBAM,50 samples,200,RMSE,normalized,0.043,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Swin-UNet,50 samples,1.5,RMSE,normalized,0.107,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Swin-UNet,50 samples,30,RMSE,normalized,0.080,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Swin-UNet,50 samples,200,RMSE,normalized,0.042,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Interpolation,50 samples,1.5,RMSE,normalized,0.161,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Interpolation,50 samples,30,RMSE,normalized,0.101,SN-H,Figure 8a
+Zhang2024SpectrumNet,Table V p.894,per-height,Interpolation,50 samples,200,RMSE,normalized,0.056,SN-H,Figure 8a
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,8,power MAE,dB,3.468,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,28,power MAE,dB,3.293,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,48,power MAE,dB,3.250,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,68,power MAE,dB,2.829,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,88,power MAE,dB,2.711,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,108,power MAE,dB,2.014,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,150,power MAE,dB,2.581,BD,Figure 8b
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,200,power MAE,dB,3.879,BD,Figure 8b
+Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,No samples,0,RMSE,source scale,0.1325,RD3,Table VII
+Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,Per layer,10,RMSE,source scale,0.0481,RD3,Table VII
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,Complete,Mean of route RMSEs,all,RMSE,dB,5.3,TS,Table VII
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,No fine-tuning,Mean of route RMSEs,all,RMSE,dB,6.6,TS,Table VII
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,No pretraining or ADDA,Mean of route RMSEs,all,RMSE,dB,9.5,TS,Table VII
+Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,Completion AE,Three region rotations,pooled,NMSE,dimensionless,0.00671,TR,Table VII
+Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,RadioTraj3D,Three region rotations,pooled,NMSE,dimensionless,0.00553,TR,Table VII
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,Base,none,RMSE,normalized,0.0514,IST,Table VII
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,LoS,none,RMSE,normalized,0.0461,IST,Table VII
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile KL,LoS,none,RMSE,normalized,0.0451,IST,Table VII
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/16 by W/16,none,RMSE,normalized,0.0633,IST,Table VII
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/8 by W/8,none,RMSE,normalized,0.0383,IST,Table VII
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,108,SSIM,unitless,0.9280,BD,Section V-D
+BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,200,SSIM,unitless,0.9447,BD,Section V-D
+Chen2025HighEfficiency3DRM,Table II p.16492,kernel,Scaled RBF with white noise,Urban UAV,none,RMSE,dB,8.2593,GP,Section IV-C
+Chen2025HighEfficiency3DRM,Table II p.16492,kernel,Scaled rational quadratic with white noise,Urban UAV,none,RMSE,dB,8.0131,GP,Section IV-C
+Chen2025HighEfficiency3DRM,Table II p.16492,kernel,Scaled Matern with white noise,Urban UAV,none,RMSE,dB,7.9286,GP,Section IV-C
+Chen2025HighEfficiency3DRM,Table II p.16492,kernel,Scaled Matern without white noise,Urban UAV,none,RMSE,dB,8.0265,GP,Section IV-C
+Rao2026R2Net,Table III,indoor ablation,R2Net-In,Height input,none,RMSE,source scale,0.0395,R2-IN,Section IV-E
+Rao2026R2Net,Table III,indoor ablation,R2Net-In,No height input,none,RMSE,source scale,0.0451,R2-IN,Section IV-E
+Rao2026R2Net,Table VIII,outdoor ablation,R2Net-Out,Height input,none,RMSE,source scale,0.0156,R2-OUT,Section IV-E
+Rao2026R2Net,Table VIII,outdoor ablation,R2Net-Out,No height input,none,RMSE,source scale,0.0167,R2-OUT,Section IV-E
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,No projection or election,30,MSE,source scale,0.0374,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,Projection only,30,MSE,source scale,0.0291,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,Election only,30,MSE,source scale,0.0366,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,Both,30,MSE,source scale,0.0193,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,Both,1.5,MSE,source scale,0.0153,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,dense urban,RadioLAM,Both,200,MSE,source scale,0.0030,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table III p.4407,dense urban,Autoencoder,100 instances,30,MSE,source scale,0.0295,LAM-100,Section V-D
+Liu2026RadioLAM,Table III p.4407,dense urban,3D-UNet,100 instances,30,MSE,source scale,0.0953,LAM-100,Section V-D
+Liu2026RadioLAM,Table III p.4407,dense urban,RadioLAM,100 instances,30,MSE,source scale,0.0193,LAM-100,Section V-D
+Zhang2024SpectrumNet,Table VII p.895,terrain transfer,UNet,Trained on lake,lake,RMSE,normalized,0.060,SN-T,Section V-D
+Zhang2024SpectrumNet,Table VII p.895,terrain transfer,UNet,Trained on lake,dense urban,RMSE,normalized,0.116,SN-T,Section V-D
+Zhang2024SpectrumNet,Table X p.896,band transfer,CBAM,Trained at 150 MHz,150 MHz,RMSE,normalized,0.107,SN-F,Section V-D
+Zhang2024SpectrumNet,Table X p.896,band transfer,CBAM,Trained at 150 MHz,22 GHz,RMSE,normalized,0.096,SN-F,Section V-D
+Zhang2024SpectrumNet,Table X p.896,band transfer,CBAM,Trained at 150 MHz,150 MHz,SSIM,unitless,0.740,SN-F,Section V-D
+Zhang2024SpectrumNet,Table X p.896,band transfer,CBAM,Trained at 150 MHz,22 GHz,SSIM,unitless,0.458,SN-F,Section V-D
+Zhang2024SpectrumNet,Table VIII p.896,terrain transfer,UNet,Trained on dense urban,lake,RMSE,normalized,0.068,SN-T,Section V-D
+Zhang2024SpectrumNet,Table VIII p.896,terrain transfer,UNet,Trained on dense urban,dense urban,RMSE,normalized,0.105,SN-T,Section V-D
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,No projection or election,30,MSE,source scale,0.0316,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,Projection only,30,MSE,source scale,0.0288,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,Election only,30,MSE,source scale,0.0313,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,Both,30,MSE,source scale,0.0182,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,Both,1.5,MSE,source scale,0.0165,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,ordinary urban,RadioLAM,Both,200,MSE,source scale,0.0056,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,No projection or election,30,MSE,source scale,0.0200,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,Projection only,30,MSE,source scale,0.0140,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,Election only,30,MSE,source scale,0.0191,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,Both,30,MSE,source scale,0.0108,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,Both,1.5,MSE,source scale,0.0224,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,suburban,RadioLAM,Both,200,MSE,source scale,0.0013,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,No projection or election,30,MSE,source scale,0.0202,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,Projection only,30,MSE,source scale,0.0155,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,Election only,30,MSE,source scale,0.0173,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,Both,30,MSE,source scale,0.0123,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,Both,1.5,MSE,source scale,0.0249,LAM-ABL,Figure 9
+Liu2026RadioLAM,Table V p.4410,rural,RadioLAM,Both,200,MSE,source scale,0.0019,LAM-ABL,Figure 9

@@ -1,36 +1,19 @@
-# Open-Artifact Taxonomy and Counting Rules
+# Availability policy
 
-Verified baseline: 2026-07-18
+**Access and rights are independent.** A software grant may exclude another file or a dataset linked from the same project. Inspect individual notices. A file-specific restriction takes priority in this index until the scope is clarified.
 
-This repository treats artifact availability as an evidence dimension. It does not use openness as a proxy for technical quality.
+Status | Evidence required
+---|---
+open | A visible grant covers this component within the stated scope. Preserve attribution and all applicable conditions.
+restricted | A request, questionnaire, extraction condition, or limits such as academic use apply. A public landing page can still be present.
+unclear-license | An entry is visible and the terms covering it have not been established. Do not infer permission to redistribute.
+unavailable | A source explicitly states that this particular material is not released. A failed search is insufficient.
+link-broken | A recorded entry no longer resolves after follow-up. A temporary failure is marked REVIEW in the maintenance report.
 
-## Artifact Types
+The snapshot uses the first three states. Unverified publication associations are recorded in the publication table. They are not counted as unavailable materials. Paper records show the DOI and any corresponding arXiv version found; paper redistribution rights were not assessed.
 
-| Type | Evidence recorded |
-|---|---|
-| Paper | Publisher page, DOI, open full text, or author preprint. |
-| Dataset | Canonical download, persistent identifier, license, version, metadata, and fixed split. |
-| Code | Repository, license, environment file, executable entry point, and maintained version or commit. |
-| Model | Weights, configuration, version, license, and inference instructions. |
-| Demo/API | Reachable application or service interface with example inputs and access conditions. |
-| Evaluation protocol | Data split, metric implementation, task script, and reproduction instructions. |
+Each item is counted once by the role it supports in a release. Code and its evaluation procedure can share the same entry page. A request for a second model state is a separate record. Individual tensors do not count as separate models. The six demonstrations identify local entry points. We did not confirm hosted APIs or run the demos.
 
-## Availability States
+**Dates.** Entry checks record a UTC HTTP observation. Last verified is the date of agent-assisted metadata or source inspection. Last human review is blank or null until a person reviews the specific record. None of those observations establishes that software executes or reproduces a score.
 
-- `open`: access, reuse permission, and the cited version are verified.
-- `restricted`: access requires a request, account, agreement, partial release, or another material condition.
-- `unavailable`: the claimed material was not observed at the canonical location.
-- `link-broken`: the recorded canonical link fails after automated and manual checks.
-- `unclear-license`: files are reachable, but reuse or redistribution permission is not explicit.
-
-## Three Denominators
-
-1. **Paper level:** asks whether a selected study has at least one direct public-resource match.
-2. **Artifact level:** counts each distinct dataset, code release, model, demo, protocol, or index record.
-3. **Benchmark level:** assesses whether the material combination supports an end-to-end reproduction under a fixed protocol.
-
-The three units are reported separately. They cannot be merged into one open-source rate. A reachable link also cannot substitute for a license, fixed version, or executable workflow.
-
-## Conservative Verification
-
-Each ledger row records the canonical URL, status, license evidence, version or commit, verification date, reproduction scope, and a short note. Missing information remains explicit. A status change requires a new verification date and an evidence note.
+**Examples.** The LACN record is readable but restricted. The indoor and full outdoor R²Net states require author contact; the listed lightweight state does not validate either. Berlin data and model entries carry a dataset grant, while the software has its own license. See the [component ledger](artifact_availability_ledger.csv).

@@ -1,27 +1,9 @@
 {
-  "generated_at": "2026-07-18 15:52:00 CST",
-  "pass": 9,
-  "review": 1,
-  "open": 0,
-  "strict": false,
-  "repository": "https://github.com/JHUNyizheng/awesome-wireless-coverage-intelligence",
-  "visibility": "public",
-  "default_branch": "main",
-  "initial_commit": "ecc04cc61b01f96fec155107b7de2cccd938a926",
-  "resource_tree_commit": "87163754fa3f8daa1d8b8e1eeaeab006540b1bcb",
-  "workflow_run": "https://github.com/JHUNyizheng/awesome-wireless-coverage-intelligence/actions/runs/29636436306",
-  "workflow_conclusion": "success",
-  "source_bundle_sha256": "35e00f1602e9aa9026d49de95740e3db975258fd1a5e68b155b9764816c1c348",
-  "checks": [
-    {"name": "Public repository", "status": "PASS", "detail": "Public and reachable."},
-    {"name": "Default branch", "status": "PASS", "detail": "main points to the recorded complete resource-tree commit."},
-    {"name": "GitHub Actions", "status": "PASS", "detail": "resource-check #1 completed successfully in 30 seconds."},
-    {"name": "Required publication files", "status": "PASS", "detail": "50 repository files published."},
-    {"name": "Resource structural check", "status": "PASS", "detail": "GitHub Actions accepted the repository structure."},
-    {"name": "Public-link review", "status": "PASS", "detail": "19 of 19 URLs returned HTTP 200 in the release-time audit."},
-    {"name": "Copyright boundary", "status": "PASS", "detail": "No third-party PDFs, datasets, model weights, checkpoints, or full-code mirrors are distributed."},
-    {"name": "Secret/privacy scan", "status": "PASS", "detail": "No secret markers, absolute local paths, reviewer material, or private author intake files were found."},
-    {"name": "Release bundle", "status": "PASS", "detail": "Validated source bundle SHA256 recorded."},
-    {"name": "Final citation metadata", "status": "REVIEW", "detail": "Team-level author name remains until complete manuscript author metadata is approved."}
-  ]
+  "snapshot": "2026-12-23",
+  "scope": "metadata only",
+  "remote_release": "not certified by this file",
+  "checks": "PUBLISHING.md",
+  "machine_report": "resources/link_check_latest.csv",
+  "independent_model_replays": 0,
+  "human_review": "pending"
 }
