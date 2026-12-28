@@ -25,7 +25,7 @@ def documents():
         docs.setdefault(x['url'],'source version')
     return docs
 # A pull request may alter data. Do not turn its URLs into arbitrary network requests.
-allowed={'github.com','gitlab.com','doi.org','api.crossref.org','api.datacite.org','arxiv.org',
+allowed={'aerpaw.org','github.com','gitlab.com','doi.org','api.crossref.org','api.datacite.org','arxiv.org',
          'zenodo.org','indoorradiomapchallenge.github.io','radiomapchallenge.github.io','radiomapseer.github.io',
          'huggingface.co','creativecommons.org','www.github.com','www.arxiv.org'}
 def hostname(url):
@@ -53,7 +53,7 @@ def probe(url,kind,timeout):
         status='REVIEW'
         note=''
         try:
-            req=request.Request(url,headers={'User-Agent':'RadioMapReview/3.0 (academic metadata index; public pages)'})
+            req=request.Request(url,headers={'User-Agent':'RadioMapReview/4.0 (academic metadata index; public pages)'})
             with request.build_opener(Observe()).open(req,timeout=timeout) as resp:
                 resp.read(160)
                 code=resp.status
@@ -64,7 +64,7 @@ def probe(url,kind,timeout):
             code=e.code
             dst=e.headers.get('Location','')
             note='HTTP '+str(code)
-            if host=='doi.org' and code in (301,302,303,307,308) and dst.startswith(('https://','http://')) and dst!=url:
+            if host=='doi.org' and url.startswith('https://doi.org/10.') and code in (301,302,303,307,308) and dst.startswith(('https://','http://')) and dst!=url:
                 status='PASS'
                 note='registered DOI redirect; destination not fetched'
             e.close()

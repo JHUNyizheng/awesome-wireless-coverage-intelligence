@@ -18,7 +18,7 @@ def contents():
         writer.writerow([name,len(data),digest(data)])
     size=len(out)
     out[MAN]=f.getvalue().encode()
-    out[SUM]=(json.dumps(dict(version='0.3.0',scope='text-only companion metadata and original review tools',
+    out[SUM]=(json.dumps(dict(version='0.4.0',scope='text-only companion metadata and original review tools',
             snapshot='2026-12-28',copied_files=size,missing_files=0,
             manifest_sha256=digest(out[MAN]),manifest_excludes=[MAN,SUM]),indent=2)+'\n').encode()
     return out

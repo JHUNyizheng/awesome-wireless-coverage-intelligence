@@ -24,8 +24,8 @@ def flattened(read):
     rows=[]
     for n,r in enumerate(read('reported_values'),start=1):
         k=r['protocol_id'];b=by.get(k,{})
-        level=k in {'SN-H','LAM-ABL','LAM-100','BD','XL-I','XL-R','GZ','CN-35'} or (k=='TR' and r['metric']=='PSNR gain')
-        group='service coverage' if k=='CN-35' else ('relative PSNR gain' if r['metric']=='PSNR gain' else ('SSIM' if r['metric']=='SSIM' else 'prediction error'))
+        level=k in {'SN-H','LAM-ABL','LAM-100','BD','XL-I','XL-R','GZ','MAC','OUT','CN-35'} or (k=='TR' and r['metric']=='PSNR gain')
+        group='service outage' if k=='OUT' else 'service coverage' if k=='CN-35' else ('relative PSNR gain' if r['metric']=='PSNR gain' else ('SSIM' if r['metric']=='SSIM' else 'prediction error'))
         h=r['axis'] if level else ''
         if level:
             assert b['key']==r['source'] and h in b['illustrated_levels_m'].split(';')
@@ -52,11 +52,11 @@ def aggregate(rows):
     for b in BANDS:
         s=[r for r in keep if r['band']==b]
         c=Counter(r['outcome'] for r in s)
-        model=[r for r in s if r['outcome']!='service coverage']
+        model=[r for r in s if not r['outcome'].startswith('service ')]
         works=sorted({r['key']for r in model})
         terms=Counter(r['linked_terms']for r in model)
         out.append(dict(band=b,prediction_error_rows=c['prediction error'],ssim_rows=c['SSIM'],
-           relative_psnr_rows=c['relative PSNR gain'],service_rows=c['service coverage'],estimation_rows=len(model),
+           relative_psnr_rows=c['relative PSNR gain'],service_rows=c['service coverage']+c['service outage'],coverage_rows=c['service coverage'],outage_rows=c['service outage'],estimation_rows=len(model),
            estimation_works=len(works),only_open=terms['open'],only_unclear=terms['unclear-license'],
            only_restricted=terms['restricted'],mixed_terms=terms['mixed'],unmatched=terms['unmatched'],estimation_keys=';'.join(works),
            reported_levels_m=';'.join(sorted({r['height_m']for r in model},key=D))))
@@ -72,15 +72,15 @@ def views(read):
     ev=read('height_evidence')
     md=['# Receiver height: from flight levels to reported errors',
         '[Study by study](height_tests.md) · [Selected experiments](height_evidence.csv) · [All numeric rows](height_results.csv) · [Count table](height_counts.csv) · [Dataset terms](dataset_terms.csv)',
-        'The bands follow the deployment ranges in T/SHV2X 5–2025, Sec. 7.2.3 and Table 8. They serve as reporting intervals, not airspace rules or propagation boundaries. Use local height above ground (AGL) when documented. The ledger preserves simulated, reported, nominal and take-off heights separately. A nominal bin is a reading aid, not proof of local AGL. Only explicitly identified terrestrial reference planes are separated from the lower band. The focal range ends at 600 m.',
+        'The bands follow the deployment ranges in T/SHV2X 5–2025, Sec. 7.2.3 and Table 8. They serve as reporting intervals, not airspace rules or propagation boundaries. Use local height above ground (AGL) when documented. The ledger preserves simulated, reported, nominal, station-relative and take-off heights separately. A nominal bin is a reading aid, not proof of local AGL. Only explicitly identified terrestrial reference planes are separated from the lower band. The focal range ends at 600 m.',
         '## What was reported separately by height?',
-        'Interval | Error | SSIM | PSNR gain | Estimation works | Service coverage',
-        '--- | ---: | ---: | ---: | ---: | ---:']
+        'Interval | Error | SSIM | PSNR gain | Estimation works | Coverage | Outage',
+        '--- | ---: | ---: | ---: | ---: | ---: | ---:']
     for m,n in zip(agg,['Terrestrial reference (1.5 m)','Lower [0, 120) m','Middle [120, 300) m','Upper [300, 600] m']):
-        md.append(' | '.join(map(str,[n,m['prediction_error_rows'],m['ssim_rows'],m['relative_psnr_rows'],m['estimation_works'],m['service_rows']])))
+        md.append(' | '.join(map(str,[n,m['prediction_error_rows'],m['ssim_rows'],m['relative_psnr_rows'],m['estimation_works'],m['coverage_rows'],m['outage_rows']])))
     md+=['','One row is one transcribed value. A study may supply many rows and appear in several intervals. The work counts cannot be summed. The denominator is a selection of comparisons, not all experiments in the cited literature. The paper-level index covers all cited records.',
-        'Of 93 rows, 54 describe height-specific estimation and six give service coverage. The other 33 have no separate height assignment here. The 54 include 51 error values, two SSIM values and one relative PSNR gain. The latter is a preprint comparison at nominal 400 m. It is not an absolute prediction error. The two SSIM rows occur at 108 and 200 m.',
-        'Only SN-H, LAM-ABL, LAM-100, BD, XL-I, XL-R, GZ, CN-35 and the explicit 400 m contrast in TR use a height axis here. For example, the 10 in RD3 denotes a sampling condition, not 10 m.',
+        'Of 100 rows, 56 describe height-specific estimation, six give service coverage and two give simulated outage. The other 36 have no separate height assignment here. The 56 include 53 error values, two SSIM values and one relative PSNR gain. The latter is a preprint comparison at nominal 400 m. It is not an absolute prediction error. The two SSIM rows occur at 108 and 200 m.',
+        'Only SN-H, LAM-ABL, LAM-100, BD, XL-I, XL-R, GZ, MAC, OUT, CN-35 and the explicit 400 m contrast in TR use a height axis here. For example, the 10 in RD3 denotes a sampling condition, not 10 m.',
         '## What did the aircraft or simulator actually sample?',
         'The following examples were selected to contrast acquisition, fitting, evaluation and communication use. Each line is a distinct experiment or source facet. Missing entries are unconfirmed or inapplicable. Numeric level lists in the CSV are selected discrete levels only; ranges appear in the source-support text. A plotted plane does not establish measured support or a separate score.',
         'Experiment | Receiver support | Test information | Query or observation | Limit',
@@ -89,13 +89,13 @@ def views(read):
         link='['+x['experiment']+']('+x['version_url']+')'
         md.append(' | '.join([link,x['source_support'],x['test_information'],x['test_or_query'],x['evidence_limit']]))
     md+=['','See [protocol descriptions](benchmark_performance_disclosure.csv), [components](artifact_availability_ledger.csv) and [the replay guide](../tutorials/reproducibility_protocol.md).']
-    md += ['','## Which materials are linked to those 54 estimation values?', '',
+    md += ['','## Which materials are linked to those 56 estimation values?', '',
            'Interval | Values | All linked terms open | All unclear | All restricted | Mixed terms | No match',
            '--- | ---: | ---: | ---: | ---: | ---: | ---:']
     fields=['estimation_rows','only_open','only_unclear','only_restricted','mixed_terms','unmatched']
     for m in agg:
         md.append(' | '.join([m['band']]+[str(m[f]) for f in fields]))
     md+=[' | '.join(['Total']+[str(sum(m[f] for m in agg))for f in fields]),'',
-         'The join uses the material IDs of each protocol, not every component in a benchmark family. The 39 SpectrumNet and 10 BDFlow values link only to items whose terms are unclear. Four results from Li et al. have no matched material in this index. The 400 m gain links to two restricted datasets. No status implies that a score was independently reproduced. An unmatched record does not rule out another release. Check the original provider for current terms.',
-         '', 'The 54 rows represent five studies. Components and experiments repeat across rows. For example, AIR-IQ has an explicit grant, but the two TransfoREM values here pool test heights and do not contribute to the 54. The complete publication and component counts use separate denominators.']
+         'The join uses the material IDs of each protocol, not every component in a benchmark family. The 39 SpectrumNet and 10 BDFlow values link only to items whose terms are unclear. Four results from Li et al. have no matched material in this index. The two 120 m Macao errors link to data available by request. The 400 m gain links to two restricted datasets. No status implies that a score was independently reproduced. An unmatched record does not rule out another release. Check the original provider for current terms.',
+         '', 'The 56 rows represent six studies. Components and experiments repeat across rows. For example, AIR-IQ has an explicit grant, but the two TransfoREM values here pool test heights and do not contribute to the 56. The 16 signed differences in [Figure 7d](calibration.csv) are calibration diagnostics outside the 100 comparisons. The complete publication and component counts use separate denominators.']
     return {'height_results.csv':csvtext(rows),'height_counts.csv':csvtext(agg),'receiver_bands.md':'\n\n'.join(md[:4])+'\n\n'+'\n'.join(md[4:10])+'\n\n'+'\n\n'.join(md[11:16])+'\n\n'+'\n'.join(md[16:])+'\n'}

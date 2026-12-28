@@ -109,6 +109,14 @@ def flight(path):
             close(balanced[1,0]-balanced[0,0],-.1875,1e-6)
             print('Half-bin x offset: 74 bins, difference between medians -0.1875 dB')
             continue
+        # Fig. 11(c,d): difference of within-bin medians, 500 m minus 400 m.
+        upper=set(bins[400]) & set(bins[500])
+        for support,n,opposite,median in [(upper,701,180,[-.75,-1.25]),(shared,74,15,[-1,-2.5])]:
+            d=np.array([np.median(bins[500][k],axis=0)-np.median(bins[400][k],axis=0) for k in sorted(support)])
+            close(np.median(d,axis=0),median,1e-6)
+            contrary=int(np.sum(np.prod(d.round(8),axis=1)<0))
+            require((len(d),contrary)==(n,opposite),'change signs by footprint')
+            print('Fig. 11(c,d):',n,'common bins;',contrary,'opposite changes; medians (dB)',median)
         same_area=[[p for key in keys for p,s in bins[level][key]] for level in h[:2]]
         require(list(map(len,same_area))==[108,106],'common support sample counts')
         close([np.median(col) for col in same_area],[-89.5,-90.625],1e-6)
@@ -123,6 +131,20 @@ def flight(path):
         print('Fig. 11: 75 and 230 m, all observations / median across 74 common bins (dBm)',
               raw[:2,0].round(2).tolist(),balanced[:2,0].round(2).tolist())
     print('Common count at widths of 5, 10, 20 and 40 m: 0, 22, 74, 56')
+
+    # Require a unique nearest neighbour in both directions, even across ties.
+    lo,hi=groups[400],groups[500]
+    for pos in (lo,hi):close(pos[:,:2]*100,np.rint(pos[:,:2]*100),1e-5)
+    x,y=(np.rint(z[:,:2]*100).astype(np.int64) for z in (lo,hi))
+    d2=((x[:,None,:]-y[None,:,:])**2).sum(axis=2)
+    mutual=(d2==d2.min(0)) & (d2==d2.min(1)[:,None])
+    unique=(d2==d2.min(0)).sum(0)==1
+    unique_by_row=(d2==d2.min(1)[:,None]).sum(1)==1
+    i,j=np.where(mutual & unique & unique_by_row[:,None] & (d2<=500**2))
+    delta=(hi[j,3:]-lo[i,3:]).round(8)
+    require(len(i)==593 and int(np.sum(delta.prod(axis=1)<0))==147,'mutual pairs within 5 m')
+    close(np.median(delta,axis=0),[-1,-1],1e-6)
+    print('Within 5 m: 593 unique mutual pairs, 147 opposite changes; medians -1 / -1 dB')
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
