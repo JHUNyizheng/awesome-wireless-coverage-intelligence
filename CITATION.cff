@@ -4,7 +4,7 @@ message: "This record describes the companion index. Cite the original resources
 type: dataset
 authors:
   - name: "Radio Map Estimation Survey Contributors"
-abstract: "A versioned index of publications, research materials and height-specific benchmark protocols for radio map estimation. It contains metadata and original tutorials only."
+abstract: "A versioned index of publications, research materials and receiver-height evidence and benchmark protocols for radio map estimation. It contains metadata and original tutorials only."
 keywords:
   - radio map estimation
   - receiver height
@@ -13,4 +13,4 @@ keywords:
   - reproducibility
 license: CC-BY-4.0
 repository-code: "https://github.com/JHUNyizheng/awesome-wireless-coverage-intelligence"
-version: "0.2.0"
+version: "0.3.0"
