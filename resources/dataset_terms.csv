@@ -1,0 +1,11 @@
+record_id,dataset_doi,rights,version,registry_url,http_status,checked_utc,last_human_review,scope
+AIR-IQ,10.21227/0p43-0d72,CC-BY-4.0,unspecified,https://api.datacite.org/dois/10.21227/0p43-0d72,200,2026-12-28T04:18:11Z,,Dataset record only; access and third-party dependencies separate
+AIR-AFAR,10.5061/dryad.18931zd4g,CC0-1.0,7,https://api.datacite.org/dois/10.5061/dryad.18931zd4g,200,2026-12-28T04:18:14Z,,Dataset record only; access and third-party dependencies separate
+AIR-MB,10.5061/dryad.2z34tmpvv,CC0-1.0,7,https://api.datacite.org/dois/10.5061/dryad.2z34tmpvv,200,2026-12-28T04:18:17Z,,Dataset record only; access and third-party dependencies separate
+AIR-PAT,10.21227/mma2-0t93,CC-BY-4.0,unspecified,https://api.datacite.org/dois/10.21227/mma2-0t93,200,2026-12-28T04:18:20Z,,Dataset record only; access and third-party dependencies separate
+K-F22,10.5061/dryad.qbzkh18qd,CC0-1.0,2,https://api.datacite.org/dois/10.5061/dryad.qbzkh18qd,200,2026-12-28T04:18:22Z,,Dataset record only; access and third-party dependencies separate
+K-F23,10.5061/dryad.mw6m9063f,CC0-1.0,2,https://api.datacite.org/dois/10.5061/dryad.mw6m9063f,200,2026-12-28T04:18:25Z,,Dataset record only; access and third-party dependencies separate
+K-F24,10.5061/dryad.0zpc8676n,CC0-1.0,2,https://api.datacite.org/dois/10.5061/dryad.0zpc8676n,200,2026-12-28T04:18:27Z,,Dataset record only; access and third-party dependencies separate
+K-F25,10.5061/dryad.tb2rbp0fw,CC0-1.0,2,https://api.datacite.org/dois/10.5061/dryad.tb2rbp0fw,200,2026-12-28T04:18:30Z,,Dataset record only; access and third-party dependencies separate
+K-L22,10.5061/dryad.jm63xsjhw,CC0-1.0,2,https://api.datacite.org/dois/10.5061/dryad.jm63xsjhw,200,2026-12-28T04:18:34Z,,Dataset record only; access and third-party dependencies separate
+K-L24,10.5061/dryad.pk0p2ngz8,CC0-1.0,3,https://api.datacite.org/dois/10.5061/dryad.pk0p2ngz8,200,2026-12-28T04:18:36Z,,Dataset record only; access and third-party dependencies separate

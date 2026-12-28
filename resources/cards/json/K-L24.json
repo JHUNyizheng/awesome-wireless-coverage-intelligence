@@ -1,0 +1,42 @@
+{
+  "record_id": "K-L24",
+  "family": "Kite",
+  "linked_work": "FlightReview",
+  "entry": "Lake Wheeler 2024",
+  "canonical_url": "https://doi.org/10.5061/dryad.pk0p2ngz8",
+  "license": "CC0-1.0",
+  "version_or_commit": "10.5061/dryad.pk0p2ngz8 v3",
+  "last_verified": "2026-12-28",
+  "verification_method": "DataCite rights metadata and identifier redirect; archive not downloaded",
+  "reproduction_scope": "Rural spectrum monitoring including a 300 m dwell in August 2024",
+  "verification_note": "Long dwell at one level does not establish horizontal coverage.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:59Z",
+  "name": "Kite / Lake Wheeler 2024",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Rural spectrum monitoring including a 300 m dwell in August 2024",
+  "caveat": "No horizontal map split inferred from the duration of a dwell",
+  "http_status": 302,
+  "last_human_review": null
+}

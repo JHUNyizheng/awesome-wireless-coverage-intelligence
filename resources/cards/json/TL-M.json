@@ -1,0 +1,44 @@
+{
+  "record_id": "TL-M",
+  "family": "TripleLTE",
+  "linked_work": "TripleLayer",
+  "entry": "Triple-layer ML model (README)",
+  "canonical_url": "https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs",
+  "license": "author request",
+  "version_or_commit": "1f9d61e4e92f66c0a2e3325193bae14a7575d289",
+  "last_verified": "2026-12-28",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Request route for the model",
+  "verification_note": "No weights obtained or verified. A request route is not a download.",
+  "access": "contact",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:13Z",
+  "name": "TripleLTE / Triple-layer ML model (README)",
+  "resource_type": [
+    "model"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "pathloss"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "unverified",
+    "pretrained_models": "request-based",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Request route for the model",
+  "caveat": "Model on request. Check permission for measurements separately from the software grant",
+  "http_status": 200,
+  "last_human_review": null
+}

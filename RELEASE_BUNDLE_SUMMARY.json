@@ -1,10 +1,10 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "scope": "text-only companion metadata and original review tools",
-  "snapshot": "2026-12-23",
-  "copied_files": 192,
+  "snapshot": "2026-12-28",
+  "copied_files": 216,
   "missing_files": 0,
-  "manifest_sha256": "dfbf8997dae6805c47ef6e8500f1438b159c91478f2f04ff6153ae7e394ccfb0",
+  "manifest_sha256": "a9e7d65c2dd24daa932e4af43ed1a4e9c69b69129dd35253e83051c394beff11",
   "manifest_excludes": [
     "RELEASE_BUNDLE_MANIFEST.csv",
     "RELEASE_BUNDLE_SUMMARY.json"

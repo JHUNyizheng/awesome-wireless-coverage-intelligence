@@ -13,6 +13,8 @@ def documents():
     docs={}
     for x in read_csv(R/'entry_checks.csv'):
         docs[x['url']]=x['kind']
+    for x in read_csv(R/'dataset_terms.csv'):
+        docs.setdefault(x['registry_url'],'data terms')
     for x in read_csv(R/'context_only.csv'):
         docs.setdefault(x['canonical_url'],'context only')
     for x in read_csv(R/'teaching_inputs.csv'):
@@ -51,7 +53,7 @@ def probe(url,kind,timeout):
         status='REVIEW'
         note=''
         try:
-            req=request.Request(url,headers={'User-Agent':'RadioMapReview/2.0 (academic metadata index; public pages)'})
+            req=request.Request(url,headers={'User-Agent':'RadioMapReview/3.0 (academic metadata index; public pages)'})
             with request.build_opener(Observe()).open(req,timeout=timeout) as resp:
                 resp.read(160)
                 code=resp.status

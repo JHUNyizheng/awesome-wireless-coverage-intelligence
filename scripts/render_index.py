@@ -29,6 +29,9 @@ def support(r):
     return out
 
 TAGS={
+'AERPAW':('aerpaw','RSRP spectrum','height-aware-3D low-altitude outdoor'),
+'TripleLTE':('triplelte','RSRP pathloss','height-aware-3D low-altitude outdoor'),
+'Kite':('kite','spectrum','low-altitude outdoor'),
 'Active5G':('active5g','RSS REM','2D outdoor'),
 'PMNet':('pmnet','pathloss','2D outdoor'),
 'DeepSC':('deepsc','spectrum REM','2D multiband'),
@@ -95,10 +98,10 @@ def paths():
             '**Receiver support.** '+f['support']+'.','**Group by.** '+f['group_key']+'.','**Test.** '+f['test']+'.','**Limit.** '+f['limitation']+'.',
             tbl('Source|Component|Study|Entry|Status|Terms|Revision|Detail',rows),'## What the records establish']
         for r in group:
-            blocks.append('**'+r['record_id']+'** ('+r['access']+'). '+r['reproduction_scope']+'. '+r['verification_note']+'.')
+            blocks.append('**'+r['record_id']+'** ('+r['access']+'). '+r['reproduction_scope'].rstrip('.')+'. '+r['verification_note'].rstrip('.')+'.')
         blocks.append('Dates are UTC. Source inspection: '+', '.join(sorted({r['last_verified']for r in group}))+'. The JSON entries record human-review dates separately. No paper score has been replayed.')
         emit('cards/'+slug+'.md','\n\n'.join(blocks))
-    emit('cards/README.md','# Benchmark families\n\nSelect a family for original entry points and component-specific JSON records. These 27 rows group related tasks. A listed family does not establish a successful rerun.\n\n'+tbl('Family|Support|Entries|Check to perform',listing)+'\n\n[RadioLAM](radiolam.md) · [REM-Net+](remnetplus.md) · [Measured UAV study](urban_3d_gpr_measurement.md)')
+    emit('cards/README.md','# Benchmark families\n\nSelect a family for original entry points and component-specific JSON records. These 30 rows group related tasks. A listed family does not establish a successful rerun.\n\n'+tbl('Family|Support|Entries|Check to perform',listing)+'\n\n[RadioLAM](radiolam.md) · [REM-Net+](remnetplus.md) · [Measured UAV study](urban_3d_gpr_measurement.md)')
     for t,slug in bytype.items():
         group=[r for r in art.values() if r['artifact_type']==t]
         title={'dataset':'Datasets','code':'Code','model':'Models and trained states','demo':'Local demonstrations','evaluation-protocol':'Evaluation procedures'}[t]
@@ -106,7 +109,7 @@ def paths():
         emit(slug+'.md','# '+title+' ('+str(len(group))+')\n\n[Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)\n\nClick the ID for the upstream entry, the family for its context and JSON for the version, review record and limits.\n\n'+tbl('Source|Family|Entry|Status|Terms|Scope|Detail',view))
     v=read('benchmark_performance_disclosure')
     rows=[[r['protocol_id'],hyperlink_work(r['key']),r['locator'],r['observations'],r['scoring'],r['limits']]for r in v]
-    emit('benchmark_result_card_ledger.md','# Within-study comparisons\n\n[13 protocols](benchmark_performance_disclosure.csv) · [77 transcribed entries](reported_values.csv) · [Author versions](source_versions.csv)\n\nMatch the source key and table, task and setting. A protocol may cover several rows. Values retain the source scale. These are published or preprint comparisons, not independent model replays. Do not rank across different masks, cities, normalization or route weights.\n\n'+tbl('Protocol|Work|Locator|Inputs|Score|Limit',rows))
+    emit('benchmark_result_card_ledger.md','# Within-study comparisons\n\n[19 protocols](benchmark_performance_disclosure.csv) · [93 transcribed entries](reported_values.csv) · [Author versions](source_versions.csv)\n\nMatch the source key and table, task and setting. A protocol may cover several rows. Values retain the source scale. These are published or preprint comparisons, not independent model replays. Do not rank across different masks, cities, normalization or route weights.\n\n'+tbl('Protocol|Work|Locator|Inputs|Score|Limit',rows))
     height=read('receiver_height_matrix')
     groups={
         'receiver':'Measurements and estimates at different receiver heights',
@@ -123,7 +126,7 @@ def paths():
     entries=['# Where does height enter the study?',
         '[Full matrix](receiver_height_matrix.csv) · [Version checks](version_matches.csv) · [Protocol IDs](benchmark_result_card_ledger.md) · [Data dictionary](artifact_index.md)',
         'Start with the receiver. A new transmitter site, a 3D building model and an unseen receiver height call for different tests. The groups describe the use of each reference in this survey. They are neither a ranking nor a claim about every experiment in the article.',
-        'Reference numbers and locations refer to the anonymous December 23 revision. The key and DOI remain usable if references move. A dash in the protocol column means no tabulated comparison was extracted for this study.']
+        'Reference numbers and locations refer to the anonymous December 28 height-band revision. The key and DOI remain usable if references move. A dash in the protocol column means no tabulated comparison was extracted for this study.']
     for group,title in groups.items():
         group_rows=[r for r in height if r['spatial_role']==group]
         entries.append('## '+title+' ('+str(len(group_rows))+')')
@@ -133,6 +136,8 @@ def paths():
                         r['specific_contribution'],r['support_as_cited'],r['boundary'],r['protocol_ids'].replace(';',', ') or '—'])
         entries.append(tbl('Paper|Input or role|Point used here|Spatial support|Interpretation limit|Protocol',rows))
     emit('height_tests.md','\n\n'.join(entries))
+    from height_rows import views
+    for name,body in views(read).items():files[R/name]=body
     return files
 if __name__=='__main__':
     p=argparse.ArgumentParser()

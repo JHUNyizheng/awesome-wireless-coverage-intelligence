@@ -1,32 +1,33 @@
 {
-  "works": 152,
+  "works": 166,
   "registry": {
-    "Crossref": 148,
-    "DataCite": 4
+    "Crossref": 161,
+    "DataCite": 4,
+    "ISTIC": 1
   },
-  "paper_link_checks": 431,
-  "arxiv_records": 54,
-  "matched": 42,
-  "unverified": 110,
-  "direct": 37,
-  "with_public_listing": 41,
-  "with_scoped_grant": 14,
-  "directly_listed": 36,
-  "materials": 94,
-  "entry_urls": 43,
+  "paper_link_checks": 394,
+  "arxiv_records": 62,
+  "matched": 49,
+  "unverified": 117,
+  "direct": 41,
+  "with_public_listing": 48,
+  "with_scoped_grant": 21,
+  "directly_listed": 40,
+  "materials": 109,
+  "entry_urls": 55,
   "by_type": {
     "dataset": {
-      "open": 6,
-      "unclear-license": 18,
+      "open": 16,
+      "unclear-license": 19,
       "restricted": 2
     },
     "code": {
-      "open": 11,
+      "open": 13,
       "unclear-license": 16,
       "restricted": 2
     },
     "model": {
-      "restricted": 4,
+      "restricted": 5,
       "unclear-license": 5,
       "open": 2
     },
@@ -34,18 +35,18 @@
       "unclear-license": 6
     },
     "evaluation-protocol": {
-      "open": 8,
+      "open": 9,
       "unclear-license": 12,
       "restricted": 2
     }
   },
   "by_status": {
-    "open": 27,
-    "restricted": 10,
-    "unclear-license": 57
+    "open": 40,
+    "restricted": 11,
+    "unclear-license": 58
   },
-  "families": 27,
-  "edges": 108,
+  "families": 30,
+  "edges": 136,
   "family_tests": {
     "trio_listed": [
       "Seer",
@@ -63,13 +64,15 @@
       "SpatialSpectral",
       "BeamGeo",
       "UJI",
-      "UAVSem"
+      "UAVSem",
+      "AERPAW"
     ],
     "trio_scoped_grant": [
       "Seer",
       "Berlin",
       "BeamGeo",
-      "UJI"
+      "UJI",
+      "AERPAW"
     ],
     "weights_also_listed": [
       "Seer",
@@ -83,5 +86,67 @@
       "Berlin",
       "BeamGeo"
     ]
+  },
+  "protocols": 19,
+  "values": 93,
+  "quantitative_studies": 13,
+  "coverage_values": 6,
+  "spatial_comparison": {
+    "planar": {
+      "publications": 25,
+      "matched": 8,
+      "listed": 8,
+      "scoped": 3,
+      "components": 21,
+      "by_type": {
+        "dataset": 6,
+        "code": 6,
+        "evaluation-protocol": 5,
+        "demo": 2,
+        "model": 2
+      },
+      "by_status": {
+        "unclear-license": 15,
+        "open": 5,
+        "restricted": 1
+      }
+    },
+    "receiver": {
+      "publications": 34,
+      "matched": 12,
+      "listed": 11,
+      "scoped": 5,
+      "components": 20,
+      "by_type": {
+        "dataset": 10,
+        "code": 5,
+        "evaluation-protocol": 3,
+        "model": 2
+      },
+      "by_status": {
+        "open": 7,
+        "restricted": 3,
+        "unclear-license": 10
+      }
+    },
+    "other": {
+      "publications": 107,
+      "matched": 29,
+      "listed": 29,
+      "scoped": 13,
+      "components": 75,
+      "by_type": {
+        "dataset": 28,
+        "code": 20,
+        "evaluation-protocol": 15,
+        "model": 8,
+        "demo": 4
+      },
+      "by_status": {
+        "unclear-license": 35,
+        "open": 32,
+        "restricted": 8
+      }
+    }
   }
 }

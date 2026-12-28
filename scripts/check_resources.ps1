@@ -23,6 +23,12 @@ try {
     "resources/artifact_availability_ledger.csv",
     "resources/artifact_index.md",
     "resources/height_tests.md",
+    "resources/receiver_bands.md",
+    "resources/height_evidence.csv",
+    "resources/height_results.csv",
+    "resources/height_counts.csv",
+    "resources/dataset_terms.csv",
+    "scripts/height_rows.py",
     "resources/version_matches.csv",
     "resources/receiver_height_matrix.csv",
     "resources/open_artifact_taxonomy.md",
@@ -51,17 +57,21 @@ try {
   }
 
   $csvExpectations = @{
-    "resources/reproducibility_scorecard.csv" = 42
-    "resources/benchmark_performance_disclosure.csv" = 13
-    "resources/publication_artifact_alignment.csv" = 152
-    "resources/artifact_availability_ledger.csv" = 94
-    "resources/reported_values.csv" = 77
+    "resources/reproducibility_scorecard.csv" = 49
+    "resources/benchmark_performance_disclosure.csv" = 19
+    "resources/publication_artifact_alignment.csv" = 166
+    "resources/artifact_availability_ledger.csv" = 109
+    "resources/reported_values.csv" = 93
     "resources/core_coding_matrix.csv" = 210
-    "resources/receiver_height_matrix.csv" = 152
-    "resources/version_matches.csv" = 54
-    "resources/benchmark_families.csv" = 27
-    "resources/relationships.csv" = 108
+    "resources/receiver_height_matrix.csv" = 166
+    "resources/version_matches.csv" = 62
+    "resources/benchmark_families.csv" = 30
+    "resources/relationships.csv" = 136
     "resources/context_only.csv" = 5
+    "resources/height_evidence.csv" = 24
+    "resources/height_results.csv" = 93
+    "resources/height_counts.csv" = 4
+    "resources/dataset_terms.csv" = 10
   }
 
   $artifactLedgerPath = "resources/artifact_availability_ledger.csv"
@@ -136,7 +146,7 @@ try {
   $ledgerSignals = @(
     "Yapar2024PathlossChallengeOverview", "Liu2026RadioLAM", "Rao2026R2Net",
     "Chen2025HighEfficiency3DRM", "Zhang2024SpectrumNet", "Wang2025RadioDiff3D",
-    "BDFlow", "Traj3D", "TransferSky"
+    "BDFlow", "Traj3D", "TransferSky", "Field3G5", "BeamNanchang", "FlightTransformer", "LACN"
   )
   if (Test-Path $ledgerPath) {
     $ledgerText = Get-Content -Path $ledgerPath -Raw -Encoding UTF8

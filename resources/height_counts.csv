@@ -1,0 +1,5 @@
+band,prediction_error_rows,ssim_rows,relative_psnr_rows,service_rows,estimation_rows,estimation_works,only_open,only_unclear,only_restricted,mixed_terms,unmatched,estimation_keys,reported_levels_m
+ground reference,8,0,0,0,8,2,0,8,0,0,0,Liu2026RadioLAM;Zhang2024SpectrumNet,1.5
+lower,29,1,0,2,30,3,0,30,0,0,0,BDFlow;Liu2026RadioLAM;Zhang2024SpectrumNet,8;28;30;48;68;88;108
+middle,14,1,0,2,15,4,0,11,0,0,4,BDFlow;BeamNanchang;Liu2026RadioLAM;Zhang2024SpectrumNet,120;150;200
+upper,0,0,1,2,1,1,0,0,1,0,0,Traj3D,400
