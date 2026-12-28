@@ -1,4 +1,4 @@
-# Code (29)
+# Code (31)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -35,3 +35,5 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [UJI-C](https://gitlab.com/tbravenec/rminterpolations) | [UJI](cards/uji.md) | Data_Analysis/data_helper.py | open | CC0 option in project LICENSE; authored analysis only | Read processed maps and examine derived features | [JSON](cards/json/UJI-C.json)
 [BEAM-C](https://github.com/fabja19/beam_index_prediction) | [BeamGeo](cards/beamgeo.md) | main_cli.py; conda_env | open | MIT for project code | Beam-index prediction from image or geographic inputs | [JSON](cards/json/BEAM-C.json)
 [SEM-C](https://github.com/6wj/radiomap-uav) | [UAVSem](cards/uavsem.md) | generateData.m; Sub | unclear-license | MIT named in README; linked LICENSE absent at pinned revision | Learn virtual obstacles from link samples | [JSON](cards/json/SEM-C.json)
+[AIR-C](https://github.com/MPACT-Lab/uav-spectrum-sensing-insights) | [AERPAW](cards/aerpaw.md) | data_gen/LTE_dataset/data_gener_lte_sensors.m; corr_prof/threed_corr_gen_ok_sk.m | open | MIT (explicit README statement for code) | Preprocessing and estimation of spatial correlation | [JSON](cards/json/AIR-C.json)
+[TL-C](https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs) | [TripleLTE](cards/triplelte.md) | Preprocess_uav_lte_geometry.py; preprocess_lte_dataset.py | open | GPL-3.0 (repository software) | Geometry extraction and data preparation | [JSON](cards/json/TL-C.json)

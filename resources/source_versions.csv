@@ -1,5 +1,14 @@
 key,doi,version,url,locator
 BDFlow,10.48550/arXiv.2607.09778,2607.09778v1,https://arxiv.org/abs/2607.09778v1,Table IV
-Traj3D,10.48550/arXiv.2610.41786,2610.41786v1,https://arxiv.org/abs/2610.41786v1,"Section 4.5, Table 6"
+Traj3D,10.48550/arXiv.2610.41786,2610.41786v1,https://arxiv.org/abs/2610.41786v1,"Section 4.5, Table 6 and paragraph following the table"
 TransferSky,10.1109/ICC59461.2026.11586907,2602.10736v1,https://arxiv.org/abs/2602.10736v1,Table III
 Wang2025RadioDiff3D,10.1109/TNSE.2025.3590545,2507.12166v1,https://arxiv.org/abs/2507.12166v1,"Section V, Table VI"
+LACN,10.1109/MWC.2026.3734914,2604.17781v1,https://arxiv.org/abs/2604.17781v1,"Secs. IV-B and IV-C, Figs. 4(b) and 5"
+RDZ,10.1109/JSEN.2024.3357430,2307.06310v1,https://arxiv.org/abs/2307.06310v1,Figs. 16 and 17
+AirSensing,10.1109/JSEN.2026.3696969,2603.10362v1,https://arxiv.org/abs/2603.10362v1,"Secs. IV-B and VII, Fig. 12"
+FlightTransformer,10.1109/ICC59461.2026.11587344,2601.16421v1,https://arxiv.org/abs/2601.16421v1,"Sec. V, Table II and Fig. 6"
+TripleLayer,10.1109/OJCOMS.2025.3636915,2505.19478v1,https://arxiv.org/abs/2505.19478v1,pp. 4 and 7
+MIMOSky,10.1109/ACCESS.2018.2876700,1804.08489v1,https://arxiv.org/abs/1804.08489v1,Sec. III and Figs. 3-4
+PathZhang,10.1109/TWC.2020.3037916,1912.00021v1,https://arxiv.org/abs/1912.00021v1,Figs. 2 and 3; p. 21
+BeamNanchang,10.1109/TMC.2025.3637091,2507.14186v1,https://arxiv.org/abs/2507.14186v1,"Table II, Figs. 10, 13, 16, 17 and 20"
+UAVIQ,10.1109/MCOM.005.2200784,2303.01635v1,https://arxiv.org/abs/2303.01635v1,Dataset description and reference to DataPort

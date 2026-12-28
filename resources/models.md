@@ -1,4 +1,4 @@
-# Models and trained states (11)
+# Models and trained states (12)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -17,3 +17,4 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [MIX-M](https://github.com/JunshenChenJason/Radio3DMix) | [Mix](cards/radio3dmix.md) | models/Trained_Model_FirstU.pt and Trained_Model_SecondU.pt | unclear-license | terms for upstream states not established | 2D RadioUNet input to synthesis only | [JSON](cards/json/MIX-M.json)
 [PM-M](https://github.com/abman23/pmnet) | [PMNet](cards/pmnet.md) | README checkpoint links 1-5 | unclear-license | external checkpoint terms not established | Checkpoint collection for direct and fine-tuned models | [JSON](cards/json/PM-M.json)
 [BEAM-M](https://zenodo.org/records/17290206) | [BeamGeo](cards/beamgeo.md) | model_ckpt.zip | open | CC BY 4.0 | A selected beam predictor with configuration | [JSON](cards/json/BEAM-M.json)
+[TL-M](https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs) | [TripleLTE](cards/triplelte.md) | Triple-layer ML model (README) | restricted | author request | Request route for the model | [JSON](cards/json/TL-M.json)

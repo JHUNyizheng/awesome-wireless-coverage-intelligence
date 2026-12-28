@@ -1,4 +1,4 @@
-# Evaluation procedures (22)
+# Evaluation procedures (23)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -28,3 +28,4 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [UJI-E](https://gitlab.com/tbravenec/rminterpolations) | [UJI](cards/uji.md) | Data_Analysis/data_knn.py | open | CC0 option in project LICENSE; authored analysis only | Nearest-neighbor localization using interpolation scenarios | [JSON](cards/json/UJI-E.json)
 [BEAM-E](https://github.com/fabja19/beam_index_prediction) | [BeamGeo](cards/beamgeo.md) | main_cli.py test; configs | open | MIT for project scripts | Test or predict with a checkpoint and configuration | [JSON](cards/json/BEAM-E.json)
 [SEM-E](https://github.com/6wj/radiomap-uav) | [UAVSem](cards/uavsem.md) | main_b.m | unclear-license | MIT named in README; linked LICENSE absent at pinned revision | MAE and MSE on a selected aerial plane | [JSON](cards/json/SEM-E.json)
+[AIR-E](https://github.com/MPACT-Lab/uav-spectrum-sensing-insights) | [AERPAW](cards/aerpaw.md) | kriging/kriging_ordinary.m; REM_performance_across_altitude.m | open | MIT (explicit README statement for code) | Random sampling loop and a separate figure reader | [JSON](cards/json/AIR-E.json)

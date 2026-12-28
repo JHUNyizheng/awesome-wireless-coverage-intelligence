@@ -107,3 +107,31 @@ BRAT-D,Liu2025WiFiDiffusion,reported reuse,Author version of WiFi-Diffusion sele
 SNET-D,Liu2026DeformableAttentionRME,input dependency,DAT-Unet README and loader refer to the original SpectrumNet or FDRadiomap collection
 SEER-D,Liu2026DeformableAttentionRME,input dependency,DAT-Unet also provides a branch for RadioMapSeer; this branch has a different loader
 SLF-C,Timilsina2025DomainFactoredUDP,input dependency,The untrained decoder project lists the same simulator as an option to generate fresh radio maps
+AIR-IQ,UAVIQ,primary association,Original data article and DataPort record; paper ref. to the I/Q dataset.
+AIR-AFAR,AirSensing,input dependency,Author version Sec. IV-B and Fig. 5; AFAR challenge DOI in ref. 53. Match to subset only.
+AIR-MB,AirSensing,input dependency,Author version Sec. IV-B and ref. 48. Sampling rates and altitudes aligned to registry.
+AIR-PAT,AirSensing,input dependency,"Author version ref. 60: auxiliary pattern, not a flight."
+AIR-C,AirSensing,primary association,"The inspected folder is corr_prof, not the README spelling corr_profile. Supply separate inputs. No standalone license text located."
+AIR-E,AirSensing,primary association,The plotting script loads stored results. Check sample counts and random indices before recomputing; code grant excludes unrelated data.
+TL-D,TripleLayer,primary association,Confirm which filtering and location split were used before comparing scores.
+TL-C,TripleLayer,primary association,Script names are case sensitive. The repository does not establish a full training run.
+TL-M,TripleLayer,primary association,No weights obtained or verified. A request route is not a download.
+K-F22,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+K-F23,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+K-F24,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+K-F25,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+K-L22,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+K-L24,FlightReview,primary association,Computer Networks registered references name this measurement campaign; no row-level replay.
+AIR-IQ,RDZ,reported reuse,AERPAW LTE flights in author v1; explicit DataPort identifier on p. 14.
+AIR-IQ,AirSensing,reported reuse,"Author v1 Sec. IV-B, Fig. 4, ref. 46."
+AIR-IQ,FlightTransformer,reported reuse,Author v1 Sec. V and ref. 1 via RDZ; exact partitions unverified.
+TL-D,FlightTransformer,reported reuse,Author v1 Sec. V-C and ref. 2; counts differ from the other author version.
+AIR-IQ,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+AIR-AFAR,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+AIR-PAT,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-F22,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-F23,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-F24,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-F25,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-L22,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+K-L24,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.

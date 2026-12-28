@@ -1,4 +1,4 @@
-# Datasets (26)
+# Datasets (37)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -32,3 +32,14 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [UJI-D](https://zenodo.org/records/7193602) | [UJI](cards/uji.md) | UJI_REM_Interpolation.zip; Data_Scenarios | open | CC BY 4.0 | Processed indoor reference and evaluation positions | [JSON](cards/json/UJI-D.json)
 [BEAM-D](https://zenodo.org/records/17290206) | [BeamGeo](cards/beamgeo.md) | effective_channel_tensors.zip; gis.zip | open | CC BY 4.0 | Geospatial inputs and beam-index targets | [JSON](cards/json/BEAM-D.json)
 [SEM-D](https://github.com/6wj/radiomap-uav) | [UAVSem](cards/uavsem.md) | radiomap_shanghai100tx_2.5GHz.mat | unclear-license | dataset grant not established | Building maps and simulated link arrays | [JSON](cards/json/SEM-D.json)
+[AIR-IQ](https://doi.org/10.21227/0p43-0d72) | [AERPAW](cards/aerpaw.md) | LTE I/Q measurements, Five flight levels | open | CC-BY-4.0 | Flight signals and positions for RSRP estimation | [JSON](cards/json/AIR-IQ.json)
+[AIR-AFAR](https://doi.org/10.5061/dryad.18931zd4g) | [AERPAW](cards/aerpaw.md) | Find-a-Rover, December 2023 | open | CC0-1.0 | UAV receiver and rover transmitter; use the measured subset | [JSON](cards/json/AIR-AFAR.json)
+[AIR-MB](https://doi.org/10.5061/dryad.2z34tmpvv) | [AERPAW](cards/aerpaw.md) | AERPAW UAV signal data at varying altitudes and sampling rates | open | CC0-1.0 | Bandwidth comparisons at stated heights | [JSON](cards/json/AIR-MB.json)
+[AIR-PAT](https://doi.org/10.21227/mma2-0t93) | [AERPAW](cards/aerpaw.md) | 3D antenna pattern measurements | open | CC-BY-4.0 | Auxiliary antenna calibration | [JSON](cards/json/AIR-PAT.json)
+[TL-D](https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs) | [TripleLTE](cards/triplelte.md) | DronePaper_Final_Dataset_filtered6 (1).xlsx; raw_dataset.zip | unclear-license | repository GPL-3.0; coverage of field records unconfirmed | Filtered spatial measurements and raw archive listing | [JSON](cards/json/TL-D.json)
+[K-F22](https://doi.org/10.5061/dryad.qbzkh18qd) | [Kite](cards/kite.md) | Packapalooza 2022 | open | CC0-1.0 | Urban spectrum monitoring in August 2022 | [JSON](cards/json/K-F22.json)
+[K-F23](https://doi.org/10.5061/dryad.mw6m9063f) | [Kite](cards/kite.md) | Packapalooza 2023 | open | CC0-1.0 | Urban spectrum monitoring in August 2023 | [JSON](cards/json/K-F23.json)
+[K-F24](https://doi.org/10.5061/dryad.0zpc8676n) | [Kite](cards/kite.md) | Packapalooza 2024 | open | CC0-1.0 | Urban spectrum monitoring in August 2024 | [JSON](cards/json/K-F24.json)
+[K-F25](https://doi.org/10.5061/dryad.tb2rbp0fw) | [Kite](cards/kite.md) | Packapalooza 2025 | open | CC0-1.0 | Urban spectrum monitoring in August 2025 | [JSON](cards/json/K-F25.json)
+[K-L22](https://doi.org/10.5061/dryad.jm63xsjhw) | [Kite](cards/kite.md) | Lake Wheeler 2022 | open | CC0-1.0 | Rural spectrum monitoring in May 2022 | [JSON](cards/json/K-L22.json)
+[K-L24](https://doi.org/10.5061/dryad.pk0p2ngz8) | [Kite](cards/kite.md) | Lake Wheeler 2024 | open | CC0-1.0 | Rural spectrum monitoring including a 300 m dwell in August 2024 | [JSON](cards/json/K-L24.json)
