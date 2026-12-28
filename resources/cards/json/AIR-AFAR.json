@@ -38,7 +38,7 @@
   },
   "availability_status": "open",
   "recommended_use": "UAV receiver and rover transmitter; use the measured subset",
-  "caveat": "Match filenames, sample counts, random masks and the calibration flight. ArXiv and repository defaults may differ",
+  "caveat": "Match flight, mask and calibration. Separate the sensing repository from the LTE processing and pattern plotting scripts. Verify software terms independently.",
   "http_status": 302,
   "last_human_review": null
 }
