@@ -29,6 +29,7 @@ try {
     "resources/height_counts.csv",
     "resources/dataset_terms.csv",
     "scripts/height_rows.py",
+    "scripts/summarize.py",
     "resources/version_matches.csv",
     "resources/receiver_height_matrix.csv",
     "resources/open_artifact_taxonomy.md",
@@ -57,21 +58,24 @@ try {
   }
 
   $csvExpectations = @{
-    "resources/reproducibility_scorecard.csv" = 49
-    "resources/benchmark_performance_disclosure.csv" = 19
-    "resources/publication_artifact_alignment.csv" = 166
-    "resources/artifact_availability_ledger.csv" = 109
-    "resources/reported_values.csv" = 93
+    "resources/extension_audit.csv" = 16
+    "resources/reference_crosswalk.csv" = 182
+    "resources/calibration.csv" = 16
+    "resources/reproducibility_scorecard.csv" = 52
+    "resources/benchmark_performance_disclosure.csv" = 22
+    "resources/publication_artifact_alignment.csv" = 182
+    "resources/artifact_availability_ledger.csv" = 113
+    "resources/reported_values.csv" = 100
     "resources/core_coding_matrix.csv" = 210
-    "resources/receiver_height_matrix.csv" = 166
-    "resources/version_matches.csv" = 62
-    "resources/benchmark_families.csv" = 30
-    "resources/relationships.csv" = 136
+    "resources/receiver_height_matrix.csv" = 182
+    "resources/version_matches.csv" = 68
+    "resources/benchmark_families.csv" = 32
+    "resources/relationships.csv" = 143
     "resources/context_only.csv" = 5
-    "resources/height_evidence.csv" = 24
-    "resources/height_results.csv" = 93
+    "resources/height_evidence.csv" = 42
+    "resources/height_results.csv" = 100
     "resources/height_counts.csv" = 4
-    "resources/dataset_terms.csv" = 10
+    "resources/dataset_terms.csv" = 11
   }
 
   $artifactLedgerPath = "resources/artifact_availability_ledger.csv"

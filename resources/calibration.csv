@@ -1,0 +1,17 @@
+key,doi,locator,height_m,radius_m,signed_difference_dB,used_in,scope
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,100,100,-3.40,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,100,500,-3.40,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,100,800,0.40,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,100,1200,-0.05,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,200,100,-0.09,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,200,500,3.90,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,200,800,-3.00,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,200,1200,-0.10,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,300,100,1.50,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,300,500,-0.70,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,300,800,0.10,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,300,1200,-0.40,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,500,100,0.30,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,500,500,1.00,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,500,800,0.09,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.
+TowerSINR,10.11959/j.issn.1000-0801.2025051,Table 2,500,1200,-0.90,Figure 7d,Signed difference of mean SINR after calibration; sign as printed; overlap unresolved; excluded from scores.

@@ -1,0 +1,43 @@
+{
+  "record_id": "PIFE-D",
+  "family": "MacaoPIFE",
+  "linked_work": "PIFE",
+  "entry": "Macao flight data; request through the article",
+  "canonical_url": "https://doi.org/10.3390/math14081399",
+  "license": "By request; geography-sensitive; no redistribution permission inferred",
+  "version_or_commit": "No dataset version supplied; article 10.3390/math14081399",
+  "last_verified": "2026-12-28",
+  "verification_method": "Publisher Data Availability Statement; no request made",
+  "reproduction_scope": "Locate the request procedure for the 120 m holdout.",
+  "verification_note": "Only the article is publicly linked. Neither access nor permission to distribute the data is established.",
+  "access": "contact",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T12:25:19Z",
+  "name": "MacaoPIFE / Macao flight data; request through the article",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "partial",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "partial",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "restricted",
+  "recommended_use": "Locate the request procedure for the 120 m holdout.",
+  "caveat": "Request access. The 120 m test lies between training layers; an upper-band prediction needs a different experiment.",
+  "http_status": 302,
+  "last_human_review": null
+}

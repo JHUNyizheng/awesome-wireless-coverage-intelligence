@@ -1,0 +1,183 @@
+key,reference,place,doi,collection,v030_number,v030_place
+LTESky,1,Section I;Section II,10.1109/MCOM.2016.7470934,in v0.3.0,1,Section I;Section II
+RoofLTE,2,Section I;Section V;Section VI,10.1109/WCNC.2018.8377373,in v0.3.0,2,Section I;Table V;Section V;Section VI
+AirInterference,3,Section I;Section II,10.1109/VTCFall.2017.8287891,in v0.3.0,3,Section I;Section II
+Romero2022RME,4,Section I;Table I;Section II;Section III;Section VI,10.1109/MSP.2022.3200175,in v0.3.0,4,Section I;Table I;Section II;Section III;Section VI
+VHF,5,Section I;Table VI;Section V;Section VII,10.1109/TAP.1983.1143066,added v0.4.0,,
+EarlyREM,6,Section I;Section II,10.1109/DYSPAN.2007.22,in v0.3.0,5,Section I;Section II
+Yilmaz2013REM,7,Section I;Section II,10.1109/MCOM.2013.6685772,in v0.3.0,6,Section I;Section II
+Bazerque2010SparseSpectrumSensing,8,Section I;Section II,10.1109/TSP.2009.2038417,in v0.3.0,7,Section I;Section II
+Bazerque2011GroupLassoSpectrumCartography,9,Section I;Section II,10.1109/TSP.2011.2160858,in v0.3.0,8,Section I;Section II
+Vasudevan2024MLRadioPropagationSurvey,10,Section I;Table I;Section II,10.1109/OJCOMS.2024.3446457,in v0.3.0,9,Section I;Table I;Section II
+FengSurvey,11,Table I;Section I,10.3390/electronics14081564,in v0.3.0,10,Table I;Section I
+Zheng2025GenAIRME,12,Table I;Section I,10.1109/MCOM.005.2400027,in v0.3.0,11,Table I;Section I
+Li2026IntelligentRadioMaps,13,Table I;Section I;Section VI,10.1109/JIOT.2026.3679645,in v0.3.0,12,Table I;Section I;Section VI
+Wang2026UAV3DSpectrumFramework,14,Table I;Section I,10.1109/MCOM.001.2500327,in v0.3.0,13,Table I;Section I
+WangTutorial,15,Table I;Section I;Section II;Section IV;Section VI;Section VII,10.1109/COMST.2026.3761906,in v0.3.0,14,Table I;Section I;Section II;Section IV;Section VI;Section VII
+YangSC,16,Table I;Section I;Section II,10.1109/COMST.2026.3730433,in v0.3.0,15,Table I;Section I;Section II
+FlightReview,17,Table I;Section I;Table VI;Table VII;Figure 12,10.1016/j.comnet.2026.112509,in v0.3.0,16,Table I;Section I;Section V;Table VI;Figure 12
+AeroSurvey,18,Table I;Section I;Table VI,10.1038/s44459-026-00050-1,in v0.3.0,17,Table I;Section I;Section V
+Levie2021RadioUNet,19,Table II;Section II;Table III;Section III;Table VII;Table XI,10.1109/TWC.2021.3054977,in v0.3.0,18,Table II;Section II;Table III;Section III;Table VI;Table X
+ChavesVillota2023DeepREM,20,Table II;Table III;Section III;Figure 4;Table VII;Section VII;Table XI,10.1109/ACCESS.2023.3277248,in v0.3.0,19,Table II;Table III;Section III;Figure 4;Table VI;Section VII;Table X
+NetworkKrig,21,Table II;Section II;Section III;Table III,10.1109/PIMRC.2012.6362597,in v0.3.0,20,Table II;Section II;Section III;Table III
+LACN,22,Table II;Table V;Figure 7;Table VI;Section V;Table VII;Section VI;Figure 11;Figure 12;Section VII,10.1109/MWC.2026.3734914,in v0.3.0,21,Table II;Table V;Figure 7;Section V;Table VI;Section VI;Figure 11;Figure 12;Section VII
+Bahl2000RADAR,23,Table II;Section II,10.1109/INFCOM.2000.832252,in v0.3.0,22,Table II;Section II
+MIMOSky,24,Section II;Section V;Table VI,10.1109/ACCESS.2018.2876700,in v0.3.0,23,Section II;Table V;Section V
+Gudmundson,25,Section II;Section III,10.1049/el:19911328,in v0.3.0,24,Section II;Section III
+Chen2025GridFreeRME,26,Section II;Section IV,10.1109/LSP.2025.3601038,in v0.3.0,25,Section II;Section IV
+Chen2025DynamicSpectrumCartography,27,Section II,10.1109/TSP.2025.3531872,in v0.3.0,26,Section II
+Wang2026UnbalancedSpectrumTensor,28,Section II;Section IV,10.1109/TCOMM.2025.3637026,in v0.3.0,27,Section II;Section IV
+Yuan2025SpatialRadioMapsB5G,29,Section II,10.1109/TVT.2025.3639666,in v0.3.0,28,Section II
+TripleLayer,30,Section II;Section V;Table VII;Section VII;Table XI,10.1109/OJCOMS.2025.3636915,in v0.3.0,29,Section II;Section V;Table VI;Section VII;Table X
+ASLTest,31,Section II;Section VII,10.48550/arXiv.2605.27755,added v0.4.0,,
+CellFyn,32,Section II;Table V;Section V,10.1109/LWC.2017.2710045,in v0.3.0,30,Section II;Table V;Section V
+Romero2024TheoreticalRME,33,Section II;Section III,10.1109/TWC.2024.3404022,in v0.3.0,31,Section II;Section III
+Zhen2022GPPU,34,Section II,10.1109/LWC.2022.3170147,in v0.3.0,32,Section II
+Wang2025TwoStageSparseRME,35,Section II;Table III;Section III,10.1109/LWC.2025.3528512,in v0.3.0,33,Section II;Table III;Section III
+Chen2025HighEfficiency3DRM,36,Section II;Section IV;Table IV;Section V;Table VII;Section VI,10.1109/TVT.2025.3573595,in v0.3.0,34,Section II;Section IV;Table IV;Table V;Section V;Table VI;Section VI
+Kriging,37,Section III;Table III,10.1504/IJMNDI.2009.030838,in v0.3.0,35,Section III;Table III
+Zhang2022KNNGPR,38,Section III;Table III,10.1109/LCOMM.2022.3207210,in v0.3.0,36,Section III;Table III
+Polyzos2024BayesianActiveRME,39,Section III,10.1109/TWC.2024.3483112,in v0.3.0,37,Section III
+Chen2025GPRT,40,Section III,10.1109/JIOT.2025.3554507,in v0.3.0,38,Section III
+Zhang2025GudmundsonSamplingREM,41,Section III,10.1109/JSEN.2025.3559083,in v0.3.0,39,Section III
+HybridMC,42,Table III;Section III,10.1109/ICASSP49660.2025.10890350,in v0.3.0,40,Table III;Section III
+Sun2024LeverageSampling,43,Table III;Section III,10.1109/LSP.2024.3420132,in v0.3.0,41,Table III;Section III
+GNN2023RadioMap,44,Table III;Section III,10.1109/LCOMM.2023.3260272,in v0.3.0,42,Table III;Section III
+Ma2025DualGRE,45,Table III;Section III,10.1109/LWC.2025.3578024,in v0.3.0,43,Table III;Section III
+DeepAE,46,Table III;Section III,10.1109/TWC.2021.3106154,in v0.3.0,44,Table III;Section III
+Lee2024ScalablePathlossMap,47,Table III;Section III,10.1109/TWC.2024.3457431,in v0.3.0,45,Table III;Section III
+Suto2021ImageDriven,48,Table III;Section III,10.1109/LWC.2021.3062666,in v0.3.0,46,Table III;Section III
+Candes2009MatrixCompletion,49,Section III,10.1007/s10208-009-9045-5,in v0.3.0,47,Section III
+Kolda2009TensorDecompositions,50,Section III;Section IV,10.1137/07070111X,in v0.3.0,48,Section III;Section IV
+DeepTensor,51,Section III,10.1109/TSP.2022.3145190,in v0.3.0,49,Section III
+Wang2025BayesianSemanticTensorREM,52,Section III,10.1109/TVT.2025.3531124,in v0.3.0,50,Section III
+Timilsina2024QuantizedRME,53,Section III,10.1109/TSP.2023.3336179,in v0.3.0,51,Section III
+Timilsina2025DomainFactoredUDP,54,Section III,10.1109/LSP.2025.3599714,in v0.3.0,52,Section III
+Niu2026LRTCDAR,55,Section III,10.1109/JIOT.2026.3654103,in v0.3.0,53,Section III
+Shuman2013GraphSignalProcessing,56,Section III,10.1109/MSP.2012.2235192,in v0.3.0,54,Section III
+Zhang2025MFFGCN,57,Section III,10.1109/TMC.2025.3590335,in v0.3.0,55,Section III
+Liu2026DeformableAttentionRME,58,Section III;Table XI;Section VII,10.1109/TCCN.2025.3613520,in v0.3.0,56,Section III;Table X;Section VII
+Zhang2024RadiomapInpainting,59,Section III,10.1109/TWC.2024.3360872,in v0.3.0,57,Section III
+Luo2025DDPMRME,60,Section III,10.1109/TCCN.2025.3529879,in v0.3.0,58,Section III
+Liu2025WiFiDiffusion,61,Section III,10.1109/JSAC.2025.3584562,in v0.3.0,59,Section III
+Chen2026RadioDUN,62,Section III;Section VII,10.1109/TCCN.2026.3683882,in v0.3.0,60,Section III;Section VII
+Xu2026PnPRME,63,Section III;Section VII,10.1109/TSP.2025.3650699,in v0.3.0,61,Section III;Section VII
+Feng2024ParabolicREM,64,Section III,10.1109/LAWP.2023.3323994,in v0.3.0,62,Section III
+Jaensch2026Aerial,65,Section III;Table XI;Section VII,10.1109/TWC.2025.3583171,in v0.3.0,63,Section III;Table X;Section VII
+Zadeh2026ImageBasedREMPrediction,66,Section III,10.1109/TAP.2026.3676109,in v0.3.0,64,Section III
+Chen2024DiffractionScattering,67,Section III;Section IV;Section VII,10.1109/TWC.2024.3487225,in v0.3.0,65,Section III;Section IV;Section VII
+Wang2024RadioDiff,68,Section III,10.1109/TCCN.2024.3504489,in v0.3.0,66,Section III
+Wang2026RadioDiffK2,69,Section III,10.1109/JSAC.2025.3641105,in v0.3.0,67,Section III
+Zhang2026GAN4RM,70,Section III,10.1109/TNSM.2025.3645305,in v0.3.0,68,Section III
+Zhang2024SensorDeploymentCompletion,71,Section III,10.1109/LSP.2024.3395171,in v0.3.0,69,Section III
+Zhen2026KNNGPSensorDeployment,72,Section III,10.1109/TVT.2026.3675683,in v0.3.0,70,Section III
+Chai2026CholeskySampling,73,Section III,10.1109/LSP.2025.3636448,in v0.3.0,71,Section III
+Yamada,74,Section IV;Table IV;Table V;Section V;Section VIII,10.1109/ICUFN57995.2023.10199770,in v0.3.0,72,Section IV;Table IV;Table V;Section V;Section VIII
+FirstChallenge,75,Section IV,10.1109/ICASSP49357.2023.10433928,in v0.3.0,73,Section IV
+Yapar2024PathlossChallengeOverview,76,Section IV;Table VII;Section VI;Table IX,10.1109/OJSP.2024.3419563,in v0.3.0,74,Section IV;Table VI;Section VI;Table VIII
+Chen2026REMNetPlus,77,Section IV;Table IV,10.1109/TVT.2025.3623917,in v0.3.0,75,Section IV;Table IV
+Zhao2025ThreeDRadioDiff,78,Section IV;Table IV,10.1109/LWC.2025.3559934,in v0.3.0,76,Section IV;Table IV
+Zhang2025FullBand3DREM,79,Section IV,10.1109/JIOT.2024.3520611,in v0.3.0,77,Section IV
+Jiang2026UniRM,80,Section IV;Table IV;Table XI,10.1109/JSAC.2025.3640150,in v0.3.0,78,Section IV;Table IV;Table X
+PathClass,81,Section IV;Table IV,10.1109/CCNC54725.2025.10975961,in v0.3.0,79,Section IV;Table IV
+Campus,82,Section IV,10.1109/ICCC68654.2025.11437905,in v0.3.0,80,Section IV
+MacaoGP,83,Section IV;Section VII,10.1016/j.adhoc.2026.104392,in v0.3.0,81,Section IV;Section VII
+GenRadio,84,Section IV;Table IV,10.1109/VTC2025-Fall65116.2025.11309879,in v0.3.0,82,Section IV;Table IV
+Liu2026RadioLAM,85,Section IV;Table IV;Section V;Section VI;Figure 10;Section VII;Table XI,10.1109/JSAC.2026.3677149,in v0.3.0,83,Section IV;Table IV;Table V;Section V;Section VI;Figure 10;Section VII;Table X
+SionnaRT,86,Section IV;Section VII,10.1109/GCWkshps58843.2023.10465179,in v0.3.0,84,Section IV;Section VII
+Rao2026R2Net,87,Section IV;Table IV;Table VII;Section VI;Table XI;Section VII,10.1109/TVT.2026.3689969,in v0.3.0,85,Section IV;Table IV;Table VI;Section VI;Table X;Section VII
+EnvFuse,88,Table IV;Section IV,10.1109/ICCC68654.2025.11437919,in v0.3.0,86,Table IV;Section IV;Section V
+Li2026UAVAdaptive3D,89,Table IV;Section IV,10.1109/JIOT.2026.3676550,in v0.3.0,87,Table IV;Section IV
+Zhang2026RF3DGS,90,Table IV;Section IV;Section VII,10.1109/TWC.2026.3652154,in v0.3.0,88,Table IV;Section IV;Section VII
+Wen2026WRFGS,91,Table IV;Section IV;Section VII,10.1109/TWC.2025.3631663,in v0.3.0,89,Table IV;Section IV;Section VII
+Zeng2026VoxelRF,92,Table IV;Section IV,10.1109/LCOMM.2025.3644410,in v0.3.0,90,Table IV;Section IV
+HAMM,93,Table IV;Section IV,10.1109/LWC.2026.3712700,in v0.3.0,91,Table IV;Section IV
+Yin2024CompressedTensor3DRM,94,Table IV;Section IV,10.1109/JIOT.2024.3451713,in v0.3.0,92,Table IV;Section IV
+Wang2024SparseBayesian3DREM,95,Table IV;Section IV,10.1109/TWC.2024.3416447,in v0.3.0,93,Table IV;Section IV
+Chakraborty2026AerialTomographic,96,Table IV;Section IV,10.1109/TMC.2026.3656779,in v0.3.0,94,Table IV;Section IV
+Joint3D,97,Table IV;Section IV,10.1109/ICC45855.2022.9838964,in v0.3.0,95,Table IV;Section IV
+Blockage,98,Table IV;Section IV;Section VII,10.1109/GLOBECOM54140.2023.10437033,in v0.3.0,96,Table IV;Section IV;Section VII
+Liu2023UAVSemantics,99,Table IV;Section IV;Table XI;Section VII,10.1109/TWC.2023.3241845,in v0.3.0,97,Table IV;Section IV;Table X;Section VII
+Sun2025ScattererCGM,100,Table IV;Section IV,10.1109/TWC.2025.3557417,in v0.3.0,98,Table IV;Section IV
+Sun2026CGM3DScatterer,101,Table IV;Section IV,10.1109/TWC.2026.3685411,in v0.3.0,99,Table IV;Section IV
+Bayes3D,102,Section IV,10.1109/CCAI69603.2026.11641967,in v0.3.0,100,Section IV
+Liu2026NeRFCKM,103,Section IV,10.1109/LWC.2025.3615621,in v0.3.0,101,Section IV
+Splats,104,Section IV,10.1109/INFOCOMWKSHPS65812.2025.11153005,in v0.3.0,102,Section IV
+WenUnified,105,Section IV,10.1038/s44459-026-00067-6,in v0.3.0,103,Section IV
+TrajShift,106,Section IV,10.48550/arXiv.2605.28234,in v0.3.0,104,Section IV
+Chen2025ActiveTrajectory3DRME,107,Section IV,10.1109/LWC.2025.3557556,in v0.3.0,105,Section IV
+Chen2026Informative3DSpectrumMapping,108,Section IV,10.1109/TCCN.2025.3603736,in v0.3.0,106,Section IV
+Wang2026BayesianUAVSpectrumMapping,109,Section IV,10.1109/TWC.2026.3694148,in v0.3.0,107,Section IV
+FlowSample,110,Section IV,10.1109/ICASSP55912.2026.11463842,in v0.3.0,108,Section IV
+Gau2026ActiveSamplingRFRadiance,111,Section IV,10.1109/JSAIT.2026.3688148,in v0.3.0,109,Section IV
+Gao2025TimeVariantRMR,112,Section IV;Table XII,10.1109/JIOT.2025.3545542,in v0.3.0,110,Section IV;Table XI
+Li2022TransferRadioMap,113,Section IV,10.1109/TCCN.2021.3133844,in v0.3.0,111,Section IV
+Krig3D,114,Section IV,10.1109/LAWP.2022.3162160,in v0.3.0,113,Section IV
+KrigBuildings,115,Section IV,10.1049/mia2.12163,in v0.3.0,114,Section IV
+FloorLoss,116,Section IV,10.1109/VETECS.2001.944886,in v0.3.0,112,Section IV
+Plets,117,Section IV,10.1186/1687-1499-2012-123,in v0.3.0,115,Section IV
+Jaiswal2026IndoorTransferRME,118,Section IV,10.1109/TVT.2025.3609207,in v0.3.0,116,Section IV
+RGBD,119,Section IV,10.1109/ACCESS.2023.3254912,in v0.3.0,117,Section IV
+Suga2025RGBDMaterialRME,120,Section IV,10.1109/LWC.2025.3557794,in v0.3.0,118,Section IV
+IndoorChallenge,121,Section IV,10.1109/ICASSP49660.2025.10889381,in v0.3.0,119,Section IV
+IPPNet,122,Section IV,10.1109/ICASSP49660.2025.10890663,in v0.3.0,120,Section IV
+Du2022CRCLoc,123,Section IV,10.1109/JIOT.2021.3135700,in v0.3.0,121,Section IV
+Wang2024Leto,124,Section IV,10.1109/TMC.2023.3266198,in v0.3.0,122,Section IV
+Xing2024IndoorRegionRMWOLabels,125,Section IV,10.1109/TSP.2024.3368769,in v0.3.0,123,Section IV
+Xing2026BlindRMC,126,Section IV,10.1109/JIOT.2026.3680610,in v0.3.0,124,Section IV
+Li2024GSPRMLocalization,127,Section IV,10.1109/JIOT.2023.3344223,in v0.3.0,125,Section IV
+Cheng2025MAEWiFiRME,128,Section IV,10.1109/LCOMM.2025.3582075,in v0.3.0,126,Section IV
+Li2023MultipathFingerprint,129,Section IV,10.1109/TWC.2023.3237359,in v0.3.0,127,Section IV
+HDLC,130,Section IV,10.3390/data7110156,in v0.3.0,128,Section IV
+Bravenec2023InterpolationIndoorPositioning,131,Section IV,10.1109/JSEN.2023.3296752,in v0.3.0,129,Section IV
+R15,132,Section V,10.1109/MCOMSTD.0001.1900021,added v0.4.0,,
+Zhang2024SpectrumNet,133,Table V;Section V;Table VII;Section VI;Figure 9;Section VII,10.1109/TCCN.2024.3502492,in v0.3.0,130,Table V;Section V;Table VI;Section VI;Figure 9;Section VII
+AirAntenna,134,Table V;Section V;Section VII,10.1109/OJAP.2023.3322145,added v0.4.0,,
+RDZ,135,Table V;Section V;Section VIII,10.1109/JSEN.2024.3357430,in v0.3.0,131,Table V;Section V;Section VIII
+PathZhang,136,Table V;Section V;Section VIII,10.1109/TWC.2020.3037916,in v0.3.0,134,Table V;Section V;Section VIII
+BeamNanchang,137,Table V;Figure 7;Section V;Table VI;Figure 12;Section VII,10.1109/TMC.2025.3637091,in v0.3.0,135,Table V;Figure 7;Section V;Figure 12;Section VII
+PIFE,138,Table V;Section V;Table VII;Figure 12;Section VII,10.3390/math14081399,added v0.4.0,,
+LiuTilt,139,Table V;Table VI;Section V;Section VIII,10.12045/j.issn.1007-3043.2025.01.003,added v0.4.0,,
+TowerSINR,140,Table V;Figure 7;Table VI;Section V,10.11959/j.issn.1000-0801.2025051,added v0.4.0,,
+CityLoad,141,Section V,10.3390/s18124311,in v0.3.0,140,Section V
+Agile,142,Section V;Table VII;Section VII,10.1109/IOTM.002.2200023,added v0.4.0,,
+UAVIQ,143,Section V;Table VII;Figure 12;Table XI;Section VII,10.1109/MCOM.005.2200784,in v0.3.0,141,Section V;Table VI;Figure 12;Table X;Section VII
+AirSensing,144,Section V;Table VII;Table XI;Section VII,10.1109/JSEN.2026.3696969,in v0.3.0,132,Table V;Section V;Table VI;Table X;Section VII
+FlightTransformer,145,Section V;Section VII,10.1109/ICC59461.2026.11587344,in v0.3.0,133,Table V;Section V;Section VII
+Reliable,146,Section V;Section VII,10.1109/ACCESS.2018.2808998,added v0.4.0,,
+Field3G5,147,Figure 7;Section V;Figure 12,10.11959/j.issn.1000-0801.2025098,in v0.3.0,138,Table V;Figure 7;Section V;Figure 12
+BDFlow,148,Section V;Table VII;Figure 9;Section VI;Section VII;Table XI,10.48550/arXiv.2607.09778,in v0.3.0,136,Table V;Section V;Table VI;Figure 9;Section VI;Table X
+Turku,149,Section V;Table VI,10.1109/MVT.2019.2917363,added v0.4.0,,
+MissedRays,150,Section V;Section VII,10.48550/arXiv.2611.10867,added v0.4.0,,
+UAMCorridor,151,Section V;Table VI,10.1109/OJVT.2025.3551209,in v0.3.0,137,Table V;Section V
+AerialCoMP,152,Section V;Table VI,10.1109/TWC.2025.3644244,added v0.4.0,,
+Traj3D,153,Table VI;Section V;Table IX;Section VI;Figure 12;Section VII,10.48550/arXiv.2610.41786,in v0.3.0,139,Table V;Section V;Table VIII;Section VI;Figure 12
+ParkRoute,154,Table VI;Section V,10.17703/JCCT.2026.12.2.93,added v0.4.0,,
+ParkTest,155,Table VI;Section V;Section VII,10.17958/ksmt.28.6.202612.1377,added v0.4.0,,
+AGUrban,156,Table VI;Section V,10.1109/TVT.2017.2659651,added v0.4.0,,
+Cleveland,157,Section V;Section VII,10.1109/TVT.2026.3731862,added v0.4.0,,
+Yapar2022RadioMapSeer,158,Table VII;Section VI,10.48550/arXiv.2212.11777,in v0.3.0,142,Table VI;Section VI
+Wang2025RadioDiff3D,159,Table VII;Section VI;Table IX,10.1109/TNSE.2025.3590545,in v0.3.0,143,Table VI;Section VI;Table VIII
+RadioGen3D,160,Section VI;Section VII,10.1109/TVT.2026.3724160,in v0.3.0,144,Section VI;Section VII
+TransferSky,161,Table IX;Section VI,10.1109/ICC59461.2026.11586907,in v0.3.0,145,Table VIII;Section VI
+Cheng2026RadioMapMotion,162,Table XI;Section VII;Table XII,10.1109/TCCN.2026.3685413,in v0.3.0,146,Section VII;Table X;Table XI
+Jaensch2026BeamIndexMap,163,Section VII;Table XII;Section VIII,10.1109/LWC.2026.3657504,in v0.3.0,147,Section VII;Table XI;Section VIII
+Romero2024AerialBSRadioMaps,164,Table XII;Section VIII,10.1109/TCOMM.2024.3383111,in v0.3.0,148,Table XI;Section VIII
+Dong2026MultiFrequencyUAVRelay,165,Table XII;Section VIII,10.1109/TWC.2025.3600610,in v0.3.0,149,Table XI;Section VIII
+Li2025DiffCKMUAV,166,Table XII;Section VIII,10.1109/TVT.2025.3567741,in v0.3.0,150,Table XI;Section VIII
+Li2026LowAltitudeISACCKM,167,Table XII;Section VIII,10.1109/LWC.2025.3642429,in v0.3.0,151,Table XI;Section VIII
+BenChikha2024REMICIC,168,Table XII;Section VIII,10.1109/TMC.2022.3222763,in v0.3.0,152,Table XI;Section VIII
+Li2024PredictiveUAVRadioMap,169,Table XII;Section VIII,10.1109/TWC.2024.3446240,in v0.3.0,153,Table XI;Section VIII
+Dai2024CKMBeamAlignmentPrototype,170,Table XII;Section VIII,10.1109/TVT.2024.3419795,in v0.3.0,154,Table XI;Section VIII
+Echevarria2026EVTRMHandovers,171,Table XII;Section VIII,10.1109/TVT.2025.3617346,in v0.3.0,155,Table XI;Section VIII
+Zhao2025RMCDDR,172,Section VIII,10.1109/TVT.2025.3542768,in v0.3.0,156,Section VIII
+Li2026DynamicLAERouting,173,Section VIII,10.1109/TWC.2025.3641394,in v0.3.0,157,Section VIII
+Zeng2024CKMTutorial,174,Section VIII,10.1109/COMST.2024.3364508,in v0.3.0,158,Section VIII
+Yang2025UAVLSM,175,Section VIII,10.1109/TCOMM.2025.3554681,in v0.3.0,159,Section VIII
+Yang2026GenRMChannelEstimation,176,Section VIII,10.1109/TMC.2026.3665545,in v0.3.0,160,Section VIII
+Shao2025BeamCKM,177,Section VIII,10.1109/LWC.2025.3551496,in v0.3.0,161,Section VIII
+Zhang2025CKMUAVPositioningError,178,Section VIII,10.1109/JIOT.2025.3535731,in v0.3.0,162,Section VIII
+Echevarria2025EVTRadioMaps,179,Section VIII,10.1109/JIOT.2025.3549587,in v0.3.0,163,Section VIII
+Rekkas2025MLREM45G,180,Section VIII,10.1109/TAP.2025.3607974,in v0.3.0,164,Section VIII
+Roger2024DLRadioMapV2X,181,Section VIII,10.1109/TVT.2023.3326935,in v0.3.0,165,Section VIII
+Chen2026FastAerialCKM,182,Section VIII,10.1109/TVT.2026.3693060,in v0.3.0,166,Section VIII

@@ -1,4 +1,4 @@
-# Code (31)
+# Code (33)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -37,3 +37,5 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [SEM-C](https://github.com/6wj/radiomap-uav) | [UAVSem](cards/uavsem.md) | generateData.m; Sub | unclear-license | MIT named in README; linked LICENSE absent at pinned revision | Learn virtual obstacles from link samples | [JSON](cards/json/SEM-C.json)
 [AIR-C](https://github.com/MPACT-Lab/uav-spectrum-sensing-insights) | [AERPAW](cards/aerpaw.md) | data_gen/LTE_dataset/data_gener_lte_sensors.m; corr_prof/threed_corr_gen_ok_sk.m | open | MIT (explicit README statement for code) | Preprocessing and estimation of spatial correlation | [JSON](cards/json/AIR-C.json)
 [TL-C](https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs) | [TripleLTE](cards/triplelte.md) | Preprocess_uav_lte_geometry.py; preprocess_lte_dataset.py | open | GPL-3.0 (repository software) | Geometry extraction and data preparation | [JSON](cards/json/TL-C.json)
+[AIR-IQC](https://aerpaw.org/dataset/april-2022-lte-i-q-measurements-at-multiple-uav-heights/) | [AERPAW](cards/aerpaw.md) | LTE I/Q processing scripts | unclear-license | No separate software terms verified; dataset grant not assumed | LTE processing and analysis in MATLAB. | [JSON](cards/json/AIR-IQC.json)
+[AIR-PC](https://aerpaw.org/dataset/3d-antenna-radiation-pattern-measurement/) | [AERPAW](cards/aerpaw.md) | radiation_plot_AERPAW.m | unclear-license | No separate software terms verified; dataset grant not assumed | Visualize measured antenna patterns for calibration. | [JSON](cards/json/AIR-PC.json)

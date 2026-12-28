@@ -1,6 +1,6 @@
 # Benchmark families
 
-Select a family for original entry points and component-specific JSON records. These 30 rows group related tasks. A listed family does not establish a successful rerun.
+Select a family for original entry points and component-specific JSON records. These 32 rows group related tasks. A listed family does not establish a successful rerun.
 
 Family | Support | Entries | Check to perform
 ---|---|---|---
@@ -31,8 +31,10 @@ Family | Support | Entries | Check to perform
 [Hybrid fingerprints with layout changes](hdlc.md) | Indoor floors with Wi-Fi and Bluetooth observations | 1 | Examine position and floor labels
 [Measured indoor interpolation and positioning](uji.md) | Office reference grid and off-grid evaluation points | 3 | Compare fingerprint interpolation and k-nearest-neighbor localization
 [UAV links and virtual obstacles](uavsem.md) | Sampled UAV heights and an output plane | 4 | The default 2.5 GHz example uses 50 to 120 m for sampling and targets 50 m
-[AERPAW LTE flights and sensing experiments](aerpaw.md) | 30 to 110 m for LTE; separate rover, bandwidth and calibration inputs | 6 | Distinguish interpolation at a measured level from borrowing a different flight
+[AERPAW LTE flights and sensing experiments](aerpaw.md) | 30 to 110 m for LTE; separate rover, bandwidth and calibration inputs | 8 | Distinguish interpolation at a measured level from borrowing a different flight
 [Cellular UAV measurements and processing](triplelte.md) | 10 to 130 m AGL; 85 to 205 m above sea level | 3 | Compare spatial partitions before transferring to a new height
 [AERPAW tethered spectrum campaigns](kite.md) | Two sites and several years; Lake Wheeler August 2024 includes 300 m | 6 | Examine occupancy along a vertical profile
+[Agile 5G measurements](agile5g.md) | 33 m beam survey; ground, 20 and 40 m operator trial | 1 | Keep scenarios and the two device streams distinct
+[Macao flight measurements](macaopife.md) | 70, 100, 120 and 150 m | 1 | Train at 70, 100 and 150 m; evaluate at 120 m
 
 [RadioLAM](radiolam.md) · [REM-Net+](remnetplus.md) · [Measured UAV study](urban_3d_gpr_measurement.md)

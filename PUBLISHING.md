@@ -25,4 +25,4 @@ The frozen source inspection and current maintenance check answer different ques
 
 ## Remote gates
 
-Review the diff and open a PR on the existing project. Require the resource-check job (structure, live links, release build and independent archive checks). After it passes, merge through the PR and verify the default branch run. Create tag `v0.3.0` at the verified merge and attach the validated ZIP and digest from that run. Record the PR, commit, tag and release URL. A local archive is a candidate, not a public release or a journal submission.
+Review the diff and open a PR on the existing project. Require the resource-check job (structure, live links, release build and independent archive checks). After it passes, merge through the PR and verify the default branch run. Create tag `v0.4.0` at the verified merge and attach the validated ZIP and digest from that run. Record the PR, commit, tag and release URL. A local archive is a candidate, not a public release or a journal submission.

@@ -34,3 +34,9 @@ The [check](../scripts/check_examples.py) verifies the file version, reported co
 ## C. Model replay
 
 Matching input checksums is only a start. Pin dependencies, checkpoint, transmitter settings, calibration sites, mask seeds, score implementation and aggregation. Preserve the original split. Report a new fit separately from a checkpoint replay. Record the execution command, numerical tolerance, observed score and variance over seeds. Where any input is missing, record that limitation. No model replay is claimed for A or B.
+
+## v0.4.0: matching heights and permissions
+
+For Fig. 11(c,d), take the median SS-RSRP and SS-SINR within each 20 m bin and height. Subtract the 400 m medians from the 500 m medians **before** taking the median across bins. Opposite changes require a strictly negative product. The two-height footprint yields 180 of 701 bins; requiring all four heights yields 15 of 74. As a sensitivity check, retain only one-to-one, mutually nearest horizontal neighbours without ties and no farther than 5 m apart. The file gives 147 opposite signs in 593 such pairs. These are descriptive comparisons without synchronized sampling. Do not publish coordinates, matched rows or private source files.
+
+For Fig. 12, run `python scripts/summarize.py` and compare [component terms](../resources/height_counts.csv) with [per-value links](../resources/height_results.csv). MAC contributes two restricted values; OUT contributes two service outcomes only. The pooled TR and PARK errors have no height assignment. The [calibration diagnostics](../resources/calibration.csv) provide the 16 numbers in Fig. 7(d) separately. The [extension audit](../resources/extension_audit.csv) records unresolved matches as well as verified pointers.
