@@ -94,7 +94,7 @@ def flight(path):
     groups={v:a[a[:,2]==v] for v in h}
     require([len(g)for g in groups.values()]==[676,1223,1196,1089],'flight counts')
     raw=np.array([np.median(g[:,3:],axis=0)for g in groups.values()])
-    close(raw[:2],[[-90.38,10.75],[-87.,9.38]])
+    close(raw,[[-90.38,10.75],[-87.,9.38],[-87.63,7.75],[-88.88,6.63]])
     for width,offset,count in ((5,0,0),(10,0,22),(20,0,74),(40,0,56),(20,.5,74)):
         bins={v:defaultdict(list)for v in h}
         for x,y,level,p,s in a:
@@ -112,14 +112,15 @@ def flight(path):
         same_area=[[p for key in keys for p,s in bins[level][key]] for level in h[:2]]
         require(list(map(len,same_area))==[108,106],'common support sample counts')
         close([np.median(col) for col in same_area],[-89.5,-90.625],1e-6)
-        close(balanced[:2,0],[-89.5025,-90.815],1e-6)
+        close(balanced,[[-89.5025,12.6575],[-90.815,6.9075],[-88.125,9.1875],[-89.72,5.47]],1e-6)
+        print("Upper levels, common-bin SS-RSRP and SS-SINR at 400 and 500 m:",balanced[2:].tolist())
         diff=grid[1,:,0]-grid[0,:,0]
         close(np.median(diff),.0325,1e-6)
         require(((diff>0).sum(),(diff<0).sum(),(diff==0).sum())==(37,36,1),'paired signs')
         print('Shared area, per reading: 108 / 106 readings; -89.500 / -90.625 dBm')
         print('Paired bins: 37 increases, 36 decreases, 1 tie; median change +0.0325 dB')
         close(balanced[:2,0],[-89.50,-90.82])
-        print('Fig. 10: 75 and 230 m, all observations / median across 74 common bins (dBm)',
+        print('Fig. 11: 75 and 230 m, all observations / median across 74 common bins (dBm)',
               raw[:2,0].round(2).tolist(),balanced[:2,0].round(2).tolist())
     print('Common count at widths of 5, 10, 20 and 40 m: 0, 22, 74, 56')
 

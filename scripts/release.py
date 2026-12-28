@@ -18,8 +18,8 @@ def contents():
         writer.writerow([name,len(data),digest(data)])
     size=len(out)
     out[MAN]=f.getvalue().encode()
-    out[SUM]=(json.dumps(dict(version='0.2.0',scope='text-only companion metadata and original review tools',
-            snapshot='2026-12-23',copied_files=size,missing_files=0,
+    out[SUM]=(json.dumps(dict(version='0.3.0',scope='text-only companion metadata and original review tools',
+            snapshot='2026-12-28',copied_files=size,missing_files=0,
             manifest_sha256=digest(out[MAN]),manifest_excludes=[MAN,SUM]),indent=2)+'\n').encode()
     return out
 def archive(zpath,files):
@@ -27,7 +27,7 @@ def archive(zpath,files):
     with tempfile.NamedTemporaryFile(dir=D,delete=False,suffix='.tmp')as f:tmp=Path(f.name)
     with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_DEFLATED)as z:
         for k,b in sorted(files.items()):
-            info=zipfile.ZipInfo(k,date_time=(2026,12,23,0,0,0))
+            info=zipfile.ZipInfo(k,date_time=(2026,12,28,0,0,0))
             info.create_system=3
             info.external_attr=0o100644<<16
             info.compress_type=zipfile.ZIP_DEFLATED
