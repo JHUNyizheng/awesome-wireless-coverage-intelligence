@@ -135,3 +135,10 @@ K-F24,AeroSurvey,catalogue link,Dataset DOI in the registered references and cur
 K-F25,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
 K-L22,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
 K-L24,AeroSurvey,catalogue link,Dataset DOI in the registered references and curated release descriptions. This does not establish an estimator run.
+AIR-IQ,AirAntenna,reported reuse,Author v2 p. 1 and ref. 1: LTE flights; retain the existing dataset ID.
+AIR-PAT,AirAntenna,input dependency,Author v2 ref. 19: measured antenna response.
+AIR-IQC,AirAntenna,primary association,Author v2 p. 1 credits result scripts at ref. 1. AERPAW lists MATLAB processing; exact script correspondence untested.
+AIR-PC,AirAntenna,auxiliary utility,Plotting example at the antenna data source in ref. 19; no claim of execution by the authors.
+AIR-IQC,UAVIQ,primary association,Official LTE measurement release includes postprocessing. Same script collection as the record linked from the antenna study.
+AGILE-D,Agile,primary association,"Dataset DOI in ref. 14, matching paper title and both scenario archives, version 2."
+PIFE-D,PIFE,primary association,Data Availability Statement under the article DOI. Request only; no independent dataset DOI identified.

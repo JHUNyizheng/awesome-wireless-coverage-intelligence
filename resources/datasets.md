@@ -1,4 +1,4 @@
-# Datasets (37)
+# Datasets (39)
 
 [Status guide](open_artifact_taxonomy.md) · [Complete ledger](artifact_availability_ledger.csv)
 
@@ -43,3 +43,5 @@ Source | Family | Entry | Status | Terms | Scope | Detail
 [K-F25](https://doi.org/10.5061/dryad.tb2rbp0fw) | [Kite](cards/kite.md) | Packapalooza 2025 | open | CC0-1.0 | Urban spectrum monitoring in August 2025 | [JSON](cards/json/K-F25.json)
 [K-L22](https://doi.org/10.5061/dryad.jm63xsjhw) | [Kite](cards/kite.md) | Lake Wheeler 2022 | open | CC0-1.0 | Rural spectrum monitoring in May 2022 | [JSON](cards/json/K-L22.json)
 [K-L24](https://doi.org/10.5061/dryad.pk0p2ngz8) | [Kite](cards/kite.md) | Lake Wheeler 2024 | open | CC0-1.0 | Rural spectrum monitoring including a 300 m dwell in August 2024 | [JSON](cards/json/K-L24.json)
+[AGILE-D](https://doi.org/10.5281/zenodo.5533431) | [Agile5G](cards/agile5g.md) | Two measurement scenarios in one deposit | open | CC-BY-4.0 | Compare beam observations and operator surveys within their original scenarios. | [JSON](cards/json/AGILE-D.json)
+[PIFE-D](https://doi.org/10.3390/math14081399) | [MacaoPIFE](cards/macaopife.md) | Macao flight data; request through the article | restricted | By request; geography-sensitive; no redistribution permission inferred | Locate the request procedure for the 120 m holdout. | [JSON](cards/json/PIFE-D.json)

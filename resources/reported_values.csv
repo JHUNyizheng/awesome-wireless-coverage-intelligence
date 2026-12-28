@@ -19,18 +19,18 @@ BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,88,power MAE,
 BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,108,power MAE,dB,2.014,BD,Figure 9b
 BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,150,power MAE,dB,2.581,BD,Figure 9b
 BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,200,power MAE,dB,3.879,BD,Figure 9b
-Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,No samples,0,RMSE,source scale,0.1325,RD3,Table VIII
-Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,Per layer,10,RMSE,source scale,0.0481,RD3,Table VIII
-TransferSky,arXiv:2602.10736v1 Table III,route transfer,Complete,Mean of route RMSEs,all,RMSE,dB,5.3,TS,Table VIII
-TransferSky,arXiv:2602.10736v1 Table III,route transfer,No fine-tuning,Mean of route RMSEs,all,RMSE,dB,6.6,TS,Table VIII
-TransferSky,arXiv:2602.10736v1 Table III,route transfer,No pretraining or ADDA,Mean of route RMSEs,all,RMSE,dB,9.5,TS,Table VIII
-Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,Completion AE,Three region rotations,pooled,NMSE,dimensionless,0.00671,TR,Table VIII
-Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,RadioTraj3D,Three region rotations,pooled,NMSE,dimensionless,0.00553,TR,Table VIII
-Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,Base,none,RMSE,normalized,0.0514,IST,Table VIII
-Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,LoS,none,RMSE,normalized,0.0461,IST,Table VIII
-Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile KL,LoS,none,RMSE,normalized,0.0451,IST,Table VIII
-Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/16 by W/16,none,RMSE,normalized,0.0633,IST,Table VIII
-Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/8 by W/8,none,RMSE,normalized,0.0383,IST,Table VIII
+Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,No samples,0,RMSE,source scale,0.1325,RD3,Table IX
+Wang2025RadioDiff3D,arXiv:2507.12166v1 Table VI,conditioning,DDIM 200,Per layer,10,RMSE,source scale,0.0481,RD3,Table IX
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,Complete,Mean of route RMSEs,all,RMSE,dB,5.3,TS,Table IX
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,No fine-tuning,Mean of route RMSEs,all,RMSE,dB,6.6,TS,Table IX
+TransferSky,arXiv:2602.10736v1 Table III,route transfer,No pretraining or ADDA,Mean of route RMSEs,all,RMSE,dB,9.5,TS,Table IX
+Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,Completion AE,Three region rotations,pooled,NMSE,dimensionless,0.00671,TR,Table IX
+Traj3D,arXiv:2610.41786v1 Table 6,adapted site-layer,RadioTraj3D,Three region rotations,pooled,NMSE,dimensionless,0.00553,TR,Table IX
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,Base,none,RMSE,normalized,0.0514,IST,Table IX
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile MSE,LoS,none,RMSE,normalized,0.0461,IST,Table IX
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,Agile KL,LoS,none,RMSE,normalized,0.0451,IST,Table IX
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/16 by W/16,none,RMSE,normalized,0.0633,IST,Table IX
+Yapar2024PathlossChallengeOverview,Table 2 p.958,Istanbul,PMNet,H/8 by W/8,none,RMSE,normalized,0.0383,IST,Table IX
 BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Interior,108,SSIM,unitless,0.9280,BD,Section VI-D
 BDFlow,arXiv:2607.09778v1 Table IV,Rx holdout,BDFlow-3DRM,Exterior,200,SSIM,unitless,0.9447,BD,Section VI-D
 Chen2025HighEfficiency3DRM,Table II p.16492,kernel,Scaled RBF with white noise,Urban UAV,none,RMSE,dB,8.2593,GP,Section IV-C
@@ -92,3 +92,10 @@ Field3G5,"Sec. 2.2, opening paragraph; flight plan Fig. 6",service,Field trial,C
 Field3G5,"Sec. 2.2, opening paragraph; flight plan Fig. 6",service,Field trial,Inter-frequency,100,mean coverage,percent,97.99,CN-35,Figure 7a
 Field3G5,"Sec. 2.2, opening paragraph; flight plan Fig. 6",service,Field trial,Inter-frequency,200,mean coverage,percent,96.12,CN-35,Figure 7a
 Field3G5,"Sec. 2.2, opening paragraph; flight plan Fig. 6",service,Field trial,Inter-frequency,300,mean coverage,percent,88.72,CN-35,Figure 7a
+PIFE,Table 4,withheld layer,XGBoost,Group A,120,MAE,dB,1.3400,MAC,Section V-C
+PIFE,Table 4,withheld layer,XGBoost,Group C,120,MAE,dB,1.3146,MAC,Section V-C
+Reliable,"pp. 12307–12309, Figs. 3–5 and discussion",service,Rural simulation,"67% offered load, 1% aerial users",120,downlink outage,percent,23,OUT,Section V-C
+Reliable,"pp. 12307–12309, Figs. 3–5 and discussion",service,Rural simulation,"67% offered load, 1% aerial users",250,downlink outage,percent,42,OUT,Section V-C
+Traj3D,"arXiv:2610.41786v1 Sec. 4.5, paragraph after Table 6",adapted site-layer,Completion AE,Three region rotations,pooled,RMSE,dB,4.13,TR,Section V-D
+Traj3D,"arXiv:2610.41786v1 Sec. 4.5, paragraph after Table 6",adapted site-layer,RadioTraj3D,Three region rotations,pooled,RMSE,dB,3.75,TR,Section V-D
+ParkTest,"Secs. 2.1–2.6, Eq. 4 and conclusion",vertical profiles,Existing network,"Seven sites, 49 pairs",pooled,RMSE,dB,7.24,PARK,Section V-D

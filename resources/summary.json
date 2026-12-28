@@ -1,29 +1,32 @@
 {
-  "works": 166,
+  "works": 182,
   "registry": {
-    "Crossref": 161,
-    "DataCite": 4,
-    "ISTIC": 1
+    "Crossref": 171,
+    "DataCite": 6,
+    "ISTIC": 1,
+    "Handle": 4
   },
-  "paper_link_checks": 394,
-  "arxiv_records": 62,
-  "matched": 49,
-  "unverified": 117,
-  "direct": 41,
-  "with_public_listing": 48,
-  "with_scoped_grant": 21,
-  "directly_listed": 40,
-  "materials": 109,
-  "entry_urls": 55,
+  "paper_link_checks": 432,
+  "arxiv_records": 68,
+  "matched": 52,
+  "unverified": 130,
+  "direct": 44,
+  "with_public_listing": 50,
+  "with_scoped_grant": 23,
+  "directly_listed": 42,
+  "materials": 113,
+  "entry_urls": 59,
+  "shared_paper_entry_urls": 1,
+  "unique_entries": 490,
   "by_type": {
     "dataset": {
-      "open": 16,
+      "open": 17,
       "unclear-license": 19,
-      "restricted": 2
+      "restricted": 3
     },
     "code": {
       "open": 13,
-      "unclear-license": 16,
+      "unclear-license": 18,
       "restricted": 2
     },
     "model": {
@@ -41,12 +44,12 @@
     }
   },
   "by_status": {
-    "open": 40,
-    "restricted": 11,
-    "unclear-license": 58
+    "open": 41,
+    "restricted": 12,
+    "unclear-license": 60
   },
-  "families": 30,
-  "edges": 136,
+  "families": 32,
+  "edges": 143,
   "family_tests": {
     "trio_listed": [
       "Seer",
@@ -87,10 +90,27 @@
       "BeamGeo"
     ]
   },
-  "protocols": 19,
-  "values": 93,
-  "quantitative_studies": 13,
+  "protocols": 22,
+  "values": 100,
+  "quantitative_studies": 16,
   "coverage_values": 6,
+  "outage_values": 2,
+  "unassigned_values": 36,
+  "calibration_diagnostics": 16,
+  "height_specific": 56,
+  "height_studies": 6,
+  "height_outcomes": {
+    "prediction error": 53,
+    "SSIM": 2,
+    "relative PSNR gain": 1
+  },
+  "height_terms": {
+    "unclear-license": 49,
+    "unmatched": 4,
+    "restricted": 3
+  },
+  "experiment_facets": 42,
+  "experiment_works": 36,
   "spatial_comparison": {
     "planar": {
       "publications": 25,
@@ -112,25 +132,25 @@
       }
     },
     "receiver": {
-      "publications": 34,
-      "matched": 12,
-      "listed": 11,
-      "scoped": 5,
-      "components": 20,
+      "publications": 48,
+      "matched": 15,
+      "listed": 13,
+      "scoped": 7,
+      "components": 24,
       "by_type": {
-        "dataset": 10,
-        "code": 5,
+        "dataset": 12,
+        "code": 7,
         "evaluation-protocol": 3,
         "model": 2
       },
       "by_status": {
-        "open": 7,
-        "restricted": 3,
-        "unclear-license": 10
+        "open": 8,
+        "unclear-license": 12,
+        "restricted": 4
       }
     },
     "other": {
-      "publications": 107,
+      "publications": 109,
       "matched": 29,
       "listed": 29,
       "scoped": 13,
