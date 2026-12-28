@@ -18,10 +18,10 @@ Source | Component | Study | Entry | Status | Terms | Revision | Detail
 
 ## What the records establish
 
-**MIX-C** (public listing). Generate synthetic 3D maps from the environment tiles and planar model. Default seed 6. An existing CSV can supply transmitter locations. Requirements name packages without fixed versions..
+**MIX-C** (public listing). Generate synthetic 3D maps from the environment tiles and planar model. Default seed 6. An existing CSV can supply transmitter locations. Requirements name packages without fixed versions.
 
-**MIX-D** (public listing). Environment inputs to data synthesis. Two example raster paths responded. The full synthetic radio array must be generated separately..
+**MIX-D** (public listing). Environment inputs to data synthesis. Two example raster paths responded. The full synthetic radio array must be generated separately.
 
-**MIX-M** (public listing). 2D RadioUNet input to synthesis only. Two Git LFS pointer entries; wrapper defaults to SecondU. Neither payload nor a trained 3D predictor was verified..
+**MIX-M** (public listing). 2D RadioUNet input to synthesis only. Two Git LFS pointer entries; wrapper defaults to SecondU. Neither payload nor a trained 3D predictor was verified.
 
 Dates are UTC. Source inspection: 2026-12-23. The JSON entries record human-review dates separately. No paper score has been replayed.
