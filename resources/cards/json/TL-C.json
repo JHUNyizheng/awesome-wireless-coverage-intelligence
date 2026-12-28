@@ -1,0 +1,44 @@
+{
+  "record_id": "TL-C",
+  "family": "TripleLTE",
+  "linked_work": "TripleLayer",
+  "entry": "Preprocess_uav_lte_geometry.py; preprocess_lte_dataset.py",
+  "canonical_url": "https://github.com/Mehranbjt/Empirical-3D-Channel-Modeling-for-Cellular-Connected-UAVs",
+  "license": "GPL-3.0 (repository software)",
+  "version_or_commit": "1f9d61e4e92f66c0a2e3325193bae14a7575d289",
+  "last_verified": "2026-12-28",
+  "verification_method": "agent-assisted inspection of public documentation and file listings",
+  "reproduction_scope": "Geometry extraction and data preparation",
+  "verification_note": "Script names are case sensitive. The repository does not establish a full training run.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:13Z",
+  "name": "TripleLTE / Preprocess_uav_lte_geometry.py; preprocess_lte_dataset.py",
+  "resource_type": [
+    "code"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "pathloss"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "unverified",
+    "code": "linked",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Geometry extraction and data preparation",
+  "caveat": "Model on request. Check permission for measurements separately from the software grant",
+  "http_status": 200,
+  "last_human_review": null
+}

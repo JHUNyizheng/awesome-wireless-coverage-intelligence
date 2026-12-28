@@ -1,0 +1,42 @@
+{
+  "record_id": "K-L22",
+  "family": "Kite",
+  "linked_work": "FlightReview",
+  "entry": "Lake Wheeler 2022",
+  "canonical_url": "https://doi.org/10.5061/dryad.jm63xsjhw",
+  "license": "CC0-1.0",
+  "version_or_commit": "10.5061/dryad.jm63xsjhw v2",
+  "last_verified": "2026-12-28",
+  "verification_method": "DataCite rights metadata and identifier redirect; archive not downloaded",
+  "reproduction_scope": "Rural spectrum monitoring in May 2022",
+  "verification_note": "Retain original heights reported in feet.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:56Z",
+  "name": "Kite / Lake Wheeler 2022",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "spectrum"
+  ],
+  "dimensionality": [
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Rural spectrum monitoring in May 2022",
+  "caveat": "No horizontal map split inferred from the duration of a dwell",
+  "http_status": 302,
+  "last_human_review": null
+}

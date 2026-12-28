@@ -1,0 +1,44 @@
+{
+  "record_id": "AIR-PAT",
+  "family": "AERPAW",
+  "linked_work": "AirSensing",
+  "entry": "3D antenna pattern measurements",
+  "canonical_url": "https://doi.org/10.21227/mma2-0t93",
+  "license": "CC-BY-4.0",
+  "version_or_commit": "10.21227/mma2-0t93 (record; file version unspecified)",
+  "last_verified": "2026-12-28",
+  "verification_method": "DataCite rights metadata and identifier redirect; archive not downloaded",
+  "reproduction_scope": "Auxiliary antenna calibration",
+  "verification_note": "Laboratory patterns are not in-flight RSRP targets.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:45Z",
+  "name": "AERPAW / 3D antenna pattern measurements",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Auxiliary antenna calibration",
+  "caveat": "Match filenames, sample counts, random masks and the calibration flight. ArXiv and repository defaults may differ",
+  "http_status": 302,
+  "last_human_review": null
+}

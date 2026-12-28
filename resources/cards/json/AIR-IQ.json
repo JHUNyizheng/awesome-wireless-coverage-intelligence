@@ -1,0 +1,44 @@
+{
+  "record_id": "AIR-IQ",
+  "family": "AERPAW",
+  "linked_work": "UAVIQ",
+  "entry": "LTE I/Q measurements, Five flight levels",
+  "canonical_url": "https://doi.org/10.21227/0p43-0d72",
+  "license": "CC-BY-4.0",
+  "version_or_commit": "10.21227/0p43-0d72 (record; file version unspecified)",
+  "last_verified": "2026-12-28",
+  "verification_method": "DataCite rights metadata and identifier redirect; archive not downloaded",
+  "reproduction_scope": "Flight signals and positions for RSRP estimation",
+  "verification_note": "Check DataPort access and time alignment. Article reuse does not identify exact sample indices.",
+  "access": "public listing",
+  "paper_score_replayed": "no",
+  "http_checked_utc": "2026-12-28T04:18:40Z",
+  "name": "AERPAW / LTE I/Q measurements, Five flight levels",
+  "resource_type": [
+    "dataset"
+  ],
+  "publication_category": "published",
+  "map_target": [
+    "RSRP",
+    "spectrum"
+  ],
+  "dimensionality": [
+    "height-aware-3D",
+    "low-altitude",
+    "outdoor"
+  ],
+  "artifact_support": {
+    "dataset": "linked",
+    "code": "unverified",
+    "pretrained_models": "unverified",
+    "demo_or_app": "unverified",
+    "fixed_splits": "unverified",
+    "license_or_provenance": "strong",
+    "downstream_scripts": "unverified"
+  },
+  "availability_status": "open",
+  "recommended_use": "Flight signals and positions for RSRP estimation",
+  "caveat": "Match filenames, sample counts, random masks and the calibration flight. ArXiv and repository defaults may differ",
+  "http_status": 302,
+  "last_human_review": null
+}
